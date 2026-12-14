@@ -1,0 +1,42 @@
+@startuml
+skinparam dpi 175
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 19
+skinparam shadowing false
+skinparam roundcorner 4
+skinparam ArrowColor #334A62
+skinparam defaultTextAlignment center
+skinparam BackgroundColor white
+skinparam ParticipantBackgroundColor #E9F2FA
+skinparam ParticipantBorderColor #567590
+skinparam ActivityBackgroundColor #EDF4FA
+skinparam ActivityBorderColor #59758B
+skinparam PackageBackgroundColor #F6F8FC
+skinparam RectangleBackgroundColor #EBF3FA
+skinparam NodeBackgroundColor #ECF4FB
+skinparam ComponentBackgroundColor #EDF4FA
+skinparam NoteBackgroundColor #FFF5DB
+skinparam DatabaseBackgroundColor #F4F4E8
+hide footbox
+participant "Máy B · Client gửi" as A
+participant "Máy A · Server" as S
+participant "Máy C · Client nhận" as B
+note over A
+7. Ứng dụng: SEND_MESSAGE
+6. Trình diễn: JSON UTF-8
+5. Phiên: người dùng đã đăng nhập
+4. Giao vận: luồng TCP
+3. Mạng: IPv4 máy chủ
+2. Liên kết: khung Ethernet hoặc Wi-Fi
+1. Vật lý: tín hiệu trên LAN
+end note
+A -> S : Yêu cầu SEND_MESSAGE qua TCP
+S -> S : Đọc dòng, kiểm tra phiên, lưu tin
+S -> B : Sự kiện NEW_MESSAGE qua TCP
+note over B
+1–3. Nhận tín hiệu, khung và gói IP
+4. TCP tái hợp luồng byte
+5–7. Đọc JSON và cập nhật phiên giao diện
+end note
+
+@enduml

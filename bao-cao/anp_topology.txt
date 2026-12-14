@@ -1,0 +1,278 @@
+--- PAGE 16 ---
+Chapter 2
+Network Architectures
+Abstract The networks have evolved signiﬁcantly since the ﬁrst network archi-
+tecture has been proposed. Lately, the architecture is seen more as a framework
+which speciﬁes not only the network topology, network type, network components,
+and their functionality, but also presents data communication protocols, data for-
+mats used, and supported services. This chapter introduces network topologies, net-
+work types, and network components, and discusses several network communica-
+tion technologies.
+2.1 Introduction
+Designing network architectures and proposing or improving various data commu-
+nication protocols were at the center of extensive research and development interest.
+Various network architectures have been proposed since 1950s when the ﬁrst archi-
+tecture involving several communication links only used to connect central proces-
+sors to remote peripherals (e.g., printers). The networks have evolved signiﬁcantly
+since, and currently a network architecture is seen as a framework which speciﬁes
+not only network topology, network type, network components, and their function-
+ality, but also presents data communication protocols available, data formats em-
+ployed, and a set of services supported. Often billing aspects are also considered.
+The ﬁrst two chapters of this book discuss network architectures and data com-
+munication protocols focusing on two directions. This chapter details network
+topologies, types, components, and communications technologies, and the next
+chapter presents communication protocols and services, respectively.
+Network components include many network devices which enable data exchange
+between different network parts alongside end-user devices. Network topologies
+indicate how network devices are interconnected by links and how all these are
+arranged to form a functional communication network. When discussing network
+types, one refers to the classiﬁcation of networks based on various aspects, including
+size, communication technology, etc., and when mentioning network components,
+the focus is on both network links and network devices. Communication technolo-
+gies are concerned with the mechanisms employed to exchange data between inter-
+connected network or user devices via the communication links, whereas protocols
+are seen as formal mechanisms to exchange messages between network compo-
+B. Ciubotaru, G.-M. Muntean, Advanced Network Programming – Principles and
+Techniques, Computer Communications and Networks,
+DOI 10.1007/978-1-4471-5292-7_2, © Springer-Verlag London 2013
+3
+www.it-ebooks.info
+
+--- PAGE 17 ---
+4 2 Network Architectures
+nents. A protocol architecture includes all the protocols used to transport messages
+over a certain network infrastructure and indicates the way these protocols interact
+with each other. Although there is a thin line separatingservices from protocols, the
+latter are seen mostly application-linked and related to the network interface with
+end-users or devices.
+All these aspects are of extreme importance for application developers, especially
+when performance constraints are involved. This chapter introduces network archi-
+tectures’ major aspects with the focus on existing and future network technologies.
+2.2 Network Topologies
+A network topology refers to the arrangement of nodes (i.e., network devices,
+servers, and host machines) and links between them to form a computer network.
+Nowadays, various types of topologies have been proposed and are in use. Among
+these topologies, most known are ring, star, bus, tree, mesh, and ad-hoc. These will
+be discussed in detail next.
+2.2.1 Ring Topology
+In a ring topology, each node is connected with exactly two other nodes forming
+a single data path in a form of a ring. Such a network arrangement is presented in
+Fig. 2.1.
+In the basic ring network topology, the messages (data bits) travel in one direction
+only. Each node has a dual role, as a host and as a relay. As a host, each node will
+send data messages to other nodes and will receive messages addressed to it. As a
+relay, each node forwards messages addressed to other nodes to the next node on
+the ring.
+The main issue concerning ring networks is their reliability. If a single link is
+broken, the communication between certain nodes is impeded. Dual ring solutions,
+where communication is possible both clockwise and anticlockwise, have been pro-
+posed to improve reliability through redundancy. The increase in redundancy comes
+with higher deployment and maintenance costs.
+Standardization related to the ring topology includes the Token Ring protocol
+(IEEE 802.5), initially proposed by IBM. Apart from the speciﬁcations of the pro-
+tocol, IEEE 802.5 also includes details on the data formats.
+2.2.2 Star Topology
+In a star topology, every host is connected to a central network component (denoted
+as hub), which may be a network hub, a switch, or a router, as illustrated in Fig.2.2.
+www.it-ebooks.info
+
+--- PAGE 18 ---
+2.2 Network Topologies 5
+Fig. 2.1 Ring topology
+Fig. 2.2 Star topology
+This topology is very popular for home networks where various devices such as
+desktop PCs, laptops, and mobile devices are connected to a local router, which is
+further connected to the broadband modem.
+In terms of link failure, star topologies are more robust. If a certain link fails, only
+the hosts using those links will be disconnected from the network, while all the other
+hosts will not experience any disruptions in communications. The negative aspects
+of a star topology include the existence of a single point of failure and increased
+www.it-ebooks.info
+
+--- PAGE 19 ---
+6 2 Network Architectures
+Fig. 2.3 Bus topology
+deployment costs. The latter has been mitigated with the latest advancements in
+wireless networking.
+2.2.3 Bus Topology
+In a bus topology, a common backbone link is used to connect all the devices in
+the network with each other, as presented in Fig. 2.3. The hosts compete for ac-
+cessing the backbone (a single cable) for data transmissions, which is a common
+communication medium.
+When a host gains access to the medium, it sends data messages which are then
+received by all the hosts connected to the same backbone. However, only the host to
+which the messages are addressed will react to these messages, while the rest of the
+hosts will discard them.
+The bus-based interconnection of hosts in a local network has been highly pop-
+ular in the past when a small number of devices have required wired network con-
+nectivity. Today there are many diverse devices in need for network connectivity.
+However, bus networks work the best when a limited number of hosts are connected
+to the common bus and their efﬁciency is affected severely when a large number of
+stations require network access. This is mainly determined by the contention-based
+access to the common medium. As a consequence, bus topologies are less popular
+nowadays, in the context of the increasing demand for network connectivity and
+large growth of data trafﬁc.
+Standardization efforts related to the bus topology include the Token Bus pro-
+tocol (IEEE 802.4) and the Fiber Distributed Data Interface (RFC 1188), which
+extends the token bus approach.
+2.2.4 Tree Topology
+The tree topology consists of a combination of bus and star topologies. As it can be
+seen in Fig. 2.4, the hosts are connected to a network hub which is further connected
+www.it-ebooks.info
+
+--- PAGE 20 ---
+2.2 Network Topologies 7
+Fig. 2.4 Tree topology
+to other hubs in a tree-like structure. Each hub acts as a root and router for a tree of
+hosts.
+Routing messages in ring, bus, and star topologies is performed by broadcasting
+the messages to all hosts connected in the network. When tree topologies are used,
+messages originating at a host travel up the tree as far as necessary and then down
+the structure towards the destination host. Routing solutions become more important
+when tree topologies are involved, as efﬁciency is of high importance. In general,
+tree topologies support more scalable networks than bus and ring topologies. How-
+ever, their maintenance may incur higher costs.
+2.2.5 Mesh Topology
+In a full mesh network topology, each host or network device is directly connected to
+any other device or host within that network. Although extremely robust, in general
+mesh topologies are very expensive, as they involve a high level of redundancy. This
+makes them less used for wired connectivity.
+However, mesh topologies are most popular for wireless networks, as wire-
+less links can be easily and cost effectively established and maintained. Full mesh
+topologies are also used for backbone networks.
+Using partial mesh topologies is a more cost effective option. In such a topology,
+some of the devices are connected in a full mesh manner, while others are only
+connected to one or two devices.
+There are several advantages brought by mesh topologies. Mesh networks can
+withstand high data trafﬁc, as multiple independent paths can be formed to connect
+different devices within the network. Robustness is another advantage of mesh net-
+works. Expansion and modiﬁcation of the networks can also be done with minimum
+trafﬁc disruption.
+www.it-ebooks.info
+
+--- PAGE 21 ---
+8 2 Network Architectures
+Fig. 2.5 Mesh topology
+However, as already mentioned, the main disadvantage of the mesh networks is
+related to the high redundancy which leads to high costs of deployment and mainte-
+nance.
+A full mesh topology is presented in Fig. 2.5.
+2.2.6 Ad-Hoc Topology
+Lately there is an increased effort put on providing support for user mobility, and
+wireless connectivity already enables this. A step further is performed by wireless
+ad-hoc networks in which each node (potentially mobile in this case) dynamically
+establishes a communication link with the devices in its proximity. Each mobile
+node has a dual role, both as a mobile host and as a mobile router.
+Ad-hoc networks do not rely on any infrastructure. Remote hosts communicate
+over dynamically formed paths based on links established between neighboring
+nodes. The messages travel over multiple links in an multi-hop manner in order
+to reach their destination. Such a network is graphically depicted in Fig. 2.6, but its
+topology is dynamically changing.
+The main advantage of this type of network is its ease of deployment, low cost,
+and ﬂexibility. As there is no previously deployed infrastructure, the network is
+formed on the go, as mobile hosts come and go. As each host in the network also
+acts as a router, the network range is also variable, adding scalability to the list of
+advantages.
+Despite the advantages, ad-hoc networks suffer from unpredictable routes and
+data throughput. Due to host/router mobility, each route can be broken at any time
+due to a mobile device on the route moving away or going off-line.
+www.it-ebooks.info
+
+--- PAGE 22 ---
+2.3 Network Components 9
+Fig. 2.6 Ad-hoc topology
+Furthermore, host mobility complicates paths formation, maintenance, and rout-
+ing messages between senders and receivers, affecting both delivery efﬁciency and
+performance.
+2.3 Network Components
+Regardless of the network architecture employed, the major network components
+are their nodes and the inter-connecting links.
+Based on the physical media used for data transmission between devices, the
+networks links may use: twisted pair, coaxial cable, ﬁber optics, as well as wireless
+media such as radio waves, microwaves, infra-red, and even visible light waves.
+Note that all these media have different characteristics which highly inﬂuence the
+communication properties and consequently determine their usage.
+A twisted pairs cable consists of two insulated copper wires twisted together in a
+helical form. This cable was at the base of the ﬁrst widely distributed network which
+enabled both telephony and later on basic data communications at very low bitrates.
+A coaxial cable consists of a stiff copper core covered in a insulating material.
+The insulator is further surrounded by a cylindrical conductor, usually in the form of
+a mesh. This outer conductor is further protected by a plastic insulator. By making
+use of coaxial cables, the data transmission rate was improved, the interference was
+reduced and networks offering richer services such as cable TV were supported.
+Fiber communications are very popular mainly due to their large bandwidth and
+low effect of interferences. They are performed over ﬁber optic cables which consist
+of three elements: a glass core, a glass cladding and some plastic cover. The glass
+core is the main light propagation medium and is at the center of the ﬁber cable. The
+plastic cover is like a shell and is used to protect the ﬁber. The glass cladding has
+a lower refraction index and is introduced to keep the light within the core and the
+plastic cover.
+www.it-ebooks.info
+
+--- PAGE 23 ---
+10 2 Network Architectures
+Fig. 2.7 Repeaters operate at physical layer
+Wireless communication networks use modulated electromagnetic waves to send
+messages between directly linked devices. These devices can communicate directly
+among themselves in a distributed manner, forming ad-hoc networks or rely on a
+centralized network device to handle inter-end-device communication in the infras-
+tructure mode. Among wireless networks, some use line-of-sight, others non-line-
+of-sight transmissions; some use low-latency channels (e.g., satellite communica-
+tions), others fast communication channels; some use low frequency channels, de-
+spite the low bandwidth (e.g., military use), others high frequency-high bandwidth,
+etc.
+In terms of network nodes, most visible are the end-user devices which range
+from smartphones, netbooks, and laptops to desktops and even servers. Lately, di-
+verse consumer devices have also been enabled to exchange data via the networks.
+This is in the context of smart homes, but the trend is set to continue, supporting
+also networked device control.
+The classic network nodes, also known as inter-networking devices, consist of in-
+termediate devices which provide various support for data exchange and enable net-
+working. Each type of inter-networking device is deployed at different network lay-
+ers and provides different services. The most known are repeaters, bridges, routers,
+and gateways.
+A repeater is a network device which ampliﬁes, reshapes, and/or retimes the in-
+put signal in order to increase the distance, improve the signal quality, and boost
+efﬁciency of transmitted data. As repeaters do not attempt to make sense of the con-
+tent of the data transmitted in any way, performing on the physical signal only, they
+are seen as operating at the physical network layer, as shown in Fig.2.7. Repeaters’
+reshaping function is illustrated in Fig. 2.8.
+A bridge is a network device which reduces the amount of trafﬁc on a LAN
+by dividing it into two segments or enables communication between two LANs
+by inter-connecting them. Bridges ﬁlter data trafﬁc at network boundary and take
+www.it-ebooks.info
+
+--- PAGE 24 ---
+2.3 Network Components 11
+Fig. 2.8 Repeaters operate at physical layer
+Fig. 2.9 Bridges operate at data link layer
+Fig. 2.10 Bridges ﬁlter the trafﬁc between network segments
+decisions whether or not to allow trafﬁc passage. As bridges require some network-
+related information, they operate at the level of frames at the data link network layer,
+as illustrated in Fig. 2.9. A very important task bridges do when dividing networks
+into segments is conﬁning local trafﬁc to the various network segments, supporting
+overall network scalability and increasing communication efﬁciency. An equally im-
+portant task bridges do when enabling inter-LAN communication is accommodating
+data exchange despite having different frame formats, payload sizes, data rates, bit
+order of addresses, usage of priority bits, existence of acknowledgments or negative
+acknowledgments (ACK/NACK), etc. The principle of bridges performing trafﬁc
+www.it-ebooks.info
+
+--- PAGE 25 ---
+12 2 Network Architectures
+Fig. 2.11 Routers operate at network layer
+Fig. 2.12 Routers
+interconnect and enable data
+exchange between different
+networks
+ﬁltering and reducing the amount of data exchanged across two network segments
+i ss h o w ni nF i g .2.10.
+A router is a network device which inter-connects different networks and relays
+packets from a network to another according to their destination address. Routers
+communicate with each other and are involved in network information collection
+which they store in forwarding tables. Based on this information, the routers run
+routing algorithms to determine the best path between any two hosts and forward
+the data packets on those paths. Routers are active at the network layer as shown in
+Fig. 2.11 and are deployed as illustrated in Fig. 2.12.
+www.it-ebooks.info
+

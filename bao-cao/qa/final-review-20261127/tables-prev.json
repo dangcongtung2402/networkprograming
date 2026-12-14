@@ -1,0 +1,462 @@
+[
+  [
+    [
+      "Từ viết tắt",
+      "Giải thích"
+    ],
+    [
+      "TCP",
+      "Transmission Control Protocol"
+    ],
+    [
+      "IP",
+      "Internet Protocol"
+    ],
+    [
+      "OSI",
+      "Open Systems Interconnection"
+    ],
+    [
+      "UML",
+      "Unified Modeling Language"
+    ],
+    [
+      "JSON",
+      "JavaScript Object Notation"
+    ],
+    [
+      "GUI",
+      "Graphical User Interface"
+    ],
+    [
+      "SQL",
+      "Structured Query Language"
+    ],
+    [
+      "JVM",
+      "Java Virtual Machine"
+    ],
+    [
+      "ERD",
+      "Entity Relationship Diagram"
+    ],
+    [
+      "UI",
+      "User Interface"
+    ],
+    [
+      "UDP",
+      "User Datagram Protocol"
+    ],
+    [
+      "LAN",
+      "Local Area Network"
+    ],
+    [
+      "PCM",
+      "Pulse Code Modulation"
+    ],
+    [
+      "JDBC",
+      "Java Database Connectivity"
+    ],
+    [
+      "DAO",
+      "Data Access Object"
+    ]
+  ],
+  [
+    [
+      "Tầng",
+      "Tên tầng",
+      "Chức năng chính"
+    ],
+    [
+      "7",
+      "Application – Ứng dụng",
+      "Cung cấp các dịch vụ mạng phục vụ ứng dụng người dùng."
+    ],
+    [
+      "6",
+      "Presentation – Trình diễn",
+      "Xử lý biểu diễn dữ liệu, chuyển đổi định dạng và các chức năng liên quan."
+    ],
+    [
+      "5",
+      "Session – Phiên",
+      "Quản lý phiên giao tiếp giữa các ứng dụng."
+    ],
+    [
+      "4",
+      "Transport – Giao vận",
+      "Truyền dữ liệu giữa các đầu cuối, hỗ trợ phân đoạn và các cơ chế điều khiển."
+    ],
+    [
+      "3",
+      "Network – Mạng",
+      "Định địa chỉ logic và định tuyến dữ liệu giữa các mạng."
+    ],
+    [
+      "2",
+      "Data Link – Liên kết dữ liệu",
+      "Truyền dữ liệu trên liên kết mạng, tổ chức khung và xử lý địa chỉ liên kết."
+    ],
+    [
+      "1",
+      "Physical – Vật lý",
+      "Truyền các bit thông qua môi trường vật lý."
+    ]
+  ],
+  [
+    [
+      "Tầng",
+      "Chức năng",
+      "Ví dụ"
+    ],
+    [
+      "Application – Ứng dụng",
+      "Cung cấp các giao thức và định dạng phục vụ ứng dụng.",
+      "HTTP, DNS"
+    ],
+    [
+      "Transport – Giao vận",
+      "Truyền dữ liệu giữa các tiến trình theo cơ chế của giao thức.",
+      "TCP, UDP"
+    ],
+    [
+      "Internet",
+      "Định địa chỉ và định tuyến gói tin giữa các mạng.",
+      "IP"
+    ],
+    [
+      "Network Access – Truy cập mạng",
+      "Truyền dữ liệu trên liên kết mạng cụ thể.",
+      "Ethernet, Wi-Fi"
+    ]
+  ],
+  [
+    [
+      "Tiêu chí",
+      "P2P",
+      "Client – Server"
+    ],
+    [
+      "Vai trò các nút",
+      "Các nút có thể vừa cung cấp vừa sử dụng tài nguyên",
+      "Phân chia vai trò Client và Server"
+    ],
+    [
+      "Quản lý dữ liệu",
+      "Có thể phân tán giữa các nút",
+      "Thường tập trung tại Server"
+    ],
+    [
+      "Quản lý hệ thống",
+      "Phụ thuộc vào cơ chế phối hợp giữa các nút",
+      "Dễ tổ chức tập trung"
+    ],
+    [
+      "Hạn chế",
+      "Quản lý và đồng bộ các nút phức tạp hơn",
+      "Phụ thuộc vào năng lực và tính sẵn sàng của Server"
+    ]
+  ],
+  [
+    [
+      "STT",
+      "Nhóm chức năng",
+      "Nội dung chính"
+    ],
+    [
+      "1",
+      "Tài khoản và hồ sơ",
+      "Đăng ký, đăng nhập, đăng xuất, cập nhật hồ sơ và ảnh đại diện."
+    ],
+    [
+      "2",
+      "Bạn bè",
+      "Tìm người dùng, gửi lời mời, chấp nhận hoặc từ chối và hủy kết bạn."
+    ],
+    [
+      "3",
+      "Bảng tin",
+      "Tạo bài chữ hoặc ảnh, xem bảng tin, thích và bình luận."
+    ],
+    [
+      "4",
+      "Hội thoại",
+      "Nhắn tin trực tiếp hoặc theo nhóm, đọc lịch sử và đồng bộ trạng thái đã xem."
+    ],
+    [
+      "5",
+      "Tệp đính kèm",
+      "Gửi ảnh, tài liệu và tin nhắn thoại. Tải dữ liệu qua socket."
+    ],
+    [
+      "6",
+      "Gọi thoại",
+      "Báo hiệu, truyền PCM trong cuộc gọi cá nhân hoặc nhóm."
+    ],
+    [
+      "7",
+      "Thông báo",
+      "Nhận sự kiện, xem số chưa đọc và đánh dấu đã đọc."
+    ]
+  ],
+  [
+    [
+      "Thông tin",
+      "Trường hiện thực",
+      "Ý nghĩa sử dụng"
+    ],
+    [
+      "Loại thao tác",
+      "type",
+      "Chọn nghiệp vụ hoặc loại sự kiện mà hai đầu trao đổi."
+    ],
+    [
+      "Mã yêu cầu",
+      "requestId",
+      "Ghép phản hồi với yêu cầu đang chờ ở máy trạm."
+    ],
+    [
+      "Kết quả",
+      "success",
+      "Cho biết yêu cầu xử lý thành công hay thất bại."
+    ],
+    [
+      "Thông báo",
+      "message",
+      "Chứa lời giải thích hoặc tham số ngắn theo loại bản tin."
+    ],
+    [
+      "Nội dung",
+      "data",
+      "Chứa dữ liệu nghiệp vụ của yêu cầu, phản hồi hoặc sự kiện."
+    ],
+    [
+      "Thời điểm",
+      "timestamp",
+      "Ghi thời điểm tạo bản tin theo mili giây."
+    ]
+  ],
+  [
+    [
+      "Tên trên sơ đồ",
+      "Bảng hiện thực",
+      "Dữ liệu và ràng buộc chính"
+    ],
+    [
+      "Người dùng",
+      "users",
+      "Tên đăng nhập duy nhất, mật khẩu băm, họ tên và ảnh đại diện."
+    ],
+    [
+      "Lời mời kết bạn",
+      "friend_requests",
+      "Người gửi, người nhận và trạng thái. Mỗi cặp gửi–nhận có ràng buộc duy nhất."
+    ],
+    [
+      "Quan hệ bạn bè",
+      "friendships",
+      "Liên kết hai tài khoản và lưu trạng thái quan hệ."
+    ],
+    [
+      "Bài viết",
+      "posts",
+      "Liên kết tác giả với nội dung và đường dẫn ảnh."
+    ],
+    [
+      "Lượt thích",
+      "post_likes",
+      "Mỗi cặp người dùng–bài viết được lưu duy nhất."
+    ],
+    [
+      "Bình luận",
+      "comments",
+      "Tham chiếu tác giả và bài viết, lưu nội dung bình luận."
+    ]
+  ],
+  [
+    [
+      "Tên nghiệp vụ",
+      "Bảng hiện thực",
+      "Dữ liệu và ràng buộc chính"
+    ],
+    [
+      "Hội thoại",
+      "conversations",
+      "Loại trực tiếp hoặc nhóm, tên và thời điểm cập nhật."
+    ],
+    [
+      "Thành viên",
+      "conversation_members",
+      "Liên kết người dùng–hội thoại duy nhất, kèm vai trò trong nhóm."
+    ],
+    [
+      "Tin nhắn",
+      "messages",
+      "Hội thoại, người gửi, nội dung, trạng thái và mã tệp tùy chọn."
+    ],
+    [
+      "Mốc đọc",
+      "conversation_reads",
+      "Khóa ghép người dùng–hội thoại và tin cuối đã đọc."
+    ],
+    [
+      "Tệp đính kèm",
+      "files",
+      "Tên gốc, vị trí lưu, kích cỡ, loại dữ liệu và người tải lên."
+    ],
+    [
+      "Thông báo",
+      "notifications",
+      "Người nhận, người tạo sự kiện và cờ đã đọc."
+    ],
+    [
+      "Lịch sử cuộc gọi",
+      "calls",
+      "Hai đầu tham gia, trạng thái, thời lượng và thời điểm."
+    ],
+    [
+      "Nhật ký hệ thống",
+      "system_logs",
+      "Cấu trúc lưu loại sự kiện và mô tả trong lược đồ."
+    ]
+  ],
+  [
+    [
+      "Thành phần",
+      "Giá trị và vai trò"
+    ],
+    [
+      "JDK",
+      "Java 17 cho máy chủ và máy trạm."
+    ],
+    [
+      "JavaFX",
+      "JavaFX 17.0.10 cho các màn hình FXML, CSS và trình phát đa phương tiện."
+    ],
+    [
+      "Maven",
+      "Xây dựng dự án, quản lý thư viện và chạy kiểm thử."
+    ],
+    [
+      "MySQL và JDBC",
+      "MySQL 8, Connector/J và HikariCP cho tầng lưu trữ máy chủ."
+    ],
+    [
+      "Gson",
+      "Chuyển đổi Packet sang JSON và đọc bản tin nhận được."
+    ],
+    [
+      "BCrypt",
+      "Băm và đối chiếu mật khẩu."
+    ],
+    [
+      "Java Sound",
+      "Thu, phát và xử lý PCM cho gọi thoại."
+    ],
+    [
+      "JUnit 5",
+      "Kiểm thử tự động các lớp giao thức, nghiệp vụ và âm thanh."
+    ],
+    [
+      "PlantUML",
+      "Kết xuất sơ đồ phân tích và thiết kế từ mã nguồn.puml."
+    ]
+  ],
+  [
+    [
+      "Nhóm kiểm thử",
+      "Số ca",
+      "Lỗi",
+      "Nội dung chính"
+    ],
+    [
+      "Giao thức",
+      "10",
+      "0",
+      "Dữ liệu bản tin, sự kiện, thoại và số chưa đọc."
+    ],
+    [
+      "Máy chủ và gọi nhóm",
+      "5",
+      "0",
+      "Điểm khởi động và cách chọn người nhận."
+    ],
+    [
+      "Nghiệp vụ",
+      "24",
+      "0",
+      "Ảnh đại diện, hội thoại và quyền quản lý thành viên."
+    ],
+    [
+      "Âm thanh",
+      "7",
+      "0",
+      "Định dạng PCM và trộn khung nhiều nguồn."
+    ],
+    [
+      "Dữ liệu",
+      "5",
+      "0",
+      "Khởi tạo lược đồ và cấu hình kết nối."
+    ],
+    [
+      "Máy trạm và giao diện",
+      "13",
+      "0",
+      "Đích hội thoại, thành viên nhóm, hiển thị và tài nguyên."
+    ],
+    [
+      "Tiện ích",
+      "12",
+      "0",
+      "Thông báo, tệp đính kèm và xử lý lỗi bất đồng bộ."
+    ],
+    [
+      "Tổng cộng",
+      "76",
+      "0",
+      "Kết quả lưu trong bộ báo cáo kiểm thử."
+    ]
+  ],
+  [
+    [
+      "Mã",
+      "Thao tác kiểm tra",
+      "Kết quả mong đợi"
+    ],
+    [
+      "LAN-01",
+      "Thử cổng đúng, cổng sai và đăng nhập",
+      "Cổng đúng có phản hồi. Cổng sai báo lỗi. Tài khoản hợp lệ vào màn hình chính."
+    ],
+    [
+      "LAN-02",
+      "Gửi lời mời, chấp nhận và đăng bài có ảnh",
+      "Danh sách bạn bè cập nhật. Máy còn lại tải và mở được ảnh."
+    ],
+    [
+      "LAN-03",
+      "Gửi chữ, tài liệu và tin thoại",
+      "Người nhận đọc, tải hoặc phát được nội dung phù hợp. Người gửi nhận cập nhật đã xem."
+    ],
+    [
+      "LAN-04",
+      "Đăng xuất rồi đăng nhập lại sau khi có tin mới",
+      "Tin xuất hiện trong lịch sử và số chưa đọc được đồng bộ."
+    ],
+    [
+      "LAN-05",
+      "Chấp nhận cuộc gọi cá nhân, nói hai chiều, kết thúc",
+      "Hai đầu nghe được âm thanh và rời phiên gọi."
+    ],
+    [
+      "LAN-06",
+      "Gọi nhóm rồi xóa một thành viên",
+      "Người bị xóa nhận cập nhật và rời phiên liên quan."
+    ]
+  ]
+]

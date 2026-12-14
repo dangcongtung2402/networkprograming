@@ -1,0 +1,37 @@
+@startuml
+skinparam dpi 175
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 19
+skinparam shadowing false
+skinparam roundcorner 4
+skinparam ArrowColor #334A62
+skinparam defaultTextAlignment center
+skinparam BackgroundColor white
+skinparam ParticipantBackgroundColor #E9F2FA
+skinparam ParticipantBorderColor #567590
+skinparam ActivityBackgroundColor #EDF4FA
+skinparam ActivityBorderColor #59758B
+skinparam PackageBackgroundColor #F6F8FC
+skinparam RectangleBackgroundColor #EBF3FA
+skinparam NodeBackgroundColor #ECF4FB
+skinparam ComponentBackgroundColor #EDF4FA
+skinparam NoteBackgroundColor #FFF5DB
+skinparam DatabaseBackgroundColor #F4F4E8
+skinparam UsecaseBackgroundColor #EFF5FA
+skinparam ClassBackgroundColor #F2F6FB
+skinparam classAttributeIconSize 0
+hide footbox
+rectangle "Ứng dụng\nThao tác gửi tin và PacketType" as L0
+rectangle "Trình diễn\nJSON UTF-8 và mã hóa Base64 khi có tệp" as L1
+rectangle "Phiên\nPhiên đăng nhập theo socket" as L2
+rectangle "Giao vận\nTCP và hai cổng giao vận" as L3
+rectangle "Mạng\nIPv4 đến máy chủ" as L4
+rectangle "Liên kết\nEthernet hoặc Wi-Fi" as L5
+rectangle "Vật lý\nTín hiệu qua cáp hoặc sóng" as L6
+L0 -down-> L1
+L1 -down-> L2
+L2 -down-> L3
+L3 -down-> L4
+L4 -down-> L5
+L5 -down-> L6
+@enduml

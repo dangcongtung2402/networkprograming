@@ -1,0 +1,459 @@
+0 [Normal] TRƯỜNG ĐẠI HỌC CÔNG NGHỆ THÔNG TIN 
+VÀ TRUYỀN THÔNG VIỆT – HÀN
+KHOA KHOA HỌC MÁY TÍNH
+----------
+IMAGE 2 rId8 (354, 199)
+4 [Normal] ĐỒ ÁN MÔN HỌC
+LẬP TRÌNH MẠNG
+6 [Normal] ỨNG DỤNG MẠNG XÃ HỘI DITUVIPPRO
+SỬ DỤNG MÔ HÌNH CLIENT SERVER
+VÀ GIAO THỨC TCP
+7 [Normal] Sinh viên thực hiện	Đặng Công Tùng – 24IT300
+8 [Normal] Huỳnh Diệp – 24IT039
+9 [Normal] Lớp	24JIT
+10 [Normal] 24SE1
+11 [Normal] Giảng viên hướng dẫn	ThS. Nguyễn Thanh Cẩm
+15 [Normal] Đà Nẵng, tháng 11 năm 2026
+17 [Normal] TRƯỜNG ĐẠI HỌC CÔNG NGHỆ THÔNG TIN 
+VÀ TRUYỀN THÔNG VIỆT – HÀN
+KHOA KHOA HỌC MÁY TÍNH
+----------
+IMAGE 19 rId8 (354, 199)
+21 [Normal] ĐỒ ÁN MÔN HỌC
+LẬP TRÌNH MẠNG
+23 [Normal] ỨNG DỤNG MẠNG XÃ HỘI DITUVIPPRO
+SỬ DỤNG MÔ HÌNH CLIENT SERVER
+VÀ GIAO THỨC TCP
+24 [Normal] Sinh viên thực hiện	Đặng Công Tùng – 24IT300
+25 [Normal] Huỳnh Diệp – 24IT039
+26 [Normal] Lớp	24JIT
+27 [Normal] 24SE1
+28 [Normal] Giảng viên hướng dẫn	ThS. Nguyễn Thanh Cẩm
+32 [Normal] Đà Nẵng, tháng 11 năm 2026
+34 [Normal] NHẬN XÉT CỦA GIẢNG VIÊN HƯỚNG DẪN
+35 [Normal] ...........................................................................................................................................
+36 [Normal] ...........................................................................................................................................
+37 [Normal] ...........................................................................................................................................
+38 [Normal] ...........................................................................................................................................
+39 [Normal] ...........................................................................................................................................
+40 [Normal] ...........................................................................................................................................
+41 [Normal] ...........................................................................................................................................
+42 [Normal] ...........................................................................................................................................
+43 [Normal] ...........................................................................................................................................
+44 [Normal] ...........................................................................................................................................
+45 [Normal] ...........................................................................................................................................
+46 [Normal] ...........................................................................................................................................
+50 [Normal] Chữ ký của giảng viên hướng dẫn
+52 [Normal] ThS. Nguyễn Thanh Cẩm
+53 [Normal] LỜI CẢM ƠN
+54 [Normal] Chúng em xin chân thành cảm ơn ThS. Nguyễn Thanh Cẩm đã hướng dẫn học phần Lập trình mạng, định hướng đề tài và góp ý trong quá trình thực hiện ứng dụng DiTuVippro.
+55 [Normal] Chúng em xin cảm ơn các thầy cô Khoa Khoa học máy tính và Trường Đại học Công nghệ Thông tin và Truyền thông Việt – Hàn đã trang bị kiến thức về lập trình Java, cơ sở dữ liệu và mạng máy tính.
+56 [Normal] Kiến thức từ học phần được vận dụng vào thiết kế giao thức, xử lý kết nối đồng thời và tổ chức các kịch bản kiểm thử của đồ án.
+57 [Normal] Chúng em mong nhận được nhận xét của giảng viên để tiếp tục cải thiện sản phẩm và kỹ năng thực hành.
+58 [Normal] Sinh viên thực hiện
+59 [Normal] Đặng Công Tùng
+60 [Normal] Huỳnh Diệp
+62 [Normal] MỤC LỤC
+63 [toc 1] MỤC LỤC	ii
+64 [toc 1] DANH MỤC HÌNH ẢNH	iv
+65 [toc 1] DANH MỤC BẢNG BIỂU	v
+66 [toc 1] LỜI MỞ ĐẦU	1
+67 [toc 1] CHƯƠNG 1 CƠ SỞ LÝ THUYẾT VÀ CÔNG NGHỆ	2
+68 [toc 2] 1.1 Sơ lược về lập trình mạng	2
+69 [toc 2] 1.2 Các mô hình trong lập trình mạng	2
+70 [toc 3] 1.2.1 Mô hình tham chiếu OSI gồm 7 tầng	3
+71 [toc 3] 1.2.2 Mô hình TCP/IP gồm 4 tầng	4
+72 [toc 3] 1.2.3 Mô hình Client–Server	5
+73 [toc 3] 1.2.4. Mô hình Peer-to-Peer (P2P)	6
+74 [toc 3] 1.2.5. Mô hình hệ thống phân tán	7
+75 [toc 2] 1.3 Các giao thức mạng	7
+76 [toc 3] 1.3.1. Giao thức UDP (User Datagram Protocol)	8
+77 [toc 3] 1.3.2. Giao thức TCP (Transmission Control Protocol)	8
+78 [toc 3] 1.3.3. Giao thức HTTP (Hypertext Transfer Protocol)	10
+79 [toc 2] 1.4. Một số cơ chế và phương thức giao tiếp mạng	10
+80 [toc 3] 1.4.1. Java RMI (Remote Method Invocation)	10
+81 [toc 3] 1.4.2. Unicast, Multicast và Broadcast	11
+82 [toc 2] 1.5. Ngôn ngữ lập trình Java	11
+83 [toc 1] CHƯƠNG 2 PHÂN TÍCH VÀ THIẾT KẾ HỆ THỐNG	13
+84 [toc 2] 2.1. Giới thiệu sơ lược bài toán cần thực hiện	13
+85 [toc 2] 2.2. Mô hình tổng quát Client–Server	14
+86 [toc 2] 2.3. Nguyên lý hoạt động của giao thức TCP và UDP	15
+87 [toc 2] 2.4. Phân tích quá trình truyền thông qua mô hình OSI 7 tầng	16
+88 [toc 3] 2.4.1. Tổng quan quá trình trao đổi thông điệp	16
+89 [toc 3] 2.4.2. Phân tích quá trình truyền thông qua mô hình OSI 7 tầng	17
+90 [toc 3] 2.4.3. Liên hệ với hệ thống DiTuVippro	17
+91 [toc 2] 2.5. Phân tích và thiết kế hệ thống	18
+92 [toc 3] 2.5.1. Kiến trúc và mô hình triển khai Client–Server	18
+93 [toc 3] 2.5.2. Phân tích tác nhân và yêu cầu hệ thống theo mô hình Client–Server	20
+94 [toc 3] 2.5.3. Quy trình xây dựng chương trình TCP	22
+95 [toc 3] 2.5.4. Mô hình hóa hành vi và tương tác	24
+96 [toc 3] 2.5.5. Mô hình cấu trúc các lớp và cơ sở dữ liệu	27
+97 [toc 3] 2.5.6. Phân tích truyền thông theo mô hình OSI và chồng giao thức TCP/IP	30
+98 [toc 1] CHƯƠNG 3 CÀI ĐẶT, KIỂM THỬ VÀ HƯỚNG DẪN SỬ DỤNG	32
+99 [toc 2] 3.1. Môi trường và công cụ	32
+100 [toc 2] 3.2. Cài đặt và chạy chương trình	32
+101 [toc 2] 3.3. Hướng dẫn sử dụng các chức năng	33
+102 [toc 3] 3.3.1. Khởi chạy Server	33
+103 [toc 3] 3.3.2. Khởi chạy Client	33
+104 [toc 3] 3.3.3. Luồng hoạt động và sử dụng của người dùng	34
+105 [toc 2] 3.4. Kiểm thử và kết quả	39
+106 [toc 1] KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN	40
+107 [toc 1] TÀI LIỆU THAM KHẢO	41
+108 [toc 2] 1. Giáo trình và tài liệu học tập	41
+109 [toc 2] 2. Tài liệu tiêu chuẩn và đặc tả kỹ thuật	41
+110 [toc 2] 3. Tài liệu công nghệ và hướng dẫn triển khai	41
+113 [Normal] DANH MỤC HÌNH ẢNH
+114 [table of figures] Hình 1.1. Mô hình tham chiếu OSI gồm 7 tầng	3
+115 [table of figures] Hình 1.2. Mô hình kiến trúc mạng TCP/IP gồm 4 tầng	4
+116 [table of figures] Hình 1.3. Ánh xạ giữa mô hình tham chiếu OSI và mô hình TCP/IP	5
+117 [table of figures] Hình 1.4. Mô hình kiến trúc Client – Server	6
+118 [table of figures] Hình 1.5. Quá trình bắt tay ba bước (Three-way Handshake) của giao thức TCP	9
+119 [table of figures] Hình 2.1. Kiến trúc phân tầng Client, Server và giao thức dùng chung của DiTuVippro	14
+120 [table of figures] Hình 2.2. Luồng trao đổi thông tin giữa Client và Server qua TCP Socket	14
+121 [table of figures] Hình 2.3. Quy trình giao tiếp Client–Server sử dụng Stream Socket	15
+122 [table of figures] Hình 2.4. Quy trình giao tiếp Datagram Socket trong mô hình tham chiếu UDP	16
+123 [table of figures] Hình 2.5. Ánh xạ quá trình truyền thông của DiTuVippro lên mô hình OSI 7 tầng	17
+124 [table of figures] Hình 2.6. Mô hình Client–Server tổng quát của DiTuVippro	18
+125 [table of figures] Hình 2.7. Triển khai hai máy Client và một máy Server trên mạng LAN	19
+126 [table of figures] Hình 2.8. Hai Client trao đổi tin nhắn qua Server	19
+127 [table of figures] Hình 2.9. Biểu đồ ca sử dụng tổng quát theo góc nhìn Client–Server	20
+128 [table of figures] Hình 2.10. Biểu đồ ca sử dụng phân rã tầng kết nối và phiên	20
+129 [table of figures] Hình 2.11. Ca sử dụng quản lý hồ sơ, bạn bè và bài viết	21
+130 [table of figures] Hình 2.12. Ca sử dụng nhắn tin, quản lý nhóm, tệp và gọi thoại	21
+131 [table of figures] Hình 2.13. Quy trình xây dựng chương trình Server	22
+132 [table of figures] Hình 2.14. Quy trình xây dựng chương trình Client	22
+133 [table of figures] Hình 2.15. Server đa luồng phục vụ nhiều chương trình Client	23
+134 [table of figures] Hình 2.16. Biểu đồ hoạt động kết nối và đăng nhập	24
+135 [table of figures] Hình 2.17. Biểu đồ hoạt động gửi tin nhắn qua Server	24
+136 [table of figures] Hình 2.18. Trình tự xác thực LOGIN và thiết lập phiên trực tuyến	25
+137 [table of figures] Hình 2.19. Trình tự gửi SEND_MESSAGE, phát NEW_MESSAGE và xác nhận đã xem	25
+138 [table of figures] Hình 2.20. Trình tự gửi và tải tệp đính kèm qua TCP	26
+139 [table of figures] Hình 2.21. Cấu trúc các package Client, giao thức dùng chung và Server	27
+140 [table of figures] Hình 2.22. Các lớp trung tâm phía Server	27
+141 [table of figures] Hình 2.23. Các lớp Client và giao thức dùng chung	28
+142 [table of figures] Hình 2.24. ERD tài khoản, quan hệ và nội dung	28
+143 [table of figures] Hình 2.25. ERD hội thoại, tin nhắn và tệp đính kèm	29
+144 [table of figures] Hình 2.26. Hai máy trao đổi thông điệp qua Server theo các tầng OSI	30
+145 [table of figures] Hình 2.27. Đóng gói và tháo gói thông điệp SEND_MESSAGE	30
+146 [table of figures] Hình 2.28. Bắt tay TCP và kết thúc kết nối ở mức chương trình	31
+147 [table of figures] Hình 2.29. Chồng giao thức TCP/IP của DiTuVippro	31
+148 [table of figures] Hình 3.1. Giao diện cấu hình kết nối và đăng nhập	33
+149 [table of figures] Hình 3.2. Giao diện quản lý hồ sơ cá nhân	34
+150 [table of figures] Hình 3.3. Giao diện tìm kiếm và quản lý bạn bè	34
+151 [table of figures] Hình 3.4. Bảng tin và các thao tác tương tác bài viết	35
+152 [table of figures] Hình 3.5. Giao diện trò chuyện và chia sẻ tệp đa phương tiện	36
+153 [table of figures] Hình 3.6. Trình tự báo hiệu và truyền âm thanh cuộc gọi cá nhân	37
+154 [table of figures] Hình 3.7. Trình tự tham gia và trộn âm trong cuộc gọi nhóm	38
+157 [Normal] DANH MỤC BẢNG BIỂU
+158 [table of figures] Bảng 1.1. Các tầng trong mô hình tham chiếu OSI	3
+159 [table of figures] Bảng 1.2. Các tầng trong mô hình kiến trúc TCP/IP	4
+160 [table of figures] Bảng 1.3. So sánh mô hình Client – Server và Peer-to-Peer	6
+161 [table of figures] Bảng 2.1. Tổng hợp các nhóm chức năng chính của DiTuVippro	13
+162 [table of figures] Bảng 3.1. Môi trường và công cụ cài đặt hệ thống	32
+163 [table of figures] Bảng 3.2. Kết quả kiểm thử tự động của đồ án	39
+164 [table of figures] Bảng 3.3. Kịch bản kiểm thử tích hợp trên LAN	39
+166 [Normal] DANH MỤC CỤM TỪ VIẾT TẮT
+168 [Heading 1] LỜI MỞ ĐẦU
+169 [Normal] DiTuVippro là ứng dụng mạng xã hội desktop dành cho người dùng trong mạng LAN. Đề tài triển khai mô hình Client–Server để các máy trạm có thể kết bạn, chia sẻ bài viết, nhắn tin, gửi tệp và gọi thoại qua một máy chủ chung.
+170 [Normal] Ứng dụng dùng JavaFX cho giao diện, TCP Socket cho truyền thông và MySQL cho lưu trữ. Máy chủ phục vụ nhiều kết nối bằng nhóm luồng, quản lý phiên sau đăng nhập và định tuyến sự kiện đến người dùng trực tuyến. Dữ liệu trao đổi có dạng JSON UTF-8 theo từng dòng.
+171 [Normal] Mục tiêu của đồ án là áp dụng kiến thức lập trình mạng vào một hệ thống có tương tác nhiều người dùng. Các luồng kết nối, trao đổi tin, chia sẻ tệp và gọi nhóm cho thấy cách phối hợp phần mềm ở máy trạm, máy chủ và tầng dữ liệu.
+172 [Normal] Chương 1 trình bày cơ sở lý thuyết. Chương 2 mô tả kiến trúc, giao thức và các sơ đồ thiết kế của DiTuVippro. Chương 3 hướng dẫn cài đặt, sử dụng và kiểm thử ứng dụng.
+173 [Heading 1] CƠ SỞ LÝ THUYẾT VÀ CÔNG NGHỆ1
+174 [Heading 2] Sơ lược về lập trình mạng
+175 [Normal] Lập trình mạng (LTM) là lĩnh vực lập trình cho phép các ứng dụng trao đổi dữ liệu và phối hợp hoạt động thông qua mạng máy tính. Thông qua các giao thức và giao diện lập trình mạng, chương trình có thể thiết lập kết nối, gửi yêu cầu, tiếp nhận thông điệp và xử lý dữ liệu giữa các thiết bị hoặc tiến trình khác nhau. Lập trình mạng là nền tảng của nhiều ứng dụng hiện nay như mạng xã hội, hệ thống nhắn tin trực tuyến, ứng dụng chia sẻ dữ liệu và các dịch vụ Web.
+176 [Normal] Một ứng dụng mạng thường gồm nhiều thành phần giao tiếp với nhau theo những quy tắc thống nhất. Để quá trình trao đổi dữ liệu diễn ra chính xác, các thành phần cần sử dụng giao thức phù hợp, xác định cấu trúc thông điệp và xử lý những tình huống như kết nối bị gián đoạn, dữ liệu không hợp lệ hoặc phản hồi chậm. Trong mô hình TCP/IP, TCP và UDP là hai giao thức thuộc tầng giao vận, cung cấp các phương thức truyền dữ liệu khác nhau. Socket là giao diện lập trình cho phép ứng dụng sử dụng các giao thức này để giao tiếp qua mạng.
+177 [Normal] Tùy theo cách tổ chức và yêu cầu của hệ thống, ứng dụng mạng có thể được xây dựng theo nhiều mô hình khác nhau, phổ biến như Client–Server, Peer-to-Peer (P2P) và hệ thống phân tán. Mỗi mô hình có cách phân chia trách nhiệm, quản lý tài nguyên và tổ chức giao tiếp riêng.
+178 [Normal] Trong DiTuVippro, lập trình mạng được dùng để xây dựng giao tiếp giữa ứng dụng JavaFX và Java TCP Server. Máy chủ xử lý kết nối nhiều người dùng, trả phản hồi nghiệp vụ và chủ động gửi sự kiện đến người nhận. Bản tin được biểu diễn dưới dạng JSON UTF-8 theo từng dòng. Tài khoản, bài viết và lịch sử hội thoại được lưu tập trung trong MySQL.
+179 [Heading 2] Các mô hình trong lập trình mạng
+180 [Normal] Trong lập trình mạng, các mô hình được sử dụng để mô tả cách tổ chức giao tiếp, phân chia chức năng và trao đổi dữ liệu giữa các thành phần của hệ thống. Mỗi mô hình có cách tiếp cận riêng, từ phân chia quá trình truyền thông thành các tầng đến tổ chức vai trò giữa các máy tính. Việc tìm hiểu những mô hình này giúp lựa chọn kiến trúc phù hợp và làm rõ quá trình truyền dữ liệu trong ứng dụng mạng.
+182 [Heading 3] Mô hình tham chiếu OSI gồm 7 tầng
+IMAGE 183 rId17 (484, 591)
+184 [Caption] Hình .. Mô hình tham chiếu OSI gồm 7 tầng
+185 [Normal] Mô hình OSI (Open Systems Interconnection) là mô hình tham chiếu mô tả quá trình giao tiếp mạng thông qua bảy tầng chức năng. Mỗi tầng đảm nhiệm một nhiệm vụ nhất định, sử dụng dịch vụ của tầng bên dưới và cung cấp dịch vụ cho tầng bên trên. Cách tổ chức này giúp phân chia các chức năng mạng rõ ràng, thuận tiện cho việc nghiên cứu, thiết kế và xác định nguyên nhân sự cố.
+188 [Caption] Bảng .. Các tầng trong mô hình tham chiếu OSI
+190 [Normal] Khi gửi dữ liệu, thông tin từ tầng ứng dụng được chuyển xuống các tầng bên dưới để xử lý và truyền đi. Ở phía nhận, dữ liệu được chuyển ngược lên các tầng để tiếp tục xử lý. Quá trình này thường được mô tả bằng hai khái niệm là đóng gói và tháo gói dữ liệu.
+191 [Normal] Trong lập trình mạng, mô hình OSI giúp xác định chức năng của từng thành phần trong quá trình giao tiếp. Chẳng hạn, việc truyền dữ liệu giữa hai tiến trình liên quan đến tầng giao vận, trong khi cấu trúc và cách xử lý thông điệp thuộc về logic của tầng ứng dụng.
+192 [Heading 3] Mô hình TCP/IP gồm 4 tầng
+193 [Normal] TCP/IP là bộ giao thức nền tảng của Internet, đồng thời là mô hình phổ biến dùng để mô tả quá trình giao tiếp giữa các thiết bị trong mạng. Mô hình TCP/IP thường được trình bày với bốn tầng, mỗi tầng đảm nhiệm một nhóm chức năng cụ thể.
+IMAGE 194 rId18 (1188, 341)
+195 [Caption] Hình .. Mô hình kiến trúc mạng TCP/IP gồm 4 tầng
+197 [Caption] Bảng .. Các tầng trong mô hình kiến trúc TCP/IP
+199 [Normal] So với OSI, mô hình TCP/IP có cách phân chia thực tiễn hơn đối với bộ giao thức Internet. Ba tầng Application, Presentation và Session của OSI được gộp tương ứng vào tầng Application của TCP/IP; tầng Transport tương ứng với tầng Transport; tầng Network tương ứng với tầng Internet; còn hai tầng Data Link và Physical được bao quát trong tầng Network Access.
+IMAGE 200 rId19 (5650, 1550)
+201 [Caption] Hình .. Ánh xạ giữa mô hình tham chiếu OSI và mô hình TCP/IP
+203 [Normal] Hai mô hình có cách phân chia khác nhau nhưng bổ trợ cho nhau. OSI giúp giải thích chức năng theo từng tầng, trong khi TCP/IP gắn trực tiếp với các giao thức thường được sử dụng khi xây dựng ứng dụng mạng.
+204 [Normal] Trong đó, TCP cung cấp cơ chế truyền dữ liệu có thứ tự và hỗ trợ độ tin cậy; UDP truyền dữ liệu theo từng datagram mà không tự bảo đảm việc giao nhận. IP đảm nhiệm việc định địa chỉ và định tuyến gói tin.
+205 [Normal] Đối với DiTuVippro, mô hình TCP/IP là cơ sở để giải thích quá trình giao tiếp giữa Client và Server. TCP đảm nhiệm vận chuyển luồng byte, còn JSON và quy ước xuống dòng xác định cấu trúc cùng ranh giới của bản tin tầng ứng dụng.
+206 [Heading 3] Mô hình Client–Server
+207 [Normal] Client–Server là mô hình tổ chức ứng dụng mạng trong đó Client gửi yêu cầu sử dụng dịch vụ, còn Server tiếp nhận và xử lý yêu cầu đó. Server thường quản lý dữ liệu hoặc cung cấp các chức năng dùng chung, trong khi Client đảm nhiệm việc tương tác với người dùng và gửi yêu cầu đến Server.
+208 [Normal] Quá trình giao tiếp cơ bản gồm các bước:
+209 [List Paragraph] Client thiết lập kết nối đến Server.
+210 [List Paragraph] Client gửi thông điệp yêu cầu qua kết nối.
+211 [List Paragraph] Server tiếp nhận và phân tích thông điệp.
+212 [List Paragraph] Server thực hiện xử lý nghiệp vụ tương ứng.
+213 [List Paragraph] Server gửi kết quả hoặc phản hồi về Client.
+IMAGE 214 rId20 (737, 431)
+215 [Caption] Hình .. Mô hình kiến trúc Client – Server
+216 [Normal] Ưu điểm của mô hình Client–Server là tập trung việc xử lý và quản lý dữ liệu tại Server, giúp thống nhất nghiệp vụ và thuận tiện cho việc quản lý hệ thống. Tuy nhiên, Server có thể trở thành điểm nghẽn hoặc điểm lỗi tập trung nếu không được thiết kế phù hợp.
+217 [Normal] Trong DiTuVippro, JavaFX Client chủ động kết nối tới máy chủ. Server đọc bản tin, xác định phiên và chuyển yêu cầu tới thành phần nghiệp vụ. Phản hồi và sự kiện được gửi về máy trạm qua TCP Socket. Hai máy trạm trao đổi thông qua Server bằng mã người dùng hoặc mã hội thoại.
+218 [Heading 3] 1.2.4. Mô hình Peer-to-Peer (P2P)
+219 [Normal] Peer-to-Peer là mô hình mạng trong đó các nút có thể trực tiếp cung cấp và sử dụng tài nguyên của nhau. Tùy thuộc vào thiết kế, một nút có thể vừa đóng vai trò cung cấp dịch vụ vừa sử dụng dịch vụ do các nút khác cung cấp.
+220 [Normal] P2P có ưu điểm là có thể tận dụng tài nguyên của nhiều nút và giảm sự phụ thuộc vào một máy chủ trung tâm. Tuy nhiên, mô hình này cũng đặt ra những thách thức trong việc tìm kiếm nút, quản lý dữ liệu, xác thực, đồng bộ và xử lý khi các nút tham gia hoặc rời khỏi mạng.
+221 [Caption] Bảng .. So sánh mô hình Client – Server và Peer-to-Peer
+223 [Normal] P2P thường được sử dụng trong các hệ thống chia sẻ tài nguyên hoặc truyền dữ liệu trực tiếp giữa các nút. Tuy nhiên, không phải ứng dụng nào có chức năng nhắn tin hay chia sẻ tệp cũng là hệ thống P2P; điều này phụ thuộc vào kiến trúc giao tiếp thực tế.
+224 [Normal] Đối với DiTuVippro, máy trạm đi qua Server để trao đổi tin nhắn, ảnh và tệp. Máy chủ đảm nhiệm lưu trữ và định tuyến. Vì thế mô hình Client–Server là cơ sở khi phân tích các luồng của hệ thống.
+226 [Heading 3] 1.2.5. Mô hình hệ thống phân tán
+227 [Normal] Hệ thống phân tán là hệ thống gồm nhiều máy tính hoặc tiến trình độc lập phối hợp với nhau thông qua mạng để thực hiện một mục tiêu chung. Các thành phần có thể nằm trên những máy khác nhau, sử dụng tài nguyên riêng và trao đổi thông tin thông qua cơ chế giao tiếp được thống nhất.
+228 [Normal] Một số đặc điểm quan trọng của hệ thống phân tán gồm khả năng phối hợp giữa các thành phần, chia sẻ tài nguyên, xử lý đồng thời và hỗ trợ mở rộng. Tuy nhiên, hệ thống cũng phải giải quyết các vấn đề như độ trễ mạng, lỗi kết nối, đồng bộ dữ liệu, tính nhất quán và khả năng tiếp tục hoạt động khi một thành phần gặp sự cố.
+229 [Normal] Client–Server và P2P là những cách tổ chức giao tiếp có thể xuất hiện trong hệ thống phân tán. Tuy nhiên, hai khái niệm này không hoàn toàn đồng nghĩa với hệ thống phân tán: Client–Server mô tả vai trò giao tiếp giữa Client và Server, còn hệ thống phân tán nhấn mạnh sự phối hợp giữa nhiều thành phần độc lập qua mạng.
+230 [Normal] Client và Server của DiTuVippro có thể chạy trên các máy khác nhau. Trong mô hình triển khai cơ bản, một máy chủ xử lý kết nối và truy cập MySQL để lấy dữ liệu dùng chung cho các phiên máy trạm.
+232 [Heading 2] Các giao thức mạng
+233 [Normal] Giao thức mạng là tập hợp các quy tắc quy định cách các thiết bị và ứng dụng trao đổi dữ liệu qua mạng máy tính. Mỗi giao thức đảm nhiệm một vai trò nhất định trong quá trình truyền thông, từ truyền dữ liệu giữa các tiến trình đến quy định cách ứng dụng gửi yêu cầu và nhận phản hồi. Trong mô hình TCP/IP, TCP và UDP thuộc tầng giao vận, còn HTTP thuộc tầng ứng dụng.
+234 [Normal] Trong DiTuVippro, TCP Socket được dùng cho xác thực, quản lý dữ liệu, tin nhắn, tệp và truyền khung thoại. UDP và HTTP là các giao thức tham chiếu để giải thích sự khác biệt giữa datagram, luồng byte và giao thức yêu cầu – phản hồi tầng ứng dụng.
+235 [Heading 3] 1.3.1. Giao thức UDP (User Datagram Protocol)
+236 [Normal] UDP (User Datagram Protocol) là giao thức thuộc tầng giao vận trong mô hình TCP/IP, cho phép truyền dữ liệu dưới dạng các datagram mà không cần thiết lập kết nối trước. Mỗi datagram UDP có phần tiêu đề dài 8 byte, gồm bốn trường: cổng nguồn, cổng đích, độ dài và checksum, tiếp theo là phần dữ liệu.
+237 [Normal] Khác với TCP, UDP không tự bảo đảm dữ liệu được chuyển đến đích, không tự truyền lại các datagram bị mất và không bảo đảm thứ tự nhận dữ liệu. Do không thực hiện các cơ chế xác nhận và truyền lại như TCP, UDP có cách thức truyền dữ liệu đơn giản, phù hợp với những chức năng ưu tiên độ trễ thấp hoặc có cơ chế xử lý riêng ở tầng ứng dụng.
+238 [Normal] Một số ứng dụng sử dụng UDP
+239 [Normal] UDP phù hợp với những ứng dụng truyền dữ liệu ngắn, chấp nhận bỏ dữ liệu cũ hoặc tự quản lý độ tin cậy. Các ví dụ dưới đây minh họa những yêu cầu thường gặp khi cân nhắc lựa chọn UDP.
+240 [List Paragraph] Khám phá thiết bị trong LAN có thể dùng gói quảng bá, để máy gửi tìm dịch vụ khi chưa biết địa chỉ cụ thể.
+241 [List Paragraph] Trạng thái tạm thời như vị trí trong trò chơi có thể ưu tiên dữ liệu cập nhật gần nhất, với cơ chế xử lý mất gói ở ứng dụng.
+242 [List Paragraph] Ứng dụng thoại theo thời gian thực có thể dùng UDP kết hợp cơ chế bù trễ, phát theo nhịp và xử lý khung bị mất.
+243 [List Paragraph] Với dữ liệu hình ảnh theo thời gian thực, ứng dụng cần quản lý thứ tự và lựa chọn cách xử lý nếu một phần dữ liệu đến muộn hoặc không đến.
+244 [Normal] Khi dùng UDP, các cơ chế đo độ trễ, kiểm tra thứ tự hoặc yêu cầu truyền lại được thiết kế theo tính chất của ứng dụng. Một bản tin điều khiển và một khung âm thanh có thể có yêu cầu giao nhận khác nhau.
+245 [Normal] DiTuVippro truyền cả báo hiệu lẫn khung PCM qua TCP Server. Các kiến thức về Datagram Socket trong mục này làm cơ sở so sánh cơ chế giao tiếp.
+246 [Heading 3] 1.3.2. Giao thức TCP (Transmission Control Protocol)
+247 [Normal] TCP (Transmission Control Protocol) là giao thức thuộc tầng giao vận, cung cấp cơ chế truyền dữ liệu hướng kết nối giữa hai tiến trình. TCP được sử dụng rộng rãi trong các ứng dụng cần dữ liệu được truyền nhận tin cậy, chẳng hạn trao đổi thông tin, truy cập Web và truyền tệp.
+IMAGE 248 rId21 (960, 740)
+249 [Caption] Hình .. Quá trình bắt tay ba bước (Three-way Handshake) của giao thức TCP
+250 [Normal] Trước khi truyền dữ liệu, hai đầu kết nối TCP thực hiện quá trình bắt tay ba bước (three-way handshake), gồm SYN, SYN-ACK và ACK. Quá trình này giúp thiết lập kết nối và đồng bộ các thông tin cần thiết giữa hai đầu. Khi truyền dữ liệu, TCP sử dụng số thứ tự, xác nhận, cơ chế truyền lại và điều khiển luồng để hỗ trợ việc chuyển giao dữ liệu đầy đủ và đúng thứ tự. Khi kết thúc kết nối, hai đầu thực hiện các bước đóng kết nối theo quy định của TCP.
+252 [Normal] TCP cung cấp dữ liệu dưới dạng luồng byte liên tục (byte stream). Điều này có nghĩa TCP không giữ nguyên ranh giới của từng thông điệp do ứng dụng gửi. Một thông điệp có thể được nhận thành nhiều phần, hoặc dữ liệu của nhiều thông điệp có thể được đọc trong cùng một lần nhận. Do đó, ứng dụng cần tự định nghĩa cơ chế xác định ranh giới thông điệp.
+253 [Normal] Ưu điểm của TCP là hỗ trợ truyền dữ liệu tin cậy và có thứ tự, phù hợp với các ứng dụng cần duy trì tính nhất quán của thông tin. Hạn chế của TCP là cần thiết lập kết nối và có chi phí xử lý liên quan đến xác nhận, truyền lại và điều khiển luồng. Tuy nhiên, những đặc điểm này không đồng nghĩa TCP không thể được sử dụng trong ứng dụng thời gian thực; việc lựa chọn giao thức phụ thuộc vào yêu cầu và cách thiết kế hệ thống.
+254 [Normal] Áp dụng TCP trong DiTuVippro
+255 [Normal] DiTuVippro sử dụng TCP cho giao tiếp giữa Client và Server. Client nhập IP và cổng, mở kết nối và gửi các yêu cầu nghiệp vụ. Cổng mặc định là 5000, cấu hình qua server.port.
+256 [Normal] NetworkClient quản lý socket ở phía máy trạm. ServerManager tiếp nhận kết nối và giao cho ClientHandler. Các Service xử lý nghiệp vụ. DAO truy xuất MySQL, còn FileService lưu dữ liệu nhị phân trên máy chủ.
+257 [Normal] Lớp Packet là cấu trúc chung của thông điệp. Gson chuyển đổi dữ liệu giữa đối tượng Java và JSON. Các kiểu LOGIN, CREATE_POST, SEND_FRIEND_REQUEST và SEND_MESSAGE biểu diễn thao tác ứng dụng tương ứng.
+258 [Normal] Phía gửi dùng BufferedWriter ghi JSON rồi thêm ký tự xuống dòng. Phía nhận gọi BufferedReader.readLine() để lấy trọn bản tin. Cặp requestId giúp NetworkClient ghép phản hồi với thao tác đang chờ.
+259 [Normal] Cùng một socket có thể truyền yêu cầu, phản hồi và sự kiện. Mô hình này hỗ trợ cập nhật tin nhắn, thông báo và trạng thái phiên trong khi người dùng tiếp tục thao tác trên máy trạm.
+260 [Heading 3] 1.3.3. Giao thức HTTP (Hypertext Transfer Protocol)
+261 [Normal] HTTP (Hypertext Transfer Protocol) là giao thức thuộc tầng ứng dụng, được sử dụng phổ biến trong các hệ thống Web để trao đổi dữ liệu giữa Client và Server. HTTP hoạt động theo mô hình yêu cầu – phản hồi (Request–Response): Client gửi yêu cầu đến Server, Server tiếp nhận, xử lý và gửi phản hồi tương ứng. Dữ liệu trao đổi thông qua HTTP có thể bao gồm văn bản, hình ảnh, tệp và nhiều loại nội dung khác.
+262 [Normal] Một thông điệp HTTP thường gồm phương thức yêu cầu, đường dẫn tài nguyên, các trường tiêu đề (Headers) và phần nội dung (Body) nếu có. Một số phương thức phổ biến gồm GET, POST, PUT và DELETE, lần lượt phục vụ các thao tác truy xuất, gửi, cập nhật và xóa tài nguyên. HTTP được sử dụng rộng rãi trong hoạt động xây dựng website và API để hỗ trợ giao tiếp giữa ứng dụng phía Client và máy chủ.
+263 [Normal] Trong DiTuVippro, giao thức ứng dụng được quy định bằng Packet JSON theo dòng trên TCP Socket. Các thao tác lấy bảng tin, tải ảnh và tải tệp dùng các loại Packet của dự án.
+264 [Normal] HTTP định nghĩa phương thức, đường dẫn, trường tiêu đề và quy tắc phản hồi. Trong giao thức DiTuVippro, PacketType chọn nghiệp vụ, requestId giúp ghép phản hồi, còn nội dung data phụ thuộc từng thao tác.
+265 [Normal] TCP và UDP cung cấp các cơ chế giao vận. HTTP mô tả quy tắc trao đổi ở tầng ứng dụng. Khi phân tích một chương trình mạng, cần xác định riêng giao thức ứng dụng và phương thức vận chuyển được sử dụng.
+266 [Heading 2] 1.4. Một số cơ chế và phương thức giao tiếp mạng
+267 [Heading 3] 1.4.1. Java RMI (Remote Method Invocation)
+268 [Normal] Java RMI là cơ chế cho phép một chương trình Java gọi phương thức của đối tượng đang chạy trên một máy ảo Java khác thông qua mạng. RMI hỗ trợ xây dựng các ứng dụng phân tán, giúp các chương trình trao đổi dữ liệu và thực hiện chức năng từ xa mà không cần tự xử lý toàn bộ quá trình truyền nhận thông điệp.
+269 [Normal] DiTuVippro gọi nghiệp vụ bằng cách gửi Packet đến Server. ClientHandler phân nhánh theo PacketType rồi gọi các lớp Service ở phía máy chủ.
+270 [Heading 3] 1.4.2. Unicast, Multicast và Broadcast
+271 [Normal (Web)] Unicast, Multicast và Broadcast là ba phương thức phân phối dữ liệu trong mạng máy tính:
+272 [Normal (Web)] Unicast: Truyền dữ liệu từ một nguồn đến một đích cụ thể, thường được sử dụng trong giao tiếp giữa client và server.
+273 [Normal (Web)] Multicast: Gửi dữ liệu từ một nguồn đến một nhóm thiết bị đã tham gia nhóm multicast, phù hợp với các ứng dụng cần phân phối dữ liệu cho nhiều thiết bị.
+274 [Normal (Web)] Broadcast: Gửi dữ liệu đến các thiết bị trong phạm vi mạng hỗ trợ quảng bá, thường được sử dụng trong một số hoạt động khám phá thiết bị hoặc trao đổi thông tin trong mạng cục bộ.
+275 [Normal (Web)] Các kết nối trong DiTuVippro là unicast TCP giữa từng máy trạm và máy chủ. Khi cần phát sự kiện đến nhiều người, Server gửi riêng trên từng socket đích đang trực tuyến.
+276 [Heading 2] 1.5. Ngôn ngữ lập trình Java
+277 [Normal] Java là ngôn ngữ lập trình bậc cao, hỗ trợ lập trình hướng đối tượng và được sử dụng rộng rãi trong phát triển các ứng dụng desktop, ứng dụng doanh nghiệp và hệ thống mạng. Một đặc điểm nổi bật của Java là chương trình sau khi biên dịch thành bytecode có thể thực thi trên các nền tảng hỗ trợ Java Virtual Machine (JVM). Điều này góp phần tăng tính linh hoạt và khả năng triển khai ứng dụng trên nhiều môi trường khác nhau.
+278 [Normal] Java cung cấp hệ thống thư viện phong phú, hỗ trợ nhiều chức năng cần thiết trong quá trình xây dựng ứng dụng mạng. Trong đó, gói java.net cung cấp các lớp phục vụ giao tiếp qua mạng, đặc biệt là cơ chế truyền thông dựa trên TCP Socket. Một số lớp quan trọng gồm:
+279 [List Paragraph] Socket: Được sử dụng ở phía client để thiết lập kết nối với máy chủ và trao đổi dữ liệu thông qua kết nối TCP.
+280 [List Paragraph] ServerSocket: Được sử dụng ở phía server để lắng nghe các yêu cầu kết nối đến từ client và chấp nhận kết nối khi có yêu cầu phù hợp.
+281 [List Paragraph] InetAddress: Cung cấp các phương thức làm việc với địa chỉ IP và thông tin địa chỉ của máy chủ hoặc thiết bị mạng.
+282 [Normal] Bên cạnh đó, Java cung cấp các luồng nhập và xuất dữ liệu như InputStream và OutputStream, cho phép chương trình đọc và ghi dữ liệu qua kết nối mạng. Khi kết hợp Socket với các luồng dữ liệu, ứng dụng có thể xây dựng quy trình trao đổi thông tin giữa client và server. Đối với giao tiếp dựa trên TCP, cần có cơ chế xác định ranh giới thông điệp phù hợp vì TCP cung cấp luồng byte, không tự bảo đảm mỗi lần đọc tương ứng với một thông điệp hoàn chỉnh.
+283 [Normal] Một ưu điểm khác của Java là hỗ trợ lập trình đa luồng thông qua các cơ chế như Thread và ExecutorService. Trong ứng dụng mạng, đa luồng có thể được sử dụng để xử lý nhiều kết nối hoặc tác vụ đồng thời, giúp server phục vụ nhiều client mà không phải thực hiện toàn bộ công việc theo một trình tự duy nhất. Tuy nhiên, hiệu quả của phương pháp này phụ thuộc vào cách tổ chức luồng, quản lý tài nguyên và đồng bộ dữ liệu trong chương trình.
+284 [Normal] Ngoài các chức năng giao tiếp mạng, Java còn hỗ trợ tổ chức chương trình thành các lớp và thành phần có nhiệm vụ riêng biệt. Cách tổ chức này giúp phân tách xử lý nghiệp vụ, giao tiếp mạng và quản lý dữ liệu, từ đó thuận lợi hơn cho việc bảo trì, kiểm thử và mở rộng hệ thống.
+285 [Normal] Trong DiTuVippro, Java 17 được dùng cho Client và Server. JavaFX phụ trách giao diện, java.net cung cấp Socket và ServerSocket, còn ExecutorService tổ chức các worker. Java Sound hỗ trợ thu và phát PCM, JDBC kết nối với MySQL và Gson chuyển đổi Packet sang JSON.
+286 [Normal] Nhìn chung, Java phù hợp với việc phát triển ứng dụng mạng nhờ hỗ trợ giao tiếp TCP, xử lý dữ liệu, lập trình đa luồng và tổ chức chương trình theo hướng đối tượng. Các thư viện có sẵn giúp giảm khối lượng công việc phải xây dựng từ đầu, đồng thời hỗ trợ phát triển những ứng dụng có cấu trúc rõ ràng và dễ bảo trì.
+287 [Heading 1] PHÂN TÍCH VÀ THIẾT KẾ HỆ THỐNG2
+288 [Heading 2] 2.1. Giới thiệu sơ lược bài toán cần thực hiện
+289 [Normal] DiTuVippro là ứng dụng mạng xã hội mini dành cho máy tính để bàn trong mạng LAN. Bài toán đặt ra là để nhiều người dùng trên các máy khác nhau đăng ký tài khoản, kết bạn, chia sẻ bài viết và giao tiếp qua một máy chủ chung. Người nhận có thể thấy tin và thông báo trong phiên hiện tại. Khi họ ngoại tuyến, máy chủ vẫn lưu dữ liệu để đồng bộ vào lần đăng nhập sau.
+290 [Normal] Từ góc độ lập trình mạng, hệ thống cần xử lý đồng thời nhiều kết nối, giữ được định danh của từng phiên và phân biệt phản hồi với sự kiện thời gian thực. Máy chủ phải tìm được socket của người nhận mà không yêu cầu máy gửi biết IP của họ. Các thao tác như gửi tin, đăng bài và chấp nhận lời mời đều đi qua máy chủ để dữ liệu có một nguồn thống nhất.
+291 [Caption] Bảng .. Tổng hợp các nhóm chức năng chính của DiTuVippro
+292 [Heading 2] 2.2. Mô hình tổng quát Client–Server
+293 [Normal] Mỗi JavaFX Client có controller phụ trách giao diện và NetworkClient quản lý kết nối. Phía Server tiếp nhận socket, xác định yêu cầu theo PacketType và gọi lớp xử lý nghiệp vụ. Hai đầu dùng cùng các lớp Packet, Request và Response để thống nhất cấu trúc. Các package này cùng nằm trong mã nguồn Maven, với Client và Server có điểm khởi chạy riêng.
+IMAGE 294 rId22 (1247, 851)
+295 [Caption] Hình .. Kiến trúc phân tầng Client, Server và giao thức dùng chung của DiTuVippro
+296 [Normal] NetworkClient chuyển Packet thành JSON UTF-8, thêm ký tự xuống dòng và ghi vào kết nối TCP. ClientHandler đọc đủ một dòng trước khi giải mã. Ở chiều trả về, Server có thể vừa hoàn thành yêu cầu của máy gửi vừa chủ động gửi sự kiện đến phiên khác, chẳng hạn khi có tin nhắn mới hoặc lời mời kết bạn.
+IMAGE 297 rId23 (1424, 822)
+298 [Caption] Hình .. Luồng trao đổi thông tin giữa Client và Server qua TCP Socket
+299 [Normal] NetworkClient dùng requestId để ghép phản hồi với CompletableFuture đang chờ. Những gói không ghép được chuyển cho ClientEventDispatcher. Nhờ đó sự kiện thời gian thực vẫn đến giao diện trong lúc Client chờ phản hồi cho một thao tác khác.
+300 [Heading 2] 2.3. Nguyên lý hoạt động của giao thức TCP và UDP
+301 [Normal] Giao tiếp bằng Stream Socket
+302 [Normal] Client mở Socket đến địa chỉ IP và cổng của Server. Ở phía nhận, ServerSocket.accept() trả về một socket đã kết nối để ClientHandler quản lý. TCP giữ thứ tự byte, trong khi tầng ứng dụng tự quy định ranh giới bản tin. Mỗi Packet được viết trên một dòng JSON, kết thúc bằng ký tự xuống dòng. Hàm readLine() lấy trọn dòng trước khi Gson giải mã.
+IMAGE 303 rId24 (1407, 575)
+304 [Caption] Hình .. Quy trình giao tiếp Client–Server sử dụng Stream Socket
+305 [Normal] Vòng đọc và vòng xử lý giao diện có nhiệm vụ riêng. Luồng đọc nhận phản hồi và sự kiện từ Server. Controller chuyển việc cập nhật JavaFX về luồng giao diện khi cần. Nếu kết nối bị đứt, các yêu cầu chưa hoàn tất sẽ nhận lỗi, giúp giao diện tránh chờ kết quả từ một socket đã đóng.
+306 [Normal] Giao tiếp bằng Datagram Socket
+307 [Normal] UDP truyền từng datagram. Máy gửi có thể gửi dữ liệu mà không thiết lập một phiên TCP từ trước, và máy nhận đọc theo từng datagram. Ứng dụng sử dụng UDP phải tự xử lý các yêu cầu về mất gói, thứ tự và truyền lại nếu nghiệp vụ cần những bảo đảm đó.
+IMAGE 308 rId25 (839, 663)
+309 [Caption] Hình .. Quy trình giao tiếp Datagram Socket trong mô hình tham chiếu UDP
+310 [Normal] Trong phạm vi DiTuVippro, cổng TCP của máy chủ vận chuyển dữ liệu tài khoản, tin nhắn, tệp và khung thoại. Người dùng nhập địa chỉ máy chủ trên màn hình đăng nhập. Sơ đồ UDP minh họa kiến thức giao vận dùng để phân tích lựa chọn kỹ thuật cho đồ án.
+311 [Heading 2] 2.4. Phân tích quá trình truyền thông qua mô hình OSI 7 tầng
+312 [Heading 3] 2.4.1. Tổng quan quá trình trao đổi thông điệp
+313 [Normal] Khi người dùng gửi tin, ChatController đóng gói nội dung và đích nhận. NetworkClient tuần tự hóa Packet thành JSON và ghi vào luồng TCP. Hệ điều hành đảm nhiệm vận chuyển dữ liệu qua giao thức TCP, IP và mạng cục bộ. Tại máy chủ, ClientHandler đọc bản tin, sử dụng thông tin phiên để xác định người gửi và gọi ChatService để lưu tin.
+314 [Heading 3] 2.4.2. Phân tích quá trình truyền thông qua mô hình OSI 7 tầng
+IMAGE 315 rId26 (665, 1508)
+316 [Caption] Hình .. Ánh xạ quá trình truyền thông của DiTuVippro lên mô hình OSI 7 tầng
+317 [Normal] Ở tầng Ứng dụng, SEND_MESSAGE thể hiện thao tác gửi tin và NEW_MESSAGE thể hiện sự kiện cập nhật. Góc nhìn Trình diễn tương ứng với mã hóa JSON UTF-8 và biểu diễn Base64 cho trường nhị phân. Góc nhìn Phiên tương ứng với trạng thái đăng nhập do ClientHandler duy trì trên kết nối hiện tại. Đây là ánh xạ chức năng khi phân tích, với cả ba nhóm trách nhiệm được hiện thực trong mã ứng dụng.
+318 [Normal] Ở các tầng dưới, TCP đảm nhiệm luồng byte và cổng đích, IP đưa gói đến địa chỉ máy chủ, Ethernet hoặc Wi-Fi truyền qua liên kết cục bộ, còn tầng Vật lý mang tín hiệu trên môi trường truyền. Chức năng của mỗi tầng giải thích một nhóm sự cố khác nhau, từ sai IP và cổng đến gói tin hợp lệ về mặt mạng nhưng bị từ chối ở tầng nghiệp vụ.
+319 [Heading 3] 2.4.3. Liên hệ với hệ thống DiTuVippro
+320 [Normal] Một bản tin đến Server đầy đủ chỉ chứng minh dữ liệu đã đi qua kết nối. Kết quả người dùng thấy còn phụ thuộc xác thực phiên, điều kiện gửi và việc ghi dữ liệu. Vì vậy giao diện kiểm tra riêng trạng thái kết nối và trạng thái của mỗi thao tác thông qua phản hồi tương ứng.
+321 [Heading 2] 2.5. Phân tích và thiết kế hệ thống
+322 [Heading 3] 2.5.1. Kiến trúc và mô hình triển khai Client–Server
+323 [Normal] Máy chủ giữ vai trò trung tâm, gồm vòng tiếp nhận kết nối, nhóm luồng xử lý, lớp nghiệp vụ và tầng lưu trữ. MySQL giữ dữ liệu quan hệ, còn thư mục server-data chứa ảnh, tệp và âm thanh đã tải lên. Client giao tiếp với Server qua socket, thực hiện thao tác nghiệp vụ bằng các bản tin đã quy ước.
+IMAGE 324 rId27 (1015, 1400)
+325 [Caption] Hình .. Mô hình Client–Server tổng quát của DiTuVippro
+326 [Normal] ServerManager phân mỗi socket đã chấp nhận cho một ClientHandler. Sau khi đăng nhập, userId được ánh xạ tới phiên trong OnlineUserManager. Các Service có thể yêu cầu gửi sự kiện tới userId cụ thể, qua đó tách định danh người dùng khỏi địa chỉ LAN của máy đang đăng nhập.
+IMAGE 327 rId28 (1537, 387)
+328 [Caption] Hình .. Triển khai hai máy Client và một máy Server trên mạng LAN
+329 [Normal] Máy A chạy Server và truy cập MySQL. Máy B và máy C dùng cùng IP của máy A và cổng đã cấu hình, mặc định là 5000. Địa chỉ khác nhau của hai máy trạm được quản lý ở kết nối TCP. Định tuyến nghiệp vụ dựa vào tài khoản của phiên.
+IMAGE 330 rId29 (1110, 692)
+331 [Caption] Hình .. Hai Client trao đổi tin nhắn qua Server
+332 [Normal] Khi A gửi tin cho B, Server lưu tin, trả phản hồi cho A và đẩy sự kiện cho B nếu B đang trực tuyến. Khi B đang ngoại tuyến, dữ liệu đã lưu có thể đọc lại qua GET_MESSAGES. Việc lưu trước khi thông báo giữ cho lịch sử và cập nhật trực tuyến cùng tham chiếu một bản ghi.
+333 [Heading 3] 2.5.2. Phân tích tác nhân và yêu cầu hệ thống theo mô hình Client–Server
+334 [Normal] Khách có thể kiểm tra kết nối, đăng ký và đăng nhập. Thành viên đã đăng nhập sử dụng các nhóm chức năng hồ sơ, bạn bè, bảng tin, trò chuyện, gọi thoại và thông báo. Chủ nhóm là thành viên có quyền quản lý thành viên trong hội thoại nhóm tương ứng.
+IMAGE 335 rId30 (1048, 1303)
+336 [Caption] Hình .. Biểu đồ ca sử dụng tổng quát theo góc nhìn Client–Server
+IMAGE 337 rId31 (816, 774)
+338 [Caption] Hình .. Biểu đồ ca sử dụng phân rã tầng kết nối và phiên
+339 [Normal] Kết nối TCP giúp thiết lập đường truyền. Đăng nhập tạo phiên làm việc có định danh. Khi đăng xuất hoặc ngắt kết nối, trạng thái trực tuyến cần được cập nhật để những người dùng còn lại thấy thông tin phù hợp.
+IMAGE 340 rId32 (836, 880)
+341 [Caption] Hình .. Ca sử dụng quản lý hồ sơ, bạn bè và bài viết
+342 [Normal] Các thao tác hồ sơ, bạn bè và bài viết làm thay đổi trạng thái lưu trong MySQL. Ví dụ, yêu cầu chấp nhận lời mời cập nhật quan hệ bạn bè và có thể gửi sự kiện FRIEND_ACCEPTED đến người đã gửi lời mời. Dữ liệu bảng tin và ảnh được lấy qua các yêu cầu GET_FEED và GET_POST_IMAGE.
+IMAGE 343 rId33 (1093, 860)
+344 [Caption] Hình .. Ca sử dụng nhắn tin, quản lý nhóm, tệp và gọi thoại
+345 [Normal] Luồng hội thoại có phân quyền theo thành viên. Chủ nhóm có thể xóa thành viên theo quy tắc của ChatService. Tệp và tin nhắn thoại dùng cùng hội thoại, với fileId để tải dữ liệu khi cần. Cuộc gọi cá nhân hoặc nhóm có gói báo hiệu và khung âm thanh riêng.
+346 [Heading 3] 2.5.3. Quy trình xây dựng chương trình TCP
+347 [Normal] Máy chủ đọc cấu hình, tạo pool JDBC, mở ServerSocket rồi chuyển các kết nối đã chấp nhận vào ExecutorService. Nhóm luồng cố định có kích cỡ cấu hình qua server.maxThreads, mặc định 100. Vòng accept() tiếp tục nhận máy trạm trong khi các worker phục vụ những phiên đã mở.
+IMAGE 348 rId34 (769, 1019)
+349 [Caption] Hình .. Quy trình xây dựng chương trình Server
+350 [Normal] Máy trạm đọc địa chỉ từ giao diện, gọi Socket.connect(), khởi tạo luồng đọc và ghi UTF-8 rồi bắt đầu nhận bản tin. Khi gửi yêu cầu cần phản hồi, NetworkClient lưu requestId trước khi ghi xuống socket. Cơ chế này giúp luồng đọc liên hệ đúng kết quả ngay khi gói phản hồi đến.
+IMAGE 351 rId35 (1059, 859)
+352 [Caption] Hình .. Quy trình xây dựng chương trình Client
+IMAGE 353 rId36 (1019, 967)
+354 [Caption] Hình .. Server đa luồng phục vụ nhiều chương trình Client
+355 [Normal] Mỗi ClientHandler đọc tuần tự từ socket của mình. Những phiên khác có thể gửi yêu cầu đồng thời nên các thành phần chia sẻ cần quản lý tài nguyên chung. HikariCP giúp tái sử dụng kết nối JDBC cho các thao tác cơ sở dữ liệu. Thông tin trực tuyến giữ ánh xạ userId về handler để Server chủ động gửi sự kiện khi cần.
+356 [Normal] Khi Client rời đi, Server đóng tài nguyên gắn với phiên và cập nhật hiện diện. Khi phần đọc của máy trạm dừng vì socket đã ngắt, NetworkClient hoàn tất lỗi các yêu cầu đang chờ và báo trạng thái về giao diện. Người dùng có thể kết nối lại để tải dữ liệu đã lưu.
+357 [Heading 3] 2.5.4. Mô hình hóa hành vi và tương tác
+IMAGE 358 rId37 (1360, 981)
+359 [Caption] Hình .. Biểu đồ hoạt động kết nối và đăng nhập
+360 [Normal] Điểm quyết định thứ nhất là có mở được socket đến máy chủ hay không. Điểm thứ hai là tài khoản có hợp lệ hay không. Client gửi thông tin đăng nhập qua LOGIN. Chỉ khi Server chấp nhận, giao diện mới chuyển sang màn hình chính.
+IMAGE 361 rId38 (1524, 1093)
+362 [Caption] Hình .. Biểu đồ hoạt động gửi tin nhắn qua Server
+363 [Normal] Khi gửi tin, máy chủ kiểm tra ngữ cảnh hội thoại và tính hợp lệ của yêu cầu. Với tin nhắn hợp lệ, quá trình lưu trữ và quá trình đẩy tới người nhận là hai bước. Trạng thái ngoại tuyến ảnh hưởng đến khả năng đẩy tức thời, còn tin đã lưu vẫn có trong lịch sử.
+IMAGE 364 rId39 (1576, 986)
+365 [Caption] Hình .. Trình tự xác thực LOGIN và thiết lập phiên trực tuyến
+366 [Normal] ClientHandler chuyển dữ liệu đăng nhập cho AuthService. Sau khi đối chiếu mật khẩu với giá trị băm BCrypt, Server gắn userId với kết nối và phản hồi LOGIN_SUCCESS. Trường hợp thông tin không hợp lệ trả LOGIN_FAILED. Hai phản hồi sử dụng requestId của yêu cầu để máy trạm xử lý đúng thao tác.
+IMAGE 367 rId40 (1312, 822)
+368 [Caption] Hình .. Trình tự gửi SEND_MESSAGE, phát NEW_MESSAGE và xác nhận đã xem
+369 [Normal] Khi B mở hội thoại, MESSAGE_SEEN báo mốc đọc qua Server. Máy chủ xác minh B thuộc hội thoại, cập nhật dữ liệu đọc và thông báo cho các thành viên trực tuyến khác. Giao diện của A dựa vào cập nhật này để đồng bộ trạng thái đã xem.
+IMAGE 370 rId41 (1929, 804)
+371 [Caption] Hình .. Trình tự gửi và tải tệp đính kèm qua TCP
+372 [Normal] Với ảnh, tài liệu hoặc tin nhắn thoại, request SEND_MESSAGE chứa dữ liệu Base64. Server giải mã và lưu byte vào kho tệp, ghi metadata rồi gắn fileId với bản tin. Người nhận tải tệp bằng DOWNLOAD_FILE. Phản hồi trả tên, MIME và dữ liệu Base64 để Client giải mã lại.
+373 [Normal] Hệ thống kiểm tra giới hạn riêng cho ảnh hoặc tin thoại là 10 MiB, cho tệp thông thường là 25 MiB trong luồng đính kèm tin nhắn. Tin thoại được ghi thành WAV với thời lượng tối đa 60 giây. Việc dùng cùng một socket giúp thao tác tải tệp dùng chung phiên đăng nhập và cấu trúc bản tin, nhưng tệp lớn có thể giữ đường gửi lâu hơn các gói ngắn.
+374 [Heading 3] 2.5.5. Mô hình cấu trúc các lớp và cơ sở dữ liệu
+IMAGE 375 rId42 (1671, 936)
+376 [Caption] Hình .. Cấu trúc các package Client, giao thức dùng chung và Server
+377 [Normal] Các controller sử dụng NetworkClient để gửi yêu cầu. Phía Server, ClientHandler sử dụng kiểu Packet để phân nhánh xử lý và gọi lớp nghiệp vụ tương ứng. Nghiệp vụ giao tiếp với DAO để truy vấn MySQL. Cách tổ chức theo trách nhiệm giúp tách định dạng giao tiếp khỏi thao tác lưu trữ.
+IMAGE 378 rId43 (1275, 1239)
+379 [Caption] Hình .. Các lớp trung tâm phía Server
+380 [Normal] ServerManager phụ trách vòng đời lắng nghe, ClientHandler phụ trách phiên và OnlineUserManager phục vụ định tuyến. ChatService và FileService xử lý dữ liệu hội thoại cùng phần nhị phân. GroupCallRegistry quản lý thành viên của phiên gọi nhóm đang hoạt động.
+IMAGE 381 rId44 (978, 993)
+382 [Caption] Hình .. Các lớp Client và giao thức dùng chung
+383 [Normal] NetworkClient giữ socket, luồng đọc và danh sách yêu cầu đang chờ. ClientEventDispatcher phân phối gói đến listener. ClientSession giữ thông tin phiên ở máy trạm. PacketType giúp hai đầu thống nhất nhóm nghiệp vụ, còn Packet cung cấp cấu trúc biểu diễn và chuyển đổi JSON.
+IMAGE 384 rId45 (1219, 797)
+385 [Caption] Hình .. ERD tài khoản, quan hệ và nội dung
+386 [Normal] users là bảng định danh. friend_requests giữ trạng thái lời mời, friendships lưu quan hệ đã thiết lập. posts, post_likes và comments lưu nội dung và tương tác. Khóa ngoại cho phép xác định tác giả bài viết, người thích hoặc người bình luận.
+IMAGE 387 rId46 (1603, 837)
+388 [Caption] Hình .. ERD hội thoại, tin nhắn và tệp đính kèm
+389 [Normal] conversations biểu diễn hội thoại DIRECT hoặc GROUP. conversation_members liên kết tài khoản với hội thoại và xác định vai trò OWNER hoặc MEMBER. messages giữ người gửi và mã tệp nếu có đính kèm. conversation_reads lưu theo cặp hội thoại và người dùng để mỗi thành viên có mốc đọc riêng.
+390 [Normal] Lược đồ SQL còn có notifications cho thông báo, calls cho lịch sử gọi cá nhân và system_logs cho cấu trúc nhật ký. Kho tệp nằm trong server-data, còn bảng files giữ thông tin đường dẫn, kích cỡ và người tải. Phiên gọi nhóm hiện hành được theo dõi trong GroupCallRegistry ở bộ nhớ máy chủ.
+391 [Heading 3] 2.5.6. Phân tích truyền thông theo mô hình OSI và chồng giao thức TCP/IP
+IMAGE 392 rId47 (1797, 827)
+393 [Caption] Hình .. Hai máy trao đổi thông điệp qua Server theo các tầng OSI
+394 [Normal] Một lượt nhắn tin qua Server gồm hai lần truyền: yêu cầu SEND_MESSAGE từ A đến Server và sự kiện NEW_MESSAGE từ Server tới B. Server giải mã yêu cầu, quyết định nội dung chuyển tiếp rồi tạo một bản tin mới. Các tầng mạng và giao vận vận chuyển byte trên từng đường truyền.
+IMAGE 395 rId48 (697, 1104)
+396 [Caption] Hình .. Đóng gói và tháo gói thông điệp SEND_MESSAGE
+397 [Normal] Packet có các trường type, requestId, success, message, data và timestamp. Ở phía gửi, đối tượng được đổi thành JSON và đặt dấu xuống dòng để chia bản tin. Khi TCP chia hoặc gộp segment, phía nhận vẫn đọc đến điểm kết thúc dòng rồi mới giải mã lại thành Packet.
+IMAGE 398 rId49 (533, 978)
+399 [Caption] Hình .. Bắt tay TCP và kết thúc kết nối ở mức chương trình
+400 [Normal] Bắt tay TCP xảy ra trước LOGIN. Khi kết thúc bình thường, ứng dụng có thể trao đổi LOGOUT rồi đóng socket, còn hệ điều hành thực hiện kết thúc TCP. Khi mất mạng đột ngột, quá trình dọn phiên bắt đầu từ dấu hiệu kết thúc luồng hoặc lỗi đọc, tùy tình huống.
+IMAGE 401 rId50 (745, 830)
+402 [Caption] Hình .. Chồng giao thức TCP/IP của DiTuVippro
+403 [Normal] Trong chồng TCP/IP, Packet JSON thuộc tầng Ứng dụng, TCP Socket thuộc tầng Giao vận, IPv4 định địa chỉ và Ethernet hoặc Wi-Fi cung cấp truy cập mạng. Phạm vi mỗi tầng xác định cách xử lý lỗi. Thử PING/PONG ở ứng dụng giúp phân biệt lỗi đường truyền với lỗi đăng nhập hoặc lỗi xử lý nghiệp vụ.
+404 [Heading 1] CHƯƠNG 3 CÀI ĐẶT, KIỂM THỬ VÀ HƯỚNG DẪN SỬ DỤNG3
+405 [Heading 2] 3.1. Môi trường và công cụ
+406 [Caption] Bảng .. Môi trường và công cụ cài đặt hệ thống
+407 [Normal] Có thể chạy tất cả trên một máy để kiểm tra ban đầu. Khi trình diễn mạng LAN, bố trí một máy chủ và từ hai máy trạm trở lên. Các máy tham gia gọi cần có micrô và thiết bị phát tiếng. Mã dự án nằm trong src/main/java, tài nguyên JavaFX và lược đồ SQL nằm trong src/main/resources.
+408 [Heading 2] 3.2. Cài đặt và chạy chương trình
+409 [Normal] Cài JDK, Maven và MySQL trên máy phù hợp. Từ thư mục có pom.xml, nạp src/main/resources/database/dituvippro.sql bằng MySQL Workbench hoặc lệnh dưới đây trong Command Prompt. Tài khoản dùng để nhập phải có quyền tạo và cập nhật cơ sở dữ liệu.
+410 [Normal] mysql -u root -p < src/main/resources/database/dituvippro.sql
+411 [Normal] Trong server.properties, đặt db.host, db.port, db.name, db.user và db.password theo môi trường. Cấu hình mặc định dùng cơ sở dữ liệu dituvippro và cổng MySQL 3306. server.port là cổng mà Client kết nối đến, mặc định 5000. Với nhiều máy trạm, kiểm tra cổng TCP này có thể truy cập từ cùng mạng LAN.
+412 [Heading 2] 3.3. Hướng dẫn sử dụng các chức năng
+413 [Heading 3] 3.3.1. Khởi chạy Server
+414 [Normal] Trên máy A, mở Command Prompt tại thư mục dự án và chạy run-server.bat. Log khởi động cho biết tình trạng kết nối MySQL và cổng lắng nghe. Nếu Server báo lỗi kết nối cơ sở dữ liệu, kiểm tra dịch vụ MySQL, lược đồ và thông số truy cập trước khi mở máy trạm.
+415 [Normal] run-server.bat
+416 [Normal] Dùng ipconfig để lấy địa chỉ IPv4 của card mạng đang kết nối LAN. Giữ địa chỉ này để nhập trên các máy trạm. Khi thử trên cùng máy có thể dùng 127.0.0.1. Trong lúc trình diễn, giữ Server chạy để các phiên Client nhận sự kiện.
+417 [Heading 3] 3.3.2. Khởi chạy Client
+418 [Normal] Chạy run-client.bat trên từng máy trạm. Nhập Server IP và cổng, chọn Kiểm tra kết nối rồi đăng nhập. Mỗi máy trạm nên dùng một tài khoản khác nhau để theo dõi việc đẩy bản tin giữa các phiên. Nếu kết nối thất bại, đối chiếu IP và cổng với log Server trước khi kiểm tra tài khoản.
+IMAGE 419 rId51 (540, 690)
+420 [Caption] Hình .. Giao diện cấu hình kết nối và đăng nhập
+421 [Heading 3] 3.3.3. Luồng hoạt động và sử dụng của người dùng
+422 [Heading 4] 3.3.3.1. Đăng nhập và đăng ký tài khoản
+423 [Normal] Chọn Đăng ký, điền thông tin rồi gửi biểu mẫu. Sau khi tạo tài khoản, quay về màn hình đăng nhập. Client mở màn hình chính khi nhận LOGIN_SUCCESS và hiển thị lỗi tại biểu mẫu nếu thông tin sai.
+424 [Heading 4] 3.3.3.2. Quản lý hồ sơ cá nhân
+425 [Normal] Mở Hồ sơ để xem tên hiển thị, tiểu sử và ảnh đại diện. Khi cập nhật, máy trạm gửi dữ liệu về máy chủ và làm mới phần hiển thị sau khi nhận kết quả. Ảnh đại diện phải đáp ứng kiểm tra định dạng và giới hạn dung lượng của AvatarValidator.
+IMAGE 426 rId52 (825, 335)
+427 [Caption] Hình .. Giao diện quản lý hồ sơ cá nhân
+428 [Heading 4] 3.3.3.3. Tìm kiếm và quản lý quan hệ bạn bè
+429 [Normal] Trong mục Bạn bè, mở Tìm bạn để tra cứu tài khoản và gửi lời mời. Người nhận xem Lời mời nhận được rồi chọn chấp nhận hoặc từ chối. Khi đã kết bạn, danh sách hiển thị nút Nhắn tin để mở cuộc trò chuyện với tài khoản tương ứng.
+IMAGE 430 rId53 (825, 270)
+431 [Caption] Hình .. Giao diện tìm kiếm và quản lý bạn bè
+432 [Heading 4] 3.3.3.4. Đăng bài và tương tác trên Bảng tin
+433 [Normal] Tại Bảng tin, nhập nội dung, dùng Chọn ảnh nếu muốn kèm ảnh và chọn Đăng bài. Máy trạm khác dùng chức năng làm mới để tải kết quả mới. Người dùng có thể thích bài viết, xem phần bình luận và gửi bình luận. Các sự kiện liên quan được hiện qua thông báo cho tác giả khi phù hợp.
+IMAGE 434 rId54 (900, 651)
+435 [Caption] Hình .. Bảng tin và các thao tác tương tác bài viết
+436 [Normal] Ảnh bài đăng được truyền dưới dạng Base64 ở lớp bản tin. Lịch sử bài viết giữ đường dẫn hoặc thông tin nhận diện ảnh do Server quản lý. Máy trạm tải lại ảnh qua yêu cầu tương ứng và cập nhật giao diện khi dữ liệu sẵn sàng.
+437 [Heading 4] 3.3.3.5. Trò chuyện và truyền tệp đa phương tiện
+438 [Normal] Chọn bạn bè hoặc hội thoại đã có, nhập nội dung rồi chọn Gửi. Các nút cạnh ô nhập cho phép đính kèm ảnh, tài liệu hoặc thu âm tin nhắn thoại. Với tệp nhận được, mở thao tác xem, phát hoặc tải theo loại nội dung. Khi mở lại cuộc trò chuyện, Client lấy lịch sử đã lưu từ Server.
+IMAGE 439 rId55 (900, 650)
+440 [Caption] Hình .. Giao diện trò chuyện và chia sẻ tệp đa phương tiện
+441 [Normal] Nút Tạo nhóm mở quy trình chọn người tham gia và đặt tên hội thoại. Người dùng gửi tin trong hội thoại nhóm theo conversationId. Chủ nhóm có thể quản lý thành viên. Sau khi Server cập nhật danh sách, các máy trạm liên quan nhận sự kiện và đồng bộ lại giao diện.
+442 [Heading 4] 3.3.3.6. Gọi thoại trực tiếp và gọi thoại nhóm
+443 [Normal] Trong cuộc trò chuyện trực tiếp, chọn Gọi thoại. Máy nhận có thể chấp nhận hoặc từ chối. Khi cuộc gọi kết nối, Java Sound đọc và phát PCM 16 kHz, 16 bit, mono. NetworkClient gửi khung PCM dưới dạng gói CALL_AUDIO_FRAME qua máy chủ. Nút kết thúc dừng phiên và giải phóng tài nguyên âm thanh.
+IMAGE 444 rId56 (978, 896)
+445 [Caption] Hình .. Trình tự báo hiệu và truyền âm thanh cuộc gọi cá nhân
+446 [Normal] Bộ thu dùng bộ đệm 3.200 byte, tương ứng khoảng 100 ms với bộ đệm đầy. Dữ liệu thô của một luồng là 32.000 byte mỗi giây. Khung nhận được qua Server sẽ được đưa vào hàng đợi phát của máy trạm, tách việc đọc socket khỏi việc phát âm thanh.
+447 [Normal] Trong hội thoại nhóm, người tạo bắt đầu cuộc gọi và các thành viên chọn tham gia. GroupCallRegistry quản lý tập người đã vào phiên. Server định tuyến khung PCM đến những người tham gia khác. Máy nhận thu khung theo từng người gửi, cộng các mẫu tương ứng rồi giới hạn tổng trong miền số nguyên 16 bit trước khi phát.
+IMAGE 448 rId57 (1771, 985)
+449 [Caption] Hình .. Trình tự tham gia và trộn âm trong cuộc gọi nhóm
+450 [Heading 4] 3.3.3.7. Theo dõi thông báo và đăng xuất
+451 [Normal] Mục Thông báo tổng hợp sự kiện kết bạn, thích, bình luận và cuộc gọi nhỡ. Giao diện lấy số chưa đọc từ máy chủ. Người dùng có thể mở sự kiện để xem nội dung liên quan hoặc đánh dấu đã đọc. Khi đăng xuất, Client kết thúc phiên và quay lại màn hình đăng nhập.
+452 [Heading 2] 3.4. Kiểm thử và kết quả
+453 [Normal] Kiểm thử tự động dùng JUnit 5 và Maven Surefire. Lần chạy mvn -o test trong thư mục đồ án ghi nhận 76 ca trên 31 lớp kiểm thử, không có ca thất bại, lỗi hoặc bỏ qua. Báo cáo chi tiết nằm trong target/surefire-reports.
+454 [Caption] Bảng .. Kết quả kiểm thử tự động của đồ án
+455 [Normal] Các lớp CallAudioFrameTest và GroupCallProtocolTest kiểm tra dữ liệu của gói thoại và gói gọi nhóm. GroupCallRegistryTest và GroupCallPacketRouterTest kiểm tra thành viên trong phiên và tập người nhận. AudioFormatsTest và GroupPcmMixerTest kiểm tra định dạng cùng cách trộn PCM. Các lớp khác kiểm tra quyền quản lý nhóm, ảnh đại diện, tài nguyên giao diện và kết nối dữ liệu ở cấp lớp.
+456 [Caption] Bảng .. Kịch bản kiểm thử tích hợp trên LAN
+457 [Normal] Nhật ký lưu trong target/server-startup-verification.out ghi nhận một lần khởi tạo MySQL và lắng nghe TCP 5000 thành công. Các ảnh minh họa xác nhận bố cục màn hình, còn các ca nhiều máy trong bảng là kịch bản nghiệm thu. Độ trễ âm thanh và khả năng chịu tải cần đánh giá trong một đợt chạy có thiết bị và mạng thực tế.
+458 [Heading 1] KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN
+459 [Normal] DiTuVippro xây dựng được ứng dụng mạng xã hội desktop theo mô hình Client–Server trong LAN. Máy trạm cung cấp giao diện JavaFX. Máy chủ dùng TCP Socket để quản lý kết nối và MySQL để duy trì dữ liệu. Giao thức riêng kết hợp Packet JSON theo dòng với mã yêu cầu, qua đó cho phép trao đổi yêu cầu, phản hồi và sự kiện trên cùng kết nối.
+460 [Normal] Các sơ đồ kiến trúc làm rõ vai trò của ServerManager, ClientHandler, lớp nghiệp vụ và dữ liệu. Các biểu đồ hoạt động và trình tự mô tả cách đăng nhập, gửi tin, truyền tệp và cập nhật nhiều máy trạm. Mô hình OSI và TCP/IP giúp liên hệ đường truyền của một bản tin với chức năng ở từng tầng. Kết quả kiểm thử tự động xác nhận các trường hợp đã đưa vào bộ test của mã nguồn.
+461 [Normal] Trong phạm vi LAN, dùng chung một kết nối giúp việc triển khai và xác thực đơn giản. Khi tệp lớn đi cùng chiều với các gói ngắn, thời gian gửi có thể ảnh hưởng đến thoại và sự kiện. Nhóm có thể tiếp tục đánh giá độ trễ theo kích cỡ tệp, cải tiến cách truyền từng phần hoặc tách kênh trao đổi. Đối với triển khai rộng hơn, có thể bổ sung TLS, theo dõi tải và kiểm thử nhiều máy tự động.
+462 [Heading 1] TÀI LIỆU THAM KHẢO
+463 [Heading 2] 1. Giáo trình và tài liệu học tập
+464 [Normal] [1] Huỳnh Công Pháp, Giáo trình Lập trình mạng, Trường Đại học Công nghệ Thông tin và Truyền thông Việt – Hàn, 2021.
+465 [Normal] [2] Lê Cao Sơn Tiến và Trần Viết Đạt, Báo cáo Lập trình mạng R‑Connect. Tham khảo phần lý thuyết chung và hình minh họa Chương 1.
+466 [Heading 2] 2. Tài liệu tiêu chuẩn và đặc tả kỹ thuật
+467 [Normal] [3] J. Postel, User Datagram Protocol, RFC 768, 1980.
+Tài liệu trực tuyến
+468 [Normal] [4] T. Bray (biên tập), The JavaScript Object Notation Interchange Format, RFC 8259, 2017.
+Tài liệu trực tuyến
+469 [Normal] [5] W. Eddy (biên tập), Transmission Control Protocol, RFC 9293, 2022.
+Tài liệu trực tuyến
+470 [Normal] [6] R. Fielding và cộng sự, HTTP Semantics, RFC 9110, 2022.
+Tài liệu trực tuyến
+471 [Heading 2] 3. Tài liệu công nghệ và hướng dẫn triển khai
+472 [Normal] [7] Oracle, Java SE 17 API Specification, lớp ServerSocket.
+Tài liệu trực tuyến
+473 [Normal] [8] Oracle, Java SE 17 API Specification, gói javax.sound.sampled.
+Tài liệu trực tuyến
+474 [Normal] [9] PlantUML, tài liệu biểu đồ UML và hướng dẫn sử dụng.
+Tài liệu trực tuyến
+475 [Normal] [10] Mã nguồn DiTuVippro, README.md, pom.xml, src/main và src/test.

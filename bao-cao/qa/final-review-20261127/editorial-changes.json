@@ -1,0 +1,50 @@
+[
+  {
+    "old": "Phía gửi dùng BufferedWriter ghi JSON rồi thêm ký tự xuống dòng. Phía nhận gọi BufferedReader.readLine() để lấy trọn bản tin. Cặp requestId giúp NetworkClient ghép phản hồi với thao tác đang chờ.",
+    "new": "Phía gửi dùng BufferedWriter ghi JSON rồi thêm ký tự xuống dòng. Phía nhận gọi BufferedReader.readLine() để lấy trọn bản tin. Trường requestId giúp NetworkClient ghép phản hồi với thao tác đang chờ."
+  },
+  {
+    "old": "S2.4. Phân tích quá trình truyền thông qua mô hình OSI 7 tầng",
+    "new": "2.4. Phân tích quá trình truyền thông qua mô hình OSI 7 tầng"
+  },
+  {
+    "old": "Xác nhận đã lưu cho biết máy chủ đã tiếp nhận tin vào lịch sử. Thông báo tin mới phụ thuộc việc người nhận đang trực tuyến. Trạng thái đã xem chỉ xuất hiện sau khi máy nhận mở hội thoại và gửi xác nhận đọc. Ba mốc này giúp giải thích trường hợp người gửi thấy tin đã gửi nhưng người nhận vẫn chưa đọc.",
+    "new": "Removed repeated delivery/read explanation already covered in sections 2.5.1 and 2.5.4"
+  },
+  {
+    "old": "Trong chồng TCP/IP, Packet JSON thuộc tầng Ứng dụng, TCP Socket thuộc tầng Giao vận, IPv4 định địa chỉ và Ethernet hoặc Wi-Fi cung cấp truy cập mạng. Phạm vi mỗi tầng xác định cách xử lý lỗi. Thử PING/PONG ở ứng dụng giúp phân biệt lỗi đường truyền với lỗi đăng nhập hoặc lỗi xử lý nghiệp vụ.",
+    "new": "Trong chồng TCP/IP, bản tin JSON và quy ước trao đổi thuộc tầng Ứng dụng; TCP cung cấp dịch vụ Giao vận qua giao diện Socket. IP đảm nhiệm định địa chỉ, còn Ethernet hoặc Wi-Fi cung cấp truy cập mạng. Thử PING/PONG ở tầng ứng dụng giúp kiểm tra khả năng trao đổi bản tin trước khi đối chiếu lỗi đăng nhập hoặc lỗi xử lý nghiệp vụ."
+  },
+  {
+    "old": "Cài JDK, Maven và MySQL trên máy phù hợp. Từ thư mục có pom.xml, nạp src/main/resources/database/dituvippro.sql bằng MySQL Workbench hoặc lệnh dưới đây trong Command Prompt. Tài khoản dùng để nhập phải có quyền tạo và cập nhật cơ sở dữ liệu.",
+    "new": "Cài JDK, Maven và MySQL trên máy phù hợp. Từ thư mục có pom.xml, mở tệp src/main/resources/database/dituvippro.sql trong MySQL Workbench và thực thi để tạo cơ sở dữ liệu cùng các bảng. Tài khoản thực thi phải có quyền tạo và cập nhật cơ sở dữ liệu."
+  },
+  {
+    "old": "Trong MySQL Workbench, mở tệp lược đồ của dự án và thực thi để tạo cơ sở dữ liệu cùng các bảng.",
+    "new": "Removed duplicate setup instruction"
+  },
+  {
+    "old": "Khởi động bằng tệp run-server.bat trong thư mục dự án.",
+    "new": "Removed duplicate launch instruction"
+  },
+  {
+    "old": "[2] Lê Cao Sơn Tiến và Trần Viết Đạt, Báo cáo Lập trình mạng R‑Connect. Tham khảo phần lý thuyết chung và hình minh họa Chương 1.",
+    "new": "[2] Lê Cao Sơn Tiến và Trần Viết Đạt, Báo cáo Lập trình mạng R-Connect. Tham khảo cấu trúc trình bày và phần lý thuyết chung."
+  },
+  {
+    "old": "DiTuVippro xây dựng được ứng dụng mạng xã hội desktop theo mô hình Client–Server trong LAN. Máy trạm cung cấp giao diện JavaFX. Máy chủ dùng TCP Socket để quản lý kết nối và MySQL để duy trì dữ liệu. Giao thức riêng kết hợp Packet JSON theo dòng với mã yêu cầu, qua đó cho phép trao đổi yêu cầu, phản hồi và sự kiện trên cùng kết nối.",
+    "new": "Sau khi học môn Lập trình mạng và thực hiện đồ án DiTuVippro, nhóm đã củng cố kiến thức về mô hình Client–Server, địa chỉ IP, cổng dịch vụ, TCP và UDP. Việc đối chiếu mô hình OSI với chồng giao thức TCP/IP giúp nhóm hiểu quá trình dữ liệu đi từ giao diện ứng dụng qua kết nối mạng đến máy chủ, đồng thời phân biệt lỗi đường truyền với lỗi xác thực và xử lý nghiệp vụ."
+  },
+  {
+    "old": "DiTuVippro xây dựng được ứng dụng mạng xã hội desktop theo mô hình Client–Server trong LAN. Máy trạm cung cấp giao diện JavaFX. Máy chủ dùng TCP Socket để quản lý kết nối và MySQL để duy trì dữ liệu. Giao thức riêng kết hợp Packet JSON theo dòng với mã yêu cầu, qua đó cho phép trao đổi yêu cầu, phản hồi và sự kiện trên cùng kết nối.",
+    "new": "Về thực hành, nhóm đã vận dụng Java Socket để thiết lập kết nối, trao đổi bản tin JSON theo dòng và xử lý nhiều phiên bằng nhóm luồng. Nhóm biết tổ chức yêu cầu, phản hồi và sự kiện; quản lý tài khoản đã đăng nhập; phối hợp giao diện JavaFX với xử lý nền và lưu dữ liệu bằng MySQL. Các chức năng nhắn tin, chia sẻ tệp và gọi thoại là những tình huống cụ thể để áp dụng các kiến thức này."
+  },
+  {
+    "old": "DiTuVippro xây dựng được ứng dụng mạng xã hội desktop theo mô hình Client–Server trong LAN. Máy trạm cung cấp giao diện JavaFX. Máy chủ dùng TCP Socket để quản lý kết nối và MySQL để duy trì dữ liệu. Giao thức riêng kết hợp Packet JSON theo dòng với mã yêu cầu, qua đó cho phép trao đổi yêu cầu, phản hồi và sự kiện trên cùng kết nối.",
+    "new": "Quá trình thực hiện đồ án cũng giúp nhóm rèn luyện kỹ năng phân tích yêu cầu, vẽ sơ đồ hệ thống, đọc nhật ký lỗi và xây dựng ca kiểm thử. Nhóm nhận thấy kết quả kiểm thử từng lớp cần được đối chiếu với kiểm thử tích hợp trên nhiều máy, vì chất lượng hoạt động còn phụ thuộc đường truyền, thiết bị âm thanh và cách phối hợp các thành phần."
+  },
+  {
+    "old": "DiTuVippro xây dựng được ứng dụng mạng xã hội desktop theo mô hình Client–Server trong LAN. Máy trạm cung cấp giao diện JavaFX. Máy chủ dùng TCP Socket để quản lý kết nối và MySQL để duy trì dữ liệu. Giao thức riêng kết hợp Packet JSON theo dòng với mã yêu cầu, qua đó cho phép trao đổi yêu cầu, phản hồi và sự kiện trên cùng kết nối.",
+    "new": "Kết quả đạt được là một ứng dụng mạng xã hội trong phạm vi LAN cùng bộ tài liệu phân tích, thiết kế và hướng dẫn sử dụng. Trong thời gian tới, nhóm có thể tiếp tục đo độ trễ khi truyền tệp và gọi thoại đồng thời, hoàn thiện phân quyền tải tệp, bổ sung mã hóa đường truyền và kiểm thử tải. Đây là cơ sở để vận dụng kiến thức của môn học vào những ứng dụng mạng có yêu cầu cao hơn."
+  }
+]

@@ -1,0 +1,42 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 18
+skinparam dpi 160
+skinparam shadowing false
+skinparam monochrome true
+skinparam ArrowColor black
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor black
+skinparam ParticipantBackgroundColor white
+skinparam ParticipantBorderColor black
+skinparam ActivityBackgroundColor white
+skinparam ActivityBorderColor black
+skinparam StateBackgroundColor white
+skinparam StateBorderColor black
+skinparam RectangleBackgroundColor white
+skinparam RectangleBorderColor black
+skinparam ComponentBackgroundColor white
+skinparam ComponentBorderColor black
+skinparam DatabaseBackgroundColor white
+skinparam DatabaseBorderColor black
+hide footbox
+start
+:Mở cổng mạng và khởi tạo nhóm luồng;
+while (Máy chủ còn hoạt động?) is (Có)
+  :Chờ một Client kết nối;
+  :Chấp nhận kết nối;
+  :Giao kết nối cho một luồng xử lý riêng;
+  fork
+    :Luồng lắng nghe quay lại\nđể nhận Client tiếp theo;
+  fork again
+    :Nhận từng bản tin hoàn chỉnh;
+    :Kiểm tra phiên và quyền truy cập;
+    :Thực hiện nghiệp vụ;
+    :Gửi phản hồi hoặc sự kiện;
+    :Đóng phiên khi Client ngắt kết nối;
+  end fork
+endwhile (Không)
+:Đóng cổng và giải phóng tài nguyên;
+stop
+@enduml

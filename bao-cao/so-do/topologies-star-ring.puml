@@ -1,0 +1,52 @@
+@startuml
+!pragma layout smetana
+skinparam dpi 200
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam roundcorner 8
+
+title So sánh Mô hình mạng Hình sao (Star Topology) và Hình vòng (Ring Topology)
+
+frame "MÔ HÌNH MẠNG HÌNH SAO (STAR TOPOLOGY)\n(Áp dụng trong hệ thống DiTuVippro)" {
+    node "Switch / Hub\nTrung tâm Mạng LAN" as SW #LightBlue
+    node "Máy chủ DiTuVippro\n(ServerSocket: 5000)" as Server #LightGreen
+    node "Client A (JavaFX)\n(Socket TCP)" as CA
+    node "Client B (JavaFX)\n(Socket TCP)" as CB
+    node "Client C (JavaFX)\n(Socket TCP)" as CC
+    node "Client D (JavaFX)\n(Socket TCP)" as CD
+
+    Server <==> SW : Kênh Server (Full-Duplex)
+    SW <--> CA : Kênh độc lập A
+    SW <--> CB : Kênh độc lập B
+    SW <--> CC : Kênh độc lập C
+    SW <--> CD : Kênh độc lập D
+
+    note bottom of SW
+      <b>Đặc điểm Lập trình mạng:</b>
+      • Mỗi Client sở hữu Socket TCP độc lập đến Server.
+      • Lỗi cáp/máy trạm Client A <b>không</b> ảnh hưởng B, C, D.
+      • Quản lý phiên, băng thông và kiểm soát bảo mật tập trung.
+      • Mỗi máy trạm mở một kết nối TCP riêng tới máy chủ.
+    end note
+}
+
+frame "MÔ HÌNH MẠNG HÌNH VÒNG (RING TOPOLOGY)\n(Mô hình chuỗi tiếp sức Token Ring)" {
+    node "Nút Mạng 1\n(Host / Relay)" as R1
+    node "Nút Mạng 2\n(Host / Relay)" as R2
+    node "Nút Mạng 3\n(Host / Relay)" as R3
+    node "Nút Mạng 4\n(Host / Relay)" as R4
+
+    R1 -> R2 : Gói tin / Token
+    R2 -> R3 : Gói tin / Token
+    R3 -> R4 : Gói tin / Token
+    R4 -> R1 : Gói tin / Token
+
+    note bottom of R3
+      <b>Hạn chế với Client-Server:</b>
+      • Dữ liệu truyền tuần tự theo một chiều qua các nút trung gian.
+      • Một nút hoặc liên kết hỏng có thể làm gián đoạn vòng đơn.
+      • Không phù hợp cho xử lý tập trung Socket đa luồng thời gian thực.
+    end note
+}
+@enduml

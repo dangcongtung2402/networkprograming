@@ -1,0 +1,59 @@
+@startuml
+skinparam dpi 210
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 20
+skinparam shadowing false
+skinparam roundcorner 4
+skinparam backgroundColor white
+skinparam ArrowColor #333333
+skinparam defaultTextAlignment center
+skinparam ParticipantBackgroundColor #F3F6FA
+skinparam ParticipantBorderColor #444444
+skinparam RectangleBackgroundColor #F3F6FA
+skinparam RectangleBorderColor #444444
+skinparam PackageBackgroundColor white
+skinparam PackageBorderColor #444444
+skinparam ActivityBackgroundColor #F3F6FA
+skinparam ActivityBorderColor #444444
+skinparam UsecaseBackgroundColor white
+skinparam UsecaseBorderColor #444444
+skinparam ClassBackgroundColor #F3F6FA
+skinparam ClassBorderColor #444444
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor #888888
+skinparam DatabaseBackgroundColor #F5F5F5
+skinparam DatabaseBorderColor #444444
+skinparam sequenceMessageAlign center
+skinparam sequenceParticipantPadding 18
+skinparam classAttributeIconSize 0
+hide circle
+hide footbox
+skinparam ranksep 20
+skinparam nodesep 25
+top to bottom direction
+class "Quản lý máy chủ" as M {
+ Khởi động dịch vụ
+ Tiếp nhận kết nối
+}
+class "Xử lý phiên" as H {
+ Nhận bản tin
+ Kiểm tra người dùng
+ Trả kết quả
+}
+class "Quản lý trực tuyến" as O {
+ Tìm phiên người nhận
+ Gửi sự kiện
+}
+class "Nghiệp vụ" as N {
+ Xác thực và hội thoại
+ Bài viết và tệp
+}
+class "Truy xuất dữ liệu" as D {
+ Đọc và ghi dữ liệu
+}
+M --> H : Tạo phiên
+H --> O : Gửi sự kiện
+H --> N : Chuyển yêu cầu
+N --> D : Lưu và truy vấn
+@enduml
+

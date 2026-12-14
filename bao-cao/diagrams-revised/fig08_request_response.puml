@@ -1,0 +1,41 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 18
+skinparam dpi 160
+skinparam shadowing false
+skinparam monochrome true
+skinparam ArrowColor black
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor black
+skinparam ParticipantBackgroundColor white
+skinparam ParticipantBorderColor black
+skinparam ActivityBackgroundColor white
+skinparam ActivityBorderColor black
+skinparam StateBackgroundColor white
+skinparam StateBorderColor black
+skinparam RectangleBackgroundColor white
+skinparam RectangleBorderColor black
+skinparam ComponentBackgroundColor white
+skinparam ComponentBorderColor black
+skinparam DatabaseBackgroundColor white
+skinparam DatabaseBorderColor black
+hide footbox
+participant "Client" as C
+participant "Server" as S
+
+== Yêu cầu và phản hồi ==
+C -> C : Tạo một mã yêu cầu duy nhất
+C -> S : Gửi yêu cầu kèm mã yêu cầu
+S -> S : Kiểm tra phiên và xử lý nghiệp vụ
+S --> C : Trả kết quả kèm cùng mã yêu cầu
+C -> C : Ghép kết quả với thao tác đang chờ
+
+== Sự kiện thời gian thực ==
+S --> C : Gửi sự kiện không cần Client hỏi lại
+C -> C : Chuyển sự kiện tới chức năng liên quan
+
+note over C,S
+Mã yêu cầu giúp phân biệt phản hồi với sự kiện do máy chủ chủ động gửi.
+end note
+@enduml

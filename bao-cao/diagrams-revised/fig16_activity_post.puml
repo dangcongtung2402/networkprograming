@@ -1,0 +1,43 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 18
+skinparam dpi 160
+skinparam shadowing false
+skinparam monochrome true
+skinparam ArrowColor black
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor black
+skinparam ParticipantBackgroundColor white
+skinparam ParticipantBorderColor black
+skinparam ActivityBackgroundColor white
+skinparam ActivityBorderColor black
+skinparam StateBackgroundColor white
+skinparam StateBorderColor black
+skinparam RectangleBackgroundColor white
+skinparam RectangleBorderColor black
+skinparam ComponentBackgroundColor white
+skinparam ComponentBorderColor black
+skinparam DatabaseBackgroundColor white
+skinparam DatabaseBorderColor black
+hide footbox
+start
+partition "Client" {
+  :Chọn ảnh và nhập nội dung bài viết;
+  :Gửi dữ liệu bài viết;
+}
+partition "Server" {
+  :Kiểm tra phiên, loại tệp và kích thước ảnh;
+  if (Dữ liệu hợp lệ?) then (Có)
+    :Lưu ảnh vào kho tệp;
+    :Lưu thông tin bài viết vào cơ sở dữ liệu;
+    :Trả kết quả thành công;
+  else (Không)
+    :Trả lý do không thể đăng bài;
+  endif
+}
+partition "Client" {
+  :Cập nhật bảng tin hoặc hiển thị lỗi;
+}
+stop
+@enduml

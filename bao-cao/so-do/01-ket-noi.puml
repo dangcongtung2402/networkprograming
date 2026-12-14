@@ -1,0 +1,22 @@
+@startuml
+!pragma layout smetana
+skinparam dpi 200
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam sequenceMessageAlign center
+hide footbox
+
+participant "Máy B\nClient" as B
+participant "Máy A\nServer" as A
+
+== Bắt tay 3 bước TCP (3-Way Handshake) ==
+B -> A : SYN (Đồng bộ số thứ tự khởi tạo)
+A --> B : SYN + ACK (Xác nhận và đồng bộ)
+B -> A : ACK (Hoàn tất thiết lập kết nối)
+
+== Kênh truyền tin cậy đã mở (Full-Duplex Socket) ==
+B -> A : Gói JSON của PING + ký tự '\n'
+A --> B : Gói JSON của PONG + ký tự '\n'
+@enduml

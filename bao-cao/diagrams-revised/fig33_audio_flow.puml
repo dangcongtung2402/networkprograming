@@ -1,0 +1,39 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 18
+skinparam dpi 160
+skinparam shadowing false
+skinparam monochrome true
+skinparam ArrowColor black
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor black
+skinparam ParticipantBackgroundColor white
+skinparam ParticipantBorderColor black
+skinparam ActivityBackgroundColor white
+skinparam ActivityBorderColor black
+skinparam StateBackgroundColor white
+skinparam StateBorderColor black
+skinparam RectangleBackgroundColor white
+skinparam RectangleBorderColor black
+skinparam ComponentBackgroundColor white
+skinparam ComponentBorderColor black
+skinparam DatabaseBackgroundColor white
+skinparam DatabaseBorderColor black
+hide footbox
+top to bottom direction
+rectangle "Client A\nThu âm từ micro" as A1
+rectangle "Chia âm thanh thành\ncác khung PCM" as A2
+cloud "Kết nối TCP" as N1
+rectangle "Server\nKiểm tra phiên và định tuyến" as S
+cloud "Kết nối TCP" as N2
+rectangle "Client B\nXếp khung vào bộ đệm" as B1
+rectangle "Phát âm thanh ra loa" as B2
+
+A1 -down-> A2 : Tạo dữ liệu âm thanh
+A2 -down-> N1 : Gửi từng khung
+N1 -right-> S : Truyền tới máy chủ
+S -down-> N2 : Chuyển đúng người nhận
+N2 -left-> B1 : Nhận theo thứ tự
+B1 -down-> B2 : Phát liên tục
+@enduml

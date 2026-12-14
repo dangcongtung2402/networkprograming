@@ -1,0 +1,1266 @@
+TRƯỜNG ĐẠI HỌC CÔNG NGHỆ THÔNG TIN 
+VÀ TRUYỀN THÔNG VIỆT – HÀN
+KHOA KHOA HỌC MÁY TÍNH
+----------
+ 
+ĐỒ ÁN MÔN HỌC
+LẬP TRÌNH MẠNG
+ỨNG DỤNG MẠNG XÃ HỘI DITUVIPPRO
+SỬ DỤNG MÔ HÌNH CLIENT SERVER
+VÀ GIAO THỨC TCP
+Sinh viên thực hiện Đặng Công Tùng – 24IT300
+Huỳnh Diệp – 24IT039
+Lớp 24JIT
+24SE1
+Giảng viên hướng dẫn ThS. Nguyễn Thanh Cẩm
+Đà Nẵng, tháng 11 năm 2026
+TRƯỜNG ĐẠI HỌC CÔNG NGHỆ THÔNG TIN 
+VÀ TRUYỀN THÔNG VIỆT – HÀN
+KHOA KHOA HỌC MÁY TÍNH
+----------
+ 
+ĐỒ ÁN MÔN HỌC
+LẬP TRÌNH MẠNG
+ỨNG DỤNG MẠNG XÃ HỘI DITUVIPPRO
+SỬ DỤNG MÔ HÌNH CLIENT SERVER
+VÀ GIAO THỨC TCP
+Sinh viên thực hiện Đặng Công Tùng – 24IT300
+Huỳnh Diệp – 24IT039
+Lớp 24JIT
+24SE1
+Giảng viên hướng dẫn ThS. Nguyễn Thanh Cẩm
+Đà Nẵng, tháng 11 năm 2026
+NHẬN XÉT CỦA GIẢNG VIÊN HƯỚNG DẪN
+...........................................................................................................................................
+...........................................................................................................................................
+...........................................................................................................................................
+...........................................................................................................................................
+...........................................................................................................................................
+...........................................................................................................................................
+...........................................................................................................................................
+...........................................................................................................................................
+...........................................................................................................................................
+...........................................................................................................................................
+...........................................................................................................................................
+...........................................................................................................................................
+Chữ ký của giảng viên hướng dẫn
+ ThS. Nguyễn Thanh Cẩm
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+i ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+LỜI CẢM ƠN
+Chúng em xin chân thành cảm ơn ThS. Nguyễn Thanh Cẩm đã hướng dẫn học 
+phần Lập trình mạng, định hướng đề tài và góp ý trong quá trình thực hiện ứng dụng 
+DiTuVippro.
+Chúng em xin cảm ơn các thầy cô Khoa Khoa học máy tính và Trường Đại học 
+Công nghệ Thông tin và Truyền thông Việt – Hàn đã trang bị kiến thức về lập trình 
+Java, cơ sở dữ liệu và mạng máy tính.
+Kiến thức từ học phần được vận dụng vào thiết kế giao thức, xử lý kết nối đồng 
+thời và tổ chức các kịch bản kiểm thử của đồ án.
+Chúng em mong nhận được nhận xét của giảng viên để tiếp tục cải thiện sản 
+phẩm và kỹ năng thực hành.
+Sinh viên thực hiện
+Đặng Công Tùng
+Huỳnh Diệp
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+ii ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+MỤC LỤC
+MỤC LỤC ..................................................................................................................... ii
+DANH MỤC HÌNH ẢNH ........................................................................................... iv
+DANH MỤC BẢNG BIỂU ...........................................................................................v
+LỜI MỞ ĐẦU ................................................................................................................1
+CHƯƠNG 1 CƠ SỞ LÝ THUYẾT VÀ CÔNG NGHỆ .............................................2
+1.1 Sơ lược về lập trình mạng .....................................................................................2
+1.2 Các mô hình trong lập trình mạng.........................................................................2
+1.2.1 Mô hình tham chiếu OSI gồm 7 tầng .............................................................3
+1.2.2 Mô hình TCP/IP gồm 4 tầng ..........................................................................4
+1.2.3 Mô hình Client–Server ...................................................................................5
+1.2.4. Mô hình Peer-to-Peer (P2P) ..........................................................................6
+1.2.5. Mô hình hệ thống phân tán............................................................................7
+1.3 Các giao thức mạng ...............................................................................................7
+1.3.1. Giao thức UDP (User Datagram Protocol)....................................................7
+1.3.2. Giao thức TCP (Transmission Control Protocol)..........................................8
+1.3.3. Giao thức HTTP (Hypertext Transfer Protocol) .........................................10
+1.4. Một số cơ chế và phương thức giao tiếp mạng ..................................................10
+1.4.1. Java RMI (Remote Method Invocation)......................................................10
+1.4.2. Unicast, Multicast và Broadcast..................................................................11
+1.5. Ngôn ngữ lập trình Java .....................................................................................11
+CHƯƠNG 2 PHÂN TÍCH VÀ THIẾT KẾ HỆ THỐNG ........................................13
+2.1. Giới thiệu sơ lược bài toán cần thực hiện...........................................................13
+2.2. Mô hình tổng quát Client-Server........................................................................14
+2.3. Nguyên lý hoạt động của giao thức TCP-UDP ..................................................16
+2.4. Phân tích quá trình truyền thông qua mô hình OSI 7 tầng .................................17
+2.4.1. Tổng quan quá trình trao đổi thông điệp .....................................................17
+2.4.2. Phân tích quá trình truyền thông qua mô hình OSI 7 tầng ..........................18
+2.4.3. Liên hệ với hệ thống DiTuVippro ...............................................................18
+2.5. Phân tích và thiết kế hệ thống.............................................................................19
+2.5.1. Kiến trúc và mô hình triển khai Client – Server..........................................19
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+iii ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+2.5.2. Phân tích tác nhân và yêu cầu hệ thống theo mô hình Client – Server.......21
+2.5.3. Quy trình xây dựng chương trình TCP........................................................23
+2.5.4. Mô hình hóa hành vi và tương tác ...............................................................25
+2.5.5. Mô hình cấu trúc các lớp và cơ sở dữ liệu...................................................28
+2.5.6. Phân tích quá trình truyền thông theo mô hình 7 tầng OSI và chồng giao 
+thức TCP/IP ...........................................................................................................32
+CHƯƠNG 3 CÀI ĐẶT, KIỂM THỬ VÀ HƯỚNG DẪN SỬ DỤNG.....................34
+3.1 Môi trường và công cụ ........................................................................................34
+3.2 Cài đặt và chạy chương trình...............................................................................34
+3.3 Hướng dẫn sử dụng các chức năng......................................................................35
+3.3.1 Khởi chạy server...........................................................................................35
+3.3.2 Khởi chạy client............................................................................................35
+3.3.3. Luồng hoạt động và sử dụng của người dùng .............................................36
+3.4 Kiểm thử và kết quả.............................................................................................41
+KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN .................................................................43
+TÀI LIỆU THAM KHẢO...........................................................................................44
+1. Giáo trình và tài liệu học tập .................................................................................44
+2. Tài liệu tiêu chuẩn và đặc tả kỹ thuật....................................................................44
+3. Tài liệu công nghệ và hướng dẫn triển khai ..........................................................44
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+iv ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+DANH MỤC HÌNH ẢNH
+Hình 1.1. Mô hình tham chiếu OSI gồm 7 tầng ...................................................................................... 3
+Hình 1.2. Mô hình kiến trúc mạng TCP/IP gồm 4 tầng .......................................................................... 4
+Hình 1.3. Ánh xạ giữa mô hình tham chiếu OSI và mô hình TCP/IP..................................................... 5
+Hình 1.4. Mô hình kiến trúc Client – Server........................................................................................... 6
+Hình 1.5. Quá trình bắt tay ba bước (Three-way Handshake) của giao thức TCP.................................. 9
+Hình 2.1. Kiến trúc phân tầng và quy ước giao tiếp của DiTuVippro .................................................. 14
+Hình 2.2. Trao đổi yêu cầu, phản hồi và sự kiện................................................................................... 14
+Hình 2.3. Quy trình trao đổi dữ liệu qua kết nối TCP........................................................................... 16
+Hình 2.4. Minh họa giao tiếp bằng các gói dữ liệu UDP ...................................................................... 17
+Hình 2.5. Ánh xạ chức năng của DiTuVippro theo bảy tầng OSI......................................................... 18
+Hình 2.6. Kiến trúc tổng thể của hệ thống............................................................................................. 19
+Hình 2.7. Mô hình triển khai hai máy trạm và một máy chủ ................................................................ 20
+Hình 2.8. Hai người dùng trao đổi tin nhắn qua máy chủ ..................................................................... 20
+Hình 2.9. Ca sử dụng tổng quát của hệ thống ....................................................................................... 21
+Hình 2.10. Ca sử dụng kết nối và quản lý phiên ................................................................................... 21
+Hình 2.11. Ca sử dụng hồ sơ, bạn bè và bài viết................................................................................... 22
+Hình 2.12. Ca sử dụng hội thoại, chia sẻ tệp và gọi thoại..................................................................... 22
+Hình 2.13. Các bước chuẩn bị và tiếp nhận kết nối ở máy chủ............................................................. 23
+Hình 2.14. Các bước kết nối và sử dụng dịch vụ ở máy trạm............................................................... 23
+Hình 2.15. Mô hình xử lý nhiều phiên đồng thời.................................................................................. 24
+Hình 2.16. Hoạt động kết nối và xác thực tài khoản ............................................................................. 25
+Hình 2.17. Hoạt động gửi và tiếp nhận tin nhắn ................................................................................... 25
+Hình 2.18. Trình tự xác thực và thiết lập phiên trực tuyến ................................................................... 26
+Hình 2.19. Trình tự gửi tin nhắn và cập nhật trạng thái đã xem............................................................ 26
+Hình 2.20. Trình tự chia sẻ và tải tệp đính kèm .................................................................................... 27
+Hình 2.21. Các nhóm thành phần trong mã nguồn................................................................................ 28
+Hình 2.22. Các lớp phía máy chủ và trách nhiệm xử lý........................................................................ 28
+Hình 2.23. Các lớp phía máy trạm và quan hệ cộng tác........................................................................ 29
+Hình 2.24. Quan hệ dữ liệu tài khoản, bạn bè và nội dung ................................................................... 29
+Hình 2.25. Quan hệ dữ liệu hội thoại, tin nhắn và tệp........................................................................... 30
+Hình 2.26. Trao đổi tin nhắn qua các tầng truyền thông....................................................................... 32
+Hình 2.27. Đóng gói, vận chuyển và khôi phục bản tin ........................................................................ 32
+Hình 2.28. Thiết lập và kết thúc một kết nối......................................................................................... 33
+Hình 2.29. Chồng giao thức sử dụng trong DiTuVippro ...................................................................... 33
+Hình 3.1. Giao diện cấu hình kết nối và đăng nhập .............................................................................. 35
+Hình 3.2. Giao diện quản lý hồ sơ cá nhân ........................................................................................... 36
+Hình 3.3. Giao diện tìm kiếm và quản lý bạn bè................................................................................... 36
+Hình 3.4. Bảng tin và các thao tác tương tác bài viết............................................................................ 37
+Hình 3.5. Giao diện trò chuyện và chia sẻ tệp đa phương tiện.............................................................. 38
+Hình 3.6. Trình tự thiết lập và trao đổi âm thanh cuộc gọi cá nhân ...................................................... 39
+Hình 3.7. Trình tự tham gia và trao đổi âm thanh cuộc gọi nhóm ........................................................ 40
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+v ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+DANH MỤC BẢNG BIỂU
+Bảng 1.1. Các tầng trong mô hình tham chiếu OSI................................................................................. 3
+Bảng 1.2. Các tầng trong mô hình kiến trúc TCP/IP............................................................................... 4
+Bảng 1.3. So sánh mô hình Client – Server và Peer-to-Peer................................................................... 6
+Bảng 2.1. Tổng hợp các nhóm chức năng chính của DiTuVippro........................................................ 13
+Bảng 2.2. Cấu trúc thông tin của bản tin trao đổi.................................................................................. 15
+Bảng 2.3. Dữ liệu tài khoản, quan hệ và nội dung ................................................................................ 30
+Bảng 2.4. Dữ liệu hội thoại và các bảng hỗ trợ..................................................................................... 31
+Bảng 3.1. Môi trường và công cụ cài đặt hệ thống ............................................................................... 34
+Bảng 3.2. Kết quả kiểm thử tự động của đồ án..................................................................................... 41
+Bảng 3.3. Kịch bản kiểm thử tích hợp trên LAN.................................................................................. 42
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+vi ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+DANH MỤC CỤM TỪ VIẾT TẮT
+Từ viết tắt Giải thích
+TCP Transmission Control Protocol
+IP Internet Protocol
+OSI Open Systems Interconnection
+UML Unified Modeling Language
+JSON JavaScript Object Notation
+GUI Graphical User Interface
+SQL Structured Query Language
+JVM Java Virtual Machine
+ERD Entity Relationship Diagram
+UI User Interface
+UDP User Datagram Protocol
+LAN Local Area Network
+PCM Pulse Code Modulation
+JDBC Java Database Connectivity
+DAO Data Access Object
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+1 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+LỜI MỞ ĐẦU
+DiTuVippro là ứng dụng mạng xã hội desktop dành cho người dùng trong mạng 
+LAN. Đề tài triển khai mô hình Client–Server để các máy trạm có thể kết bạn, chia sẻ 
+bài viết, nhắn tin, gửi tệp và gọi thoại qua một máy chủ chung.
+Ứng dụng dùng JavaFX cho giao diện, TCP Socket cho truyền thông và MySQL 
+cho lưu trữ. Máy chủ phục vụ nhiều kết nối bằng nhóm luồng, quản lý phiên sau đăng 
+nhập và định tuyến sự kiện đến người dùng trực tuyến. Dữ liệu trao đổi có dạng JSON 
+UTF-8 theo từng dòng.
+Mục tiêu của đồ án là áp dụng kiến thức lập trình mạng vào một hệ thống có 
+tương tác nhiều người dùng. Các luồng kết nối, trao đổi tin, chia sẻ tệp và gọi nhóm 
+cho thấy cách phối hợp phần mềm ở máy trạm, máy chủ và tầng dữ liệu.
+Chương 1 trình bày cơ sở lý thuyết. Chương 2 mô tả kiến trúc, giao thức và các sơ 
+đồ thiết kế của DiTuVippro. Chương 3 hướng dẫn cài đặt, sử dụng và kiểm thử ứng 
+dụng.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+2 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+CHƯƠNG 1 CƠ SỞ LÝ THUYẾT VÀ CÔNG NGHỆ
+1.1 Sơ lược về lập trình mạng
+Lập trình mạng (LTM) là lĩnh vực lập trình cho phép các ứng dụng trao đổi dữ 
+liệu và phối hợp hoạt động thông qua mạng máy tính. Thông qua các giao thức và giao 
+diện lập trình mạng, chương trình có thể thiết lập kết nối, gửi yêu cầu, tiếp nhận thông 
+điệp và xử lý dữ liệu giữa các thiết bị hoặc tiến trình khác nhau. Lập trình mạng là nền 
+tảng của nhiều ứng dụng hiện nay như mạng xã hội, hệ thống nhắn tin trực tuyến, ứng 
+dụng chia sẻ dữ liệu và các dịch vụ Web.
+Một ứng dụng mạng thường gồm nhiều thành phần giao tiếp với nhau theo những 
+quy tắc thống nhất. Để quá trình trao đổi dữ liệu diễn ra chính xác, các thành phần cần 
+sử dụng giao thức phù hợp, xác định cấu trúc thông điệp và xử lý những tình huống 
+như kết nối bị gián đoạn, dữ liệu không hợp lệ hoặc phản hồi chậm. Trong mô hình 
+TCP/IP, TCP và UDP là hai giao thức thuộc tầng giao vận, cung cấp các phương thức 
+truyền dữ liệu khác nhau. Socket là giao diện lập trình cho phép ứng dụng sử dụng các 
+giao thức này để giao tiếp qua mạng.
+Tùy theo cách tổ chức và yêu cầu của hệ thống, ứng dụng mạng có thể được xây 
+dựng theo nhiều mô hình khác nhau, phổ biến như Client–Server, Peer-to-Peer (P2P) 
+và hệ thống phân tán. Mỗi mô hình có cách phân chia trách nhiệm, quản lý tài nguyên 
+và tổ chức giao tiếp riêng.
+Trong DiTuVippro, lập trình mạng được dùng để xây dựng giao tiếp giữa ứng 
+dụng JavaFX và Java TCP Server. Máy chủ xử lý kết nối nhiều người dùng, trả phản 
+hồi nghiệp vụ và chủ động gửi sự kiện đến người nhận. Bản tin được biểu diễn dưới 
+dạng JSON UTF-8 theo từng dòng. Tài khoản, bài viết và lịch sử hội thoại được lưu 
+tập trung trong MySQL.
+1.2 Các mô hình trong lập trình mạng
+Trong lập trình mạng, các mô hình được sử dụng để mô tả cách tổ chức giao tiếp, 
+phân chia chức năng và trao đổi dữ liệu giữa các thành phần của hệ thống. Mỗi mô 
+hình có cách tiếp cận riêng, từ phân chia quá trình truyền thông thành các tầng đến tổ 
+chức vai trò giữa các máy tính. Việc tìm hiểu những mô hình này giúp lựa chọn kiến 
+trúc phù hợp và làm rõ quá trình truyền dữ liệu trong ứng dụng mạng.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+3 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+1.2.1 Mô hình tham chiếu OSI gồm 7 tầng
+Hình 1.1. Mô hình tham chiếu OSI gồm 7 tầng
+Mô hình OSI (Open Systems Interconnection) là mô hình tham chiếu mô tả quá 
+trình giao tiếp mạng thông qua bảy tầng chức năng. Mỗi tầng đảm nhiệm một nhiệm 
+vụ nhất định, sử dụng dịch vụ của tầng bên dưới và cung cấp dịch vụ cho tầng bên 
+trên. Cách tổ chức này giúp phân chia các chức năng mạng rõ ràng, thuận tiện cho việc 
+nghiên cứu, thiết kế và xác định nguyên nhân sự cố.
+Bảng 1.1. Các tầng trong mô hình tham chiếu OSI
+Tầng Tên tầng Chức năng chính
+7 Application – Ứng dụng Cung cấp các dịch vụ mạng phục vụ ứng dụng 
+người dùng.
+6 Presentation – Trình diễn Xử lý biểu diễn dữ liệu, chuyển đổi định dạng và 
+các chức năng liên quan.
+5 Session – Phiên Quản lý phiên giao tiếp giữa các ứng dụng.
+4 Transport – Giao vận Truyền dữ liệu giữa các đầu cuối, hỗ trợ phân đoạn 
+và các cơ chế điều khiển.
+3 Network – Mạng Định địa chỉ logic và định tuyến dữ liệu giữa các 
+mạng.
+2 Data Link – Liên kết dữ liệu Truyền dữ liệu trên liên kết mạng, tổ chức khung 
+và xử lý địa chỉ liên kết.
+1 Physical – Vật lý Truyền các bit thông qua môi trường vật lý.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+4 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+Khi gửi dữ liệu, thông tin từ tầng ứng dụng được chuyển xuống các tầng bên dưới 
+để xử lý và truyền đi. Ở phía nhận, dữ liệu được chuyển ngược lên các tầng để tiếp tục 
+xử lý. Quá trình này thường được mô tả bằng hai khái niệm là đóng gói và tháo gói dữ 
+liệu.
+Trong lập trình mạng, mô hình OSI giúp xác định chức năng của từng thành phần 
+trong quá trình giao tiếp. Chẳng hạn, việc truyền dữ liệu giữa hai tiến trình liên quan 
+đến tầng giao vận, trong khi cấu trúc và cách xử lý thông điệp thuộc về logic của tầng 
+ứng dụng.
+1.2.2 Mô hình TCP/IP gồm 4 tầng
+TCP/IP là bộ giao thức nền tảng của Internet, đồng thời là mô hình phổ biến dùng 
+để mô tả quá trình giao tiếp giữa các thiết bị trong mạng. Mô hình TCP/IP thường 
+được trình bày với bốn tầng, mỗi tầng đảm nhiệm một nhóm chức năng cụ thể.
+Hình 1.2. Mô hình kiến trúc mạng TCP/IP gồm 4 tầng
+Bảng 1.2. Các tầng trong mô hình kiến trúc TCP/IP
+Tầng Chức năng Ví dụ
+Application – Ứng dụng Cung cấp các giao thức và định dạng phục 
+vụ ứng dụng. HTTP, DNS
+Transport – Giao vận Truyền dữ liệu giữa các tiến trình theo cơ 
+chế của giao thức. TCP, UDP
+Internet Định địa chỉ và định tuyến gói tin giữa các 
+mạng.
+IP
+Network Access – Truy cập 
+mạng
+Truyền dữ liệu trên liên kết mạng cụ thể. Ethernet, WiFi
+So với OSI, mô hình TCP/IP có cách phân chia thực tiễn hơn đối với bộ giao thức 
+Internet. Ba tầng Application, Presentation và Session của OSI được gộp tương ứng 
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+5 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+vào tầng Application của TCP/IP; tầng Transport tương ứng với tầng Transport; tầng 
+Network tương ứng với tầng Internet; còn hai tầng Data Link và Physical được bao 
+quát trong tầng Network Access.
+Hình 1.3. Ánh xạ giữa mô hình tham chiếu OSI và mô hình TCP/IP
+Hai mô hình có cách phân chia khác nhau nhưng bổ trợ cho nhau. OSI giúp giải 
+thích chức năng theo từng tầng, trong khi TCP/IP gắn trực tiếp với các giao thức 
+thường được sử dụng khi xây dựng ứng dụng mạng.
+Trong đó, TCP cung cấp cơ chế truyền dữ liệu có thứ tự và hỗ trợ độ tin cậy; UDP 
+truyền dữ liệu theo từng datagram mà không tự bảo đảm việc giao nhận. IP đảm nhiệm 
+việc định địa chỉ và định tuyến gói tin.
+Đối với DiTuVippro, mô hình TCP/IP là cơ sở để giải thích quá trình giao tiếp 
+giữa Client và Server. TCP đảm nhiệm vận chuyển luồng byte, còn JSON và quy ước 
+xuống dòng xác định cấu trúc cùng ranh giới của bản tin tầng ứng dụng.
+1.2.3 Mô hình Client–Server
+Client–Server là mô hình tổ chức ứng dụng mạng trong đó Client gửi yêu cầu sử 
+dụng dịch vụ, còn Server tiếp nhận và xử lý yêu cầu đó. Server thường quản lý dữ liệu 
+hoặc cung cấp các chức năng dùng chung, trong khi Client đảm nhiệm việc tương tác 
+với người dùng và gửi yêu cầu đến Server.
+Quá trình giao tiếp cơ bản gồm các bước:
+1. Client thiết lập kết nối đến Server.
+2. Client gửi thông điệp yêu cầu qua kết nối.
+3. Server tiếp nhận và phân tích thông điệp.
+4. Server thực hiện xử lý nghiệp vụ tương ứng.
+5. Server gửi kết quả hoặc phản hồi về Client.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+6 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+Hình 1.4. Mô hình kiến trúc Client – Server
+Ưu điểm của mô hình Client–Server là tập trung việc xử lý và quản lý dữ liệu tại 
+Server, giúp thống nhất nghiệp vụ và thuận tiện cho việc quản lý hệ thống. Tuy nhiên, 
+Server có thể trở thành điểm nghẽn hoặc điểm lỗi tập trung nếu không được thiết kế 
+phù hợp.
+Trong DiTuVippro, JavaFX Client chủ động kết nối tới máy chủ. Server đọc bản 
+tin, xác định phiên và chuyển yêu cầu tới thành phần nghiệp vụ. Phản hồi và sự kiện 
+được gửi về máy trạm qua TCP Socket. Hai máy trạm trao đổi thông qua Server bằng 
+mã người dùng hoặc mã hội thoại.
+1.2.4. Mô hình Peer-to-Peer (P2P)
+Peer-to-Peer là mô hình mạng trong đó các nút có thể trực tiếp cung cấp và sử 
+dụng tài nguyên của nhau. Tùy thuộc vào thiết kế, một nút có thể vừa đóng vai trò 
+cung cấp dịch vụ vừa sử dụng dịch vụ do các nút khác cung cấp.
+P2P có ưu điểm là có thể tận dụng tài nguyên của nhiều nút và giảm sự phụ thuộc 
+vào một máy chủ trung tâm. Tuy nhiên, mô hình này cũng đặt ra những thách thức 
+trong việc tìm kiếm nút, quản lý dữ liệu, xác thực, đồng bộ và xử lý khi các nút tham 
+gia hoặc rời khỏi mạng.
+Bảng 1.3. So sánh mô hình Client – Server và Peer-to-Peer
+Tiêu chí P2P Client – Server
+Vai trò các nút Các nút có thể vừa cung cấp vừa 
+sử dụng tài nguyên
+Phân chia vai trò Client và 
+Server
+Quản lý dữ liệu Có thể phân tán giữa các nút Thường tập trung tại Server
+Quản lý hệ thống Phụ thuộc vào cơ chế phối hợp 
+giữa các nút Dễ tổ chức tập trung
+Hạn chế Quản lý và đồng bộ các nút 
+phức tạp hơn
+Phụ thuộc vào năng lực và tính 
+sẵn sàng của Server
+P2P thường được sử dụng trong các hệ thống chia sẻ tài nguyên hoặc truyền dữ 
+liệu trực tiếp giữa các nút. Tuy nhiên, không phải ứng dụng nào có chức năng nhắn tin 
+hay chia sẻ tệp cũng là hệ thống P2P; điều này phụ thuộc vào kiến trúc giao tiếp thực 
+tế.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+7 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+Đối với DiTuVippro, máy trạm đi qua Server để trao đổi tin nhắn, ảnh và tệp. Máy 
+chủ đảm nhiệm lưu trữ và định tuyến. Vì thế mô hình Client–Server là cơ sở khi phân 
+tích các luồng của hệ thống.
+1.2.5. Mô hình hệ thống phân tán
+Hệ thống phân tán là hệ thống gồm nhiều máy tính hoặc tiến trình độc lập phối 
+hợp với nhau thông qua mạng để thực hiện một mục tiêu chung. Các thành phần có thể 
+nằm trên những máy khác nhau, sử dụng tài nguyên riêng và trao đổi thông tin thông 
+qua cơ chế giao tiếp được thống nhất.
+Một số đặc điểm quan trọng của hệ thống phân tán gồm khả năng phối hợp giữa 
+các thành phần, chia sẻ tài nguyên, xử lý đồng thời và hỗ trợ mở rộng. Tuy nhiên, hệ 
+thống cũng phải giải quyết các vấn đề như độ trễ mạng, lỗi kết nối, đồng bộ dữ liệu, 
+tính nhất quán và khả năng tiếp tục hoạt động khi một thành phần gặp sự cố.
+Client–Server và P2P là những cách tổ chức giao tiếp có thể xuất hiện trong hệ 
+thống phân tán. Tuy nhiên, hai khái niệm này không hoàn toàn đồng nghĩa với hệ 
+thống phân tán: Client–Server mô tả vai trò giao tiếp giữa Client và Server, còn hệ 
+thống phân tán nhấn mạnh sự phối hợp giữa nhiều thành phần độc lập qua mạng.
+Client và Server của DiTuVippro có thể chạy trên các máy khác nhau. Trong mô 
+hình triển khai cơ bản, một máy chủ xử lý kết nối và truy cập MySQL để lấy dữ liệu 
+dùng chung cho các phiên máy trạm.
+1.3 Các giao thức mạng
+Giao thức mạng là tập hợp các quy tắc quy định cách các thiết bị và ứng dụng trao 
+đổi dữ liệu qua mạng máy tính. Mỗi giao thức đảm nhiệm một vai trò nhất định trong 
+quá trình truyền thông, từ truyền dữ liệu giữa các tiến trình đến quy định cách ứng 
+dụng gửi yêu cầu và nhận phản hồi. Trong mô hình TCP/IP, TCP và UDP thuộc tầng 
+giao vận, còn HTTP thuộc tầng ứng dụng.
+Trong DiTuVippro, TCP Socket được dùng cho xác thực, quản lý dữ liệu, tin 
+nhắn, tệp và truyền khung thoại. UDP và HTTP là các giao thức tham chiếu để giải 
+thích sự khác biệt giữa datagram, luồng byte và giao thức yêu cầu – phản hồi tầng ứng 
+dụng.
+1.3.1. Giao thức UDP (User Datagram Protocol)
+UDP (User Datagram Protocol) là giao thức thuộc tầng giao vận trong mô hình 
+TCP/IP, cho phép truyền dữ liệu dưới dạng các datagram mà không cần thiết lập kết 
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+8 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+nối trước. Mỗi datagram UDP có phần tiêu đề dài 8 byte, gồm bốn trường: cổng 
+nguồn, cổng đích, độ dài và checksum, tiếp theo là phần dữ liệu.
+Khác với TCP, UDP không tự bảo đảm dữ liệu được chuyển đến đích, không tự 
+truyền lại các datagram bị mất và không bảo đảm thứ tự nhận dữ liệu. Do không thực 
+hiện các cơ chế xác nhận và truyền lại như TCP, UDP có cách thức truyền dữ liệu đơn 
+giản, phù hợp với những chức năng ưu tiên độ trễ thấp hoặc có cơ chế xử lý riêng ở 
+tầng ứng dụng.
+Một số ứng dụng sử dụng UDP
+UDP phù hợp với những ứng dụng truyền dữ liệu ngắn, chấp nhận bỏ dữ liệu cũ 
+hoặc tự quản lý độ tin cậy. Các ví dụ dưới đây minh họa những yêu cầu thường gặp 
+khi cân nhắc lựa chọn UDP.
+• Khám phá thiết bị trong LAN có thể dùng gói quảng bá, để máy gửi tìm 
+dịch vụ khi chưa biết địa chỉ cụ thể.
+• Trạng thái tạm thời như vị trí trong trò chơi có thể ưu tiên dữ liệu cập nhật 
+gần nhất, với cơ chế xử lý mất gói ở ứng dụng.
+• Ứng dụng thoại theo thời gian thực có thể dùng UDP kết hợp cơ chế bù trễ, 
+phát theo nhịp và xử lý khung bị mất.
+• Với dữ liệu hình ảnh theo thời gian thực, ứng dụng cần quản lý thứ tự và 
+lựa chọn cách xử lý nếu một phần dữ liệu đến muộn hoặc không đến.
+Khi dùng UDP, các cơ chế đo độ trễ, kiểm tra thứ tự hoặc yêu cầu truyền lại được 
+thiết kế theo tính chất của ứng dụng. Một bản tin điều khiển và một khung âm thanh có 
+thể có yêu cầu giao nhận khác nhau.
+DiTuVippro truyền cả báo hiệu lẫn khung PCM qua TCP Server. Các kiến thức về 
+Datagram Socket trong mục này làm cơ sở so sánh cơ chế giao tiếp.
+1.3.2. Giao thức TCP (Transmission Control Protocol)
+TCP (Transmission Control Protocol) là giao thức thuộc tầng giao vận, cung cấp 
+cơ chế truyền dữ liệu hướng kết nối giữa hai tiến trình. TCP được sử dụng rộng rãi 
+trong các ứng dụng cần dữ liệu được truyền nhận tin cậy, chẳng hạn trao đổi thông tin, 
+truy cập Web và truyền tệp.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+9 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+Hình 1.5. Quá trình bắt tay ba bước (Three-way Handshake) của giao thức TCP
+Trước khi truyền dữ liệu, hai đầu kết nối TCP thực hiện quá trình bắt tay ba bước 
+(three-way handshake), gồm SYN, SYN-ACK và ACK. Quá trình này giúp thiết lập 
+kết nối và đồng bộ các thông tin cần thiết giữa hai đầu. Khi truyền dữ liệu, TCP sử 
+dụng số thứ tự, xác nhận, cơ chế truyền lại và điều khiển luồng để hỗ trợ việc chuyển 
+giao dữ liệu đầy đủ và đúng thứ tự. Khi kết thúc kết nối, hai đầu thực hiện các bước 
+đóng kết nối theo quy định của TCP.
+TCP cung cấp dữ liệu dưới dạng luồng byte liên tục (byte stream). Điều này có 
+nghĩa TCP không giữ nguyên ranh giới của từng thông điệp do ứng dụng gửi. Một 
+thông điệp có thể được nhận thành nhiều phần, hoặc dữ liệu của nhiều thông điệp có 
+thể được đọc trong cùng một lần nhận. Do đó, ứng dụng cần tự định nghĩa cơ chế xác 
+định ranh giới thông điệp.
+Ưu điểm của TCP là hỗ trợ truyền dữ liệu tin cậy và có thứ tự, phù hợp với các 
+ứng dụng cần duy trì tính nhất quán của thông tin. Hạn chế của TCP là cần thiết lập kết 
+nối và có chi phí xử lý liên quan đến xác nhận, truyền lại và điều khiển luồng. Tuy 
+nhiên, những đặc điểm này không đồng nghĩa TCP không thể được sử dụng trong ứng 
+dụng thời gian thực; việc lựa chọn giao thức phụ thuộc vào yêu cầu và cách thiết kế hệ 
+thống.
+Áp dụng TCP trong DiTuVippro
+DiTuVippro sử dụng TCP cho giao tiếp giữa Client và Server. Client nhập IP và 
+cổng, mở kết nối và gửi các yêu cầu nghiệp vụ. Cổng mặc định là 5000, cấu hình qua 
+server.port.
+NetworkClient quản lý socket ở phía máy trạm. ServerManager tiếp nhận kết nối 
+và giao cho ClientHandler. Các Service xử lý nghiệp vụ. DAO truy xuất MySQL, còn 
+FileService lưu dữ liệu nhị phân trên máy chủ.
+Lớp Packet là cấu trúc chung của thông điệp. Gson chuyển đổi dữ liệu giữa đối 
+tượng Java và JSON. Các kiểu LOGIN, CREATE_POST, 
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+10 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+SEND_FRIEND_REQUEST và SEND_MESSAGE biểu diễn thao tác ứng dụng 
+tương ứng.
+Phía gửi dùng BufferedWriter ghi JSON rồi thêm ký tự xuống dòng. Phía nhận gọi 
+BufferedReader.readLine() để lấy trọn bản tin. Trường requestId giúp NetworkClient 
+ghép phản hồi với thao tác đang chờ.
+Cùng một socket có thể truyền yêu cầu, phản hồi và sự kiện. Mô hình này hỗ trợ 
+cập nhật tin nhắn, thông báo và trạng thái phiên trong khi người dùng tiếp tục thao tác 
+trên máy trạm.
+1.3.3. Giao thức HTTP (Hypertext Transfer Protocol)
+HTTP (Hypertext Transfer Protocol) là giao thức thuộc tầng ứng dụng, được sử 
+dụng phổ biến trong các hệ thống Web để trao đổi dữ liệu giữa Client và Server. HTTP 
+hoạt động theo mô hình yêu cầu – phản hồi (Request–Response): Client gửi yêu cầu 
+đến Server, Server tiếp nhận, xử lý và gửi phản hồi tương ứng. Dữ liệu trao đổi thông 
+qua HTTP có thể bao gồm văn bản, hình ảnh, tệp và nhiều loại nội dung khác.
+Một thông điệp HTTP thường gồm phương thức yêu cầu, đường dẫn tài nguyên, 
+các trường tiêu đề (Headers) và phần nội dung (Body) nếu có. Một số phương thức 
+phổ biến gồm GET, POST, PUT và DELETE, lần lượt phục vụ các thao tác truy xuất, 
+gửi, cập nhật và xóa tài nguyên. HTTP được sử dụng rộng rãi trong hoạt động xây 
+dựng website và API để hỗ trợ giao tiếp giữa ứng dụng phía Client và máy chủ.
+Trong DiTuVippro, giao thức ứng dụng được quy định bằng Packet JSON theo 
+dòng trên TCP Socket. Các thao tác lấy bảng tin, tải ảnh và tải tệp dùng các loại Packet 
+của dự án.
+HTTP định nghĩa phương thức, đường dẫn, trường tiêu đề và quy tắc phản hồi. 
+Trong giao thức DiTuVippro, PacketType chọn nghiệp vụ, requestId giúp ghép phản 
+hồi, còn nội dung data phụ thuộc từng thao tác.
+TCP và UDP cung cấp các cơ chế giao vận. HTTP mô tả quy tắc trao đổi ở tầng 
+ứng dụng. Khi phân tích một chương trình mạng, cần xác định riêng giao thức ứng 
+dụng và phương thức vận chuyển được sử dụng.
+1.4. Một số cơ chế và phương thức giao tiếp mạng
+1.4.1. Java RMI (Remote Method Invocation)
+Java RMI là cơ chế cho phép một chương trình Java gọi phương thức của đối 
+tượng đang chạy trên một máy ảo Java khác thông qua mạng. RMI hỗ trợ xây dựng 
+các ứng dụng phân tán, giúp các chương trình trao đổi dữ liệu và thực hiện chức năng 
+từ xa mà không cần tự xử lý toàn bộ quá trình truyền nhận thông điệp.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+11 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+DiTuVippro gọi nghiệp vụ bằng cách gửi Packet đến Server. ClientHandler phân 
+nhánh theo PacketType rồi gọi các lớp Service ở phía máy chủ.
+1.4.2. Unicast, Multicast và Broadcast
+Unicast, Multicast và Broadcast là ba phương thức phân phối dữ liệu trong mạng máy 
+tính:
+• Unicast: Truyền dữ liệu từ một nguồn đến một đích cụ thể, thường được sử 
+dụng trong giao tiếp giữa client và server.
+• Multicast: Gửi dữ liệu từ một nguồn đến một nhóm thiết bị đã tham gia nhóm 
+multicast, phù hợp với các ứng dụng cần phân phối dữ liệu cho nhiều thiết bị.
+• Broadcast: Gửi dữ liệu đến các thiết bị trong phạm vi mạng hỗ trợ quảng bá, 
+thường được sử dụng trong một số hoạt động khám phá thiết bị hoặc trao đổi 
+thông tin trong mạng cục bộ.
+Các kết nối trong DiTuVippro là unicast TCP giữa từng máy trạm và máy chủ. Khi cần 
+phát sự kiện đến nhiều người, Server gửi riêng trên từng socket đích đang trực tuyến.
+1.5. Ngôn ngữ lập trình Java
+Java là ngôn ngữ lập trình bậc cao, hỗ trợ lập trình hướng đối tượng và được sử 
+dụng rộng rãi trong phát triển các ứng dụng desktop, ứng dụng doanh nghiệp và hệ 
+thống mạng. Một đặc điểm nổi bật của Java là chương trình sau khi biên dịch thành 
+bytecode có thể thực thi trên các nền tảng hỗ trợ Java Virtual Machine (JVM). Điều 
+này góp phần tăng tính linh hoạt và khả năng triển khai ứng dụng trên nhiều môi 
+trường khác nhau.
+Java cung cấp hệ thống thư viện phong phú, hỗ trợ nhiều chức năng cần thiết trong 
+quá trình xây dựng ứng dụng mạng. Trong đó, gói java.net cung cấp các lớp phục vụ 
+giao tiếp qua mạng, đặc biệt là cơ chế truyền thông dựa trên TCP Socket. Một số lớp 
+quan trọng gồm:
+• Socket: Được sử dụng ở phía client để thiết lập kết nối với máy chủ và trao 
+đổi dữ liệu thông qua kết nối TCP.
+• ServerSocket: Được sử dụng ở phía server để lắng nghe các yêu cầu kết 
+nối đến từ client và chấp nhận kết nối khi có yêu cầu phù hợp.
+• InetAddress: Cung cấp các phương thức làm việc với địa chỉ IP và thông 
+tin địa chỉ của máy chủ hoặc thiết bị mạng.
+Bên cạnh đó, Java cung cấp các luồng nhập và xuất dữ liệu như InputStream và 
+OutputStream, cho phép chương trình đọc và ghi dữ liệu qua kết nối mạng. Khi kết 
+hợp Socket với các luồng dữ liệu, ứng dụng có thể xây dựng quy trình trao đổi thông 
+tin giữa client và server. Đối với giao tiếp dựa trên TCP, cần có cơ chế xác định ranh 
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+12 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+giới thông điệp phù hợp vì TCP cung cấp luồng byte, không tự bảo đảm mỗi lần đọc 
+tương ứng với một thông điệp hoàn chỉnh.
+Một ưu điểm khác của Java là hỗ trợ lập trình đa luồng thông qua các cơ chế như 
+Thread và ExecutorService. Trong ứng dụng mạng, đa luồng có thể được sử dụng để 
+xử lý nhiều kết nối hoặc tác vụ đồng thời, giúp server phục vụ nhiều client mà không 
+phải thực hiện toàn bộ công việc theo một trình tự duy nhất. Tuy nhiên, hiệu quả của 
+phương pháp này phụ thuộc vào cách tổ chức luồng, quản lý tài nguyên và đồng bộ dữ 
+liệu trong chương trình.
+Ngoài các chức năng giao tiếp mạng, Java còn hỗ trợ tổ chức chương trình thành 
+các lớp và thành phần có nhiệm vụ riêng biệt. Cách tổ chức này giúp phân tách xử lý 
+nghiệp vụ, giao tiếp mạng và quản lý dữ liệu, từ đó thuận lợi hơn cho việc bảo trì, 
+kiểm thử và mở rộng hệ thống.
+Trong DiTuVippro, Java 17 được dùng cho Client và Server. JavaFX phụ trách 
+giao diện, java.net cung cấp Socket và ServerSocket, còn ExecutorService tổ chức các 
+worker. Java Sound hỗ trợ thu và phát PCM, JDBC kết nối với MySQL và Gson 
+chuyển đổi Packet sang JSON.
+Nhìn chung, Java phù hợp với việc phát triển ứng dụng mạng nhờ hỗ trợ giao tiếp 
+TCP, xử lý dữ liệu, lập trình đa luồng và tổ chức chương trình theo hướng đối tượng. 
+Các thư viện có sẵn giúp giảm khối lượng công việc phải xây dựng từ đầu, đồng thời 
+hỗ trợ phát triển những ứng dụng có cấu trúc rõ ràng và dễ bảo trì.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+13 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+CHƯƠNG 2 PHÂN TÍCH VÀ THIẾT KẾ HỆ THỐNG
+2.1. Giới thiệu sơ lược bài toán cần thực hiện
+DiTuVippro là ứng dụng mạng xã hội mini dành cho máy tính để bàn trong mạng 
+LAN. Bài toán đặt ra là để nhiều người dùng trên các máy khác nhau đăng ký tài 
+khoản, kết bạn, chia sẻ bài viết và giao tiếp qua một máy chủ chung. Người nhận có 
+thể thấy tin và thông báo trong phiên hiện tại. Khi họ ngoại tuyến, máy chủ vẫn lưu dữ 
+liệu để đồng bộ vào lần đăng nhập sau.
+Từ góc độ lập trình mạng, hệ thống cần xử lý đồng thời nhiều kết nối, giữ được 
+định danh của từng phiên và phân biệt phản hồi với sự kiện thời gian thực. Máy chủ 
+phải tìm được socket của người nhận mà không yêu cầu máy gửi biết IP của họ. Các 
+thao tác như gửi tin, đăng bài và chấp nhận lời mời đều đi qua máy chủ để dữ liệu có 
+một nguồn thống nhất.
+Bảng 2.1. Tổng hợp các nhóm chức năng chính của DiTuVippro
+STT Nhóm chức năng Nội dung chính
+1 Tài khoản và hồ sơ Đăng ký, đăng nhập, đăng xuất, cập nhật hồ sơ và ảnh đại 
+diện.
+2 Bạn bè Tìm người dùng, gửi lời mời, chấp nhận hoặc từ chối và 
+hủy kết bạn.
+3 Bảng tin Tạo bài chữ hoặc ảnh, xem bảng tin, thích và bình luận.
+4 Hội thoại Nhắn tin trực tiếp hoặc theo nhóm, đọc lịch sử và đồng bộ 
+trạng thái đã xem.
+5 Tệp đính kèm Gửi ảnh, tài liệu và tin nhắn thoại. Tải dữ liệu qua socket.
+6 Gọi thoại Báo hiệu, truyền PCM trong cuộc gọi cá nhân hoặc nhóm.
+7 Thông báo Nhận sự kiện, xem số chưa đọc và đánh dấu đã đọc.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+14 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+2.2. Mô hình tổng quát Client-Server
+Mỗi JavaFX Client có controller phụ trách giao diện và NetworkClient quản lý kết 
+nối. Phía Server tiếp nhận socket, xác định yêu cầu theo PacketType và gọi lớp xử lý 
+nghiệp vụ. Hai đầu dùng cùng các lớp Packet, Request và Response để thống nhất cấu 
+trúc. Các package này cùng nằm trong mã nguồn Maven, với Client và Server có điểm 
+khởi chạy riêng.
+Hình 2.1. Kiến trúc phân tầng và quy ước giao tiếp của DiTuVippro
+Bộ giao tiếp mạng chuyển yêu cầu thành JSON UTF-8, bổ sung dấu kết thúc dòng 
+và gửi qua TCP. Bộ xử lý phiên ở máy chủ đọc trọn bản tin, kiểm tra điều kiện thực 
+hiện và trả kết quả. Máy chủ cũng chủ động thông báo thay đổi tới các phiên khác, 
+chẳng hạn khi có lời mời kết bạn hoặc tin nhắn mới.
+Hình 2.2. Trao đổi yêu cầu, phản hồi và sự kiện
+Mỗi yêu cầu đang chờ được nhận diện bằng mã riêng. Khi phản hồi đến, bộ giao 
+tiếp mạng tìm đúng thao tác để hoàn tất. Bản tin không ghép với thao tác đang chờ 
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+15 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+được chuyển tới bộ phân phối sự kiện. Vì vậy một kết nối có thể vừa trả kết quả cho 
+người dùng vừa tiếp nhận thay đổi do máy chủ gửi.
+Bảng 2.2. Cấu trúc thông tin của bản tin trao đổi
+Thông tin Trường hiện 
+thực Ý nghĩa sử dụng
+Loại thao tác type
+Chọn nghiệp vụ hoặc loại sự kiện mà hai đầu trao 
+đổi.
+Mã yêu cầu requestId Ghép phản hồi với yêu cầu đang chờ ở máy trạm.
+Kết quả success Cho biết yêu cầu xử lý thành công hay thất bại.
+Thông báo message
+Chứa lời giải thích hoặc tham số ngắn theo loại bản 
+tin.
+Nội dung data Chứa dữ liệu nghiệp vụ của yêu cầu, phản hồi hoặc 
+sự kiện.
+Thời điểm timestamp Ghi thời điểm tạo bản tin theo mili giây.
+Trong hiện thực, mã bản tin được sinh khi tạo đối tượng Packet. Phản hồi dùng lại 
+mã yêu cầu gốc. Sự kiện có mã riêng và được nhận diện khi không thuộc danh sách 
+đang chờ. JSON biểu diễn ký tự xuống dòng bên trong chuỗi theo quy tắc escape, nên 
+phần dữ liệu vẫn đi trong một dòng bản tin [4].
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+16 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+2.3. Nguyên lý hoạt động của giao thức TCP-UDP
+Giao tiếp bằng Stream Socket
+Client mở Socket đến địa chỉ IP và cổng của Server. Ở phía nhận, 
+ServerSocket.accept() trả về một socket đã kết nối để ClientHandler quản lý. TCP giữ 
+thứ tự byte, trong khi tầng ứng dụng tự quy định ranh giới bản tin. Mỗi Packet được 
+viết trên một dòng JSON, kết thúc bằng ký tự xuống dòng. Hàm readLine() lấy trọn 
+dòng trước khi Gson giải mã.
+Hình 2.3. Quy trình trao đổi dữ liệu qua kết nối TCP
+Vòng đọc và vòng xử lý giao diện có nhiệm vụ riêng. Luồng đọc nhận phản hồi và 
+sự kiện từ Server. Controller chuyển việc cập nhật JavaFX về luồng giao diện khi cần. 
+Nếu kết nối bị đứt, các yêu cầu chưa hoàn tất sẽ nhận lỗi, giúp giao diện tránh chờ kết 
+quả từ một socket đã đóng.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+17 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+Giao tiếp bằng Datagram Socket
+UDP truyền từng datagram. Máy gửi có thể gửi dữ liệu mà không thiết lập một 
+phiên TCP từ trước, và máy nhận đọc theo từng datagram. Ứng dụng sử dụng UDP 
+phải tự xử lý các yêu cầu về mất gói, thứ tự và truyền lại nếu nghiệp vụ cần những bảo 
+đảm đó.
+Hình 2.4. Minh họa giao tiếp bằng các gói dữ liệu UDP
+Trong phạm vi DiTuVippro, cổng TCP của máy chủ vận chuyển dữ liệu tài khoản, 
+tin nhắn, tệp và khung thoại. Người dùng nhập địa chỉ máy chủ trên màn hình đăng 
+nhập. Sơ đồ UDP minh họa kiến thức giao vận dùng để phân tích lựa chọn kỹ thuật 
+cho đồ án.
+2.4. Phân tích quá trình truyền thông qua mô hình OSI 7 tầng
+2.4.1. Tổng quan quá trình trao đổi thông điệp
+Khi người dùng gửi tin, bộ điều khiển hội thoại thu nhận nội dung và người nhận. 
+Bộ giao tiếp mạng chuyển dữ liệu thành một bản tin hoàn chỉnh rồi ghi vào kết nối 
+TCP. Máy chủ đọc bản tin, xác định tài khoản của phiên và kiểm tra hội thoại trước 
+khi lưu. Trong mã nguồn, các trách nhiệm này tương ứng với ChatController, 
+NetworkClient, ClientHandler và ChatService.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+18 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+2.4.2. Phân tích quá trình truyền thông qua mô hình OSI 7 tầng
+Hình 2.5. Ánh xạ chức năng của DiTuVippro theo bảy tầng OSI
+Ở tầng Ứng dụng, yêu cầu gửi tin xác định nội dung người dùng muốn thực hiện. 
+Góc nhìn Trình diễn thể hiện việc mã hóa JSON UTF-8 và chuyển dữ liệu nhị phân 
+sang Base64. Góc nhìn Phiên thể hiện tài khoản đã đăng nhập cùng trạng thái kết nối. 
+Trong chương trình Java, ba nhóm trách nhiệm này nằm trong các thành phần giao 
+diện và xử lý bản tin.
+Ở các tầng dưới, TCP đảm nhiệm luồng byte và cổng đích, IP đưa gói đến địa chỉ 
+máy chủ, Ethernet hoặc Wi-Fi truyền qua liên kết cục bộ, còn tầng Vật lý mang tín 
+hiệu trên môi trường truyền. Chức năng của mỗi tầng giải thích một nhóm sự cố khác 
+nhau, từ sai IP và cổng đến gói tin hợp lệ về mặt mạng nhưng bị từ chối ở tầng nghiệp 
+vụ.
+2.4.3. Liên hệ với hệ thống DiTuVippro
+Một bản tin đến Server đầy đủ chỉ chứng minh dữ liệu đã đi qua kết nối. Kết quả 
+người dùng thấy còn phụ thuộc xác thực phiên, điều kiện gửi và việc ghi dữ liệu. Vì 
+vậy giao diện kiểm tra riêng trạng thái kết nối và trạng thái của mỗi thao tác thông qua 
+phản hồi tương ứng.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+19 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+2.5. Phân tích và thiết kế hệ thống
+2.5.1. Kiến trúc và mô hình triển khai Client – Server
+Máy chủ giữ vai trò trung tâm, gồm vòng tiếp nhận kết nối, nhóm luồng xử lý, lớp 
+nghiệp vụ và tầng lưu trữ. MySQL giữ dữ liệu quan hệ, còn thư mục server-data chứa 
+ảnh, tệp và âm thanh đã tải lên. Client giao tiếp với Server qua socket, thực hiện thao 
+tác nghiệp vụ bằng các bản tin đã quy ước.
+Hình 2.6. Kiến trúc tổng thể của hệ thống
+ServerManager phân mỗi socket đã chấp nhận cho một ClientHandler. Sau khi 
+đăng nhập, userId được ánh xạ tới phiên trong OnlineUserManager. Các Service có thể 
+yêu cầu gửi sự kiện tới userId cụ thể, qua đó tách định danh người dùng khỏi địa chỉ 
+LAN của máy đang đăng nhập.
+Máy chủ lấy người thực hiện từ phiên đã xác thực. Khi truy xuất lịch sử hoặc gửi 
+tin, nghiệp vụ còn kiểm tra tư cách thành viên của hội thoại. Đối với thao tác xóa 
+thành viên, máy chủ đối chiếu vai trò chủ nhóm. Như vậy tài khoản đăng nhập và 
+quyền đối với dữ liệu là hai điều kiện được kiểm tra ở các bước khác nhau.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+20 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+Hình 2.7. Mô hình triển khai hai máy trạm và một máy chủ
+Máy A chạy Server và truy cập MySQL. Máy B và máy C dùng cùng IP của máy 
+A và cổng đã cấu hình, mặc định là 5000. Địa chỉ khác nhau của hai máy trạm được 
+quản lý ở kết nối TCP. Định tuyến nghiệp vụ dựa vào tài khoản của phiên.
+Hình 2.8. Hai người dùng trao đổi tin nhắn qua máy chủ
+Khi người gửi hoàn thành thao tác, máy chủ lưu tin trước rồi xác nhận kết quả. 
+Nếu người nhận trực tuyến, máy chủ gửi thêm thông báo có tin mới. Nếu người nhận 
+đã rời phiên, lịch sử vẫn nằm trong cơ sở dữ liệu và được tải bằng GET_MESSAGES 
+khi họ đăng nhập lại. Trạng thái đã lưu và trạng thái đã xem được theo dõi ở các thời 
+điểm riêng.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+21 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+2.5.2. Phân tích tác nhân và yêu cầu hệ thống theo mô hình Client – Server
+Khách có thể kiểm tra kết nối, đăng ký và đăng nhập. Thành viên đã đăng nhập sử 
+dụng các nhóm chức năng hồ sơ, bạn bè, bảng tin, trò chuyện, gọi thoại và thông báo. 
+Chủ nhóm là thành viên có quyền quản lý thành viên trong hội thoại nhóm tương ứng.
+Hình 2.9. Ca sử dụng tổng quát của hệ thống
+Hình 2.10. Ca sử dụng kết nối và quản lý phiên
+Kết nối TCP giúp thiết lập đường truyền. Đăng nhập tạo phiên làm việc có định 
+danh. Khi đăng xuất hoặc ngắt kết nối, trạng thái trực tuyến cần được cập nhật để 
+những người dùng còn lại thấy thông tin phù hợp.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+22 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+Hình 2.11. Ca sử dụng hồ sơ, bạn bè và bài viết
+Các thao tác hồ sơ, bạn bè và bài viết làm thay đổi trạng thái lưu trong MySQL. 
+Ví dụ, yêu cầu chấp nhận lời mời cập nhật quan hệ bạn bè và có thể gửi sự kiện 
+FRIEND_ACCEPTED đến người đã gửi lời mời. Dữ liệu bảng tin và ảnh được lấy qua 
+các yêu cầu GET_FEED và GET_POST_IMAGE.
+Hình 2.12. Ca sử dụng hội thoại, chia sẻ tệp và gọi thoại
+Luồng hội thoại có phân quyền theo thành viên. Chủ nhóm có thể xóa thành viên 
+theo quy tắc của ChatService. Tệp và tin nhắn thoại dùng cùng hội thoại, với fileId để 
+tải dữ liệu khi cần. Cuộc gọi cá nhân hoặc nhóm có gói báo hiệu và khung âm thanh 
+riêng.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+23 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+2.5.3. Quy trình xây dựng chương trình TCP
+Máy chủ đọc cấu hình, tạo pool JDBC, mở ServerSocket rồi chuyển các kết nối đã 
+chấp nhận vào ExecutorService. Nhóm luồng cố định có kích cỡ cấu hình qua 
+server.maxThreads, mặc định 100. Vòng accept() tiếp tục nhận máy trạm trong khi các 
+worker phục vụ những phiên đã mở.
+Hình 2.13. Các bước chuẩn bị và tiếp nhận kết nối ở máy chủ
+Máy trạm đọc địa chỉ từ giao diện, gọi Socket.connect(), khởi tạo luồng đọc và ghi 
+UTF-8 rồi bắt đầu nhận bản tin. Khi gửi yêu cầu cần phản hồi, NetworkClient lưu 
+requestId trước khi ghi xuống socket. Cơ chế này giúp luồng đọc liên hệ đúng kết quả 
+ngay khi gói phản hồi đến.
+Hình 2.14. Các bước kết nối và sử dụng dịch vụ ở máy trạm
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+24 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+Hình 2.15. Mô hình xử lý nhiều phiên đồng thời
+Mỗi ClientHandler đọc tuần tự từ socket của mình. Những phiên khác có thể gửi 
+yêu cầu đồng thời nên các thành phần chia sẻ cần quản lý tài nguyên chung. HikariCP 
+giúp tái sử dụng kết nối JDBC cho các thao tác cơ sở dữ liệu. Thông tin trực tuyến giữ 
+ánh xạ userId về handler để Server chủ động gửi sự kiện khi cần.
+Khi Client rời đi, Server đóng tài nguyên gắn với phiên và cập nhật hiện diện. Khi 
+phần đọc của máy trạm dừng vì socket đã ngắt, NetworkClient hoàn tất lỗi các yêu cầu 
+đang chờ và báo trạng thái về giao diện. Người dùng có thể kết nối lại để tải dữ liệu đã 
+lưu.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+25 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+2.5.4. Mô hình hóa hành vi và tương tác
+Hình 2.16. Hoạt động kết nối và xác thực tài khoản
+Điểm quyết định thứ nhất là có mở được socket đến máy chủ hay không. Điểm 
+thứ hai là tài khoản có hợp lệ hay không. Client gửi thông tin đăng nhập qua LOGIN. 
+Chỉ khi Server chấp nhận, giao diện mới chuyển sang màn hình chính.
+Hình 2.17. Hoạt động gửi và tiếp nhận tin nhắn
+Khi gửi tin, máy chủ kiểm tra ngữ cảnh hội thoại và tính hợp lệ của yêu cầu. Với 
+tin nhắn hợp lệ, quá trình lưu trữ và quá trình đẩy tới người nhận là hai bước. Trạng 
+thái ngoại tuyến ảnh hưởng đến khả năng đẩy tức thời, còn tin đã lưu vẫn có trong lịch 
+sử.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+26 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+Hình 2.18. Trình tự xác thực và thiết lập phiên trực tuyến
+ClientHandler chuyển dữ liệu đăng nhập cho AuthService. Sau khi đối chiếu mật 
+khẩu với giá trị băm BCrypt, Server gắn userId với kết nối và phản hồi 
+LOGIN_SUCCESS. Trường hợp thông tin không hợp lệ trả LOGIN_FAILED. Hai 
+phản hồi sử dụng requestId của yêu cầu để máy trạm xử lý đúng thao tác.
+Trong hình, “Xác nhận đăng nhập thành công” tương ứng với phản hồi 
+LOGIN_SUCCESS. “Trả lý do thất bại” tương ứng với LOGIN_FAILED. Khi thất 
+bại, người dùng được sửa thông tin trên màn hình đăng nhập. Việc mở được kết nối 
+TCP mới chỉ đáp ứng điều kiện đường truyền [5], còn tài khoản phải vượt qua bước 
+xác thực của ứng dụng.
+Hình 2.19. Trình tự gửi tin nhắn và cập nhật trạng thái đã xem
+Khi B mở hội thoại, MESSAGE_SEEN báo mốc đọc qua Server. Máy chủ xác 
+minh B thuộc hội thoại, cập nhật dữ liệu đọc và thông báo cho các thành viên trực 
+tuyến khác. Giao diện của A dựa vào cập nhật này để đồng bộ trạng thái đã xem.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+27 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+Hình 2.20. Trình tự chia sẻ và tải tệp đính kèm
+Với ảnh, tài liệu hoặc tin nhắn thoại, request SEND_MESSAGE chứa dữ liệu 
+Base64. Server giải mã và lưu byte vào kho tệp, ghi metadata rồi gắn fileId với bản tin. 
+Người nhận tải tệp bằng DOWNLOAD_FILE. Phản hồi trả tên, MIME và dữ liệu 
+Base64 để Client giải mã lại.
+Hệ thống kiểm tra giới hạn riêng cho ảnh hoặc tin thoại là 10 MiB, cho tệp thông 
+thường là 25 MiB trong luồng đính kèm tin nhắn. Tin thoại được ghi thành WAV với 
+thời lượng tối đa 60 giây. Việc dùng cùng một socket giúp thao tác tải tệp dùng chung 
+phiên đăng nhập và cấu trúc bản tin, nhưng tệp lớn có thể giữ đường gửi lâu hơn các 
+gói ngắn.
+Phần dữ liệu nhị phân và bản ghi metadata được ghi ở những thao tác riêng. Nếu 
+lưu tệp thành công nhưng ghi dữ liệu hoặc tạo tin nhắn thất bại, hiện thực cần bổ sung 
+cơ chế dọn tệp còn lại. Ngoài ra, phân quyền tải tệp cần được kiểm tra theo hội thoại 
+và chủ sở hữu khi hoàn thiện cơ chế truy cập. Đây là các điểm cần tiếp tục xử lý để 
+kho tệp và dữ liệu quan hệ nhất quán hơn.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+28 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+2.5.5. Mô hình cấu trúc các lớp và cơ sở dữ liệu
+Hình 2.21. Các nhóm thành phần trong mã nguồn
+Các lớp điều khiển giao diện tiếp nhận thao tác và gọi bộ giao tiếp mạng. Ở máy 
+chủ, bộ xử lý phiên chuyển yêu cầu tới lớp nghiệp vụ. Lớp truy xuất dữ liệu thực hiện 
+truy vấn MySQL. Package controller, client, server, service và database trong mã 
+nguồn lần lượt hiện thực các nhóm trách nhiệm này.
+Hình 2.22. Các lớp phía máy chủ và trách nhiệm xử lý
+Bộ quản lý máy chủ điều phối việc tiếp nhận kết nối. Bộ xử lý phiên phụ trách 
+một máy trạm, còn bộ quản lý trực tuyến tìm đường gửi sự kiện tới tài khoản đích. Lớp 
+nghiệp vụ điều phối dữ liệu hội thoại, tệp và trạng thái gọi. Các lớp hiện thực lần lượt 
+là ServerManager, ClientHandler, OnlineUserManager, ChatService, FileService và 
+GroupCallRegistry.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+29 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+Hình 2.23. Các lớp phía máy trạm và quan hệ cộng tác
+Bộ giao tiếp mạng giữ kết nối và danh sách yêu cầu đang chờ. Bộ phân phối sự 
+kiện chuyển thay đổi tới màn hình liên quan, còn thông tin phiên giữ tài khoản hiện tại. 
+Đối tượng bản tin mô tả loại thao tác, mã yêu cầu, dữ liệu và kết quả. Các lớp hiện 
+thực là NetworkClient, ClientEventDispatcher, ClientSession và Packet.
+Hình 2.24. Quan hệ dữ liệu tài khoản, bạn bè và nội dung
+Dữ liệu tài khoản là gốc liên kết của các lời mời, quan hệ bạn bè và nội dung. Một 
+bài viết có một tác giả, có thể nhận nhiều lượt thích và bình luận. Lời mời lưu người 
+gửi, người nhận và trạng thái xử lý. Các quan hệ trên hình tương ứng với những bảng 
+và ràng buộc được mô tả trong Bảng 2.3.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+30 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+Bảng 2.3. Dữ liệu tài khoản, quan hệ và nội dung
+Tên trên sơ đồ Bảng hiện thực Dữ liệu và ràng buộc chính
+Người dùng users
+Tên đăng nhập duy nhất, mật khẩu băm, họ 
+tên và ảnh đại diện.
+Lời mời kết bạn friend_requests Người gửi, người nhận và trạng thái. Mỗi 
+cặp gửi–nhận có ràng buộc duy nhất.
+Quan hệ bạn bè friendships Liên kết hai tài khoản và lưu trạng thái 
+quan hệ.
+Bài viết posts
+Liên kết tác giả với nội dung và đường dẫn 
+ảnh.
+Lượt thích post_likes Mỗi cặp người dùng–bài viết được lưu duy 
+nhất.
+Bình luận comments
+Tham chiếu tác giả và bài viết, lưu nội 
+dung bình luận.
+Hình 2.25. Quan hệ dữ liệu hội thoại, tin nhắn và tệp
+Mỗi hội thoại có loại trực tiếp hoặc nhóm và một tập thành viên. Tin nhắn xác 
+định hội thoại, người gửi và tệp đính kèm nếu có. Mốc đọc thuộc về một người dùng 
+trong một hội thoại, vì các thành viên có thể đọc đến những tin khác nhau. Bảng 2.4 
+liên hệ các tên nghiệp vụ trên hình với lược đồ hiện thực.
+Lược đồ SQL còn có notifications cho thông báo, calls cho lịch sử gọi cá nhân và 
+system_logs cho cấu trúc nhật ký. Kho tệp nằm trong server-data, còn bảng files giữ 
+thông tin đường dẫn, kích cỡ và người tải. Phiên gọi nhóm hiện hành được theo dõi 
+trong GroupCallRegistry ở bộ nhớ máy chủ.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+31 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+Bảng 2.4. Dữ liệu hội thoại và các bảng hỗ trợ
+Tên nghiệp vụ Bảng hiện thực Dữ liệu và ràng buộc chính
+Hội thoại conversations Loại trực tiếp hoặc nhóm, tên và thời điểm 
+cập nhật.
+Thành viên conversation_members Liên kết người dùng–hội thoại duy nhất, 
+kèm vai trò trong nhóm.
+Tin nhắn messages
+Hội thoại, người gửi, nội dung, trạng thái 
+và mã tệp tùy chọn.
+Mốc đọc conversation_reads Khóa ghép người dùng–hội thoại và tin 
+cuối đã đọc.
+Tệp đính kèm files Tên gốc, vị trí lưu, kích cỡ, loại dữ liệu và 
+người tải lên.
+Thông báo notifications Người nhận, người tạo sự kiện và cờ đã 
+đọc.
+Lịch sử cuộc gọi calls Hai đầu tham gia, trạng thái, thời lượng và 
+thời điểm.
+Nhật ký hệ thống system_logs Cấu trúc lưu loại sự kiện và mô tả trong 
+lược đồ.
+Khi tạo hội thoại nhóm, lớp truy xuất dữ liệu ghi hội thoại và các thành viên trong 
+một giao dịch. Nếu một bước ghi lỗi, giao dịch được hoàn tác. Việc xóa thành viên 
+cũng có giao dịch để thay đổi danh sách thành viên và dữ liệu liên quan cùng nhau. 
+Các ràng buộc duy nhất trong lược đồ hỗ trợ tránh lưu lặp thành viên hoặc lượt thích.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+32 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+2.5.6. Phân tích quá trình truyền thông theo mô hình 7 tầng OSI và chồng giao 
+thức TCP/IP
+Hình 2.26. Trao đổi tin nhắn qua các tầng truyền thông
+Một lượt nhắn tin qua máy chủ gồm yêu cầu từ người gửi và thông báo tin mới 
+đến người nhận. Máy chủ kết thúc lần truyền thứ nhất để kiểm tra và lưu dữ liệu, sau 
+đó tạo bản tin cho lần truyền tiếp theo. Người nhận mở hội thoại và trả xác nhận đã 
+xem qua máy chủ. Trong mã nguồn, các gói tương ứng là SEND_MESSAGE, 
+NEW_MESSAGE và MESSAGE_SEEN.
+Hình 2.27. Đóng gói, vận chuyển và khôi phục bản tin
+Ở phía gửi, ứng dụng chuyển dữ liệu thành JSON UTF-8 và đánh dấu điểm kết 
+thúc bản tin. Ở phía nhận, TCP tái hợp luồng, sau đó ứng dụng đọc từng bản tin để 
+kiểm tra và lưu nội dung. Bảng 2.2 mô tả ý nghĩa của sáu trường dữ liệu.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+33 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+Hình 2.28. Thiết lập và kết thúc một kết nối
+Bắt tay TCP xảy ra trước LOGIN. Khi kết thúc bình thường, ứng dụng có thể trao 
+đổi LOGOUT rồi đóng socket, còn hệ điều hành thực hiện kết thúc TCP. Khi mất 
+mạng đột ngột, quá trình dọn phiên bắt đầu từ dấu hiệu kết thúc luồng hoặc lỗi đọc, tùy 
+tình huống.
+Hình 2.29. Chồng giao thức sử dụng trong DiTuVippro
+Trong chồng TCP/IP, bản tin JSON và quy ước trao đổi thuộc tầng Ứng dụng; 
+TCP cung cấp dịch vụ Giao vận qua giao diện Socket. IP đảm nhiệm định địa chỉ, còn 
+Ethernet hoặc Wi-Fi cung cấp truy cập mạng. Thử PING/PONG ở tầng ứng dụng giúp 
+kiểm tra khả năng trao đổi bản tin trước khi đối chiếu lỗi đăng nhập hoặc lỗi xử lý 
+nghiệp vụ.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+34 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+CHƯƠNG 3 CÀI ĐẶT, KIỂM THỬ VÀ HƯỚNG DẪN SỬ 
+DỤNG
+3.1 Môi trường và công cụ
+Bảng 3.1. Môi trường và công cụ cài đặt hệ thống
+Thành phần Giá trị và vai trò
+JDK Java 17 cho máy chủ và máy trạm.
+JavaFX JavaFX 17.0.10 cho các màn hình FXML, CSS và trình phát đa 
+phương tiện.
+Maven Xây dựng dự án, quản lý thư viện và chạy kiểm thử.
+MySQL và JDBC MySQL 8, Connector/J và HikariCP cho tầng lưu trữ máy chủ.
+Gson Chuyển đổi Packet sang JSON và đọc bản tin nhận được.
+BCrypt Băm và đối chiếu mật khẩu.
+Java Sound Thu, phát và xử lý PCM cho gọi thoại.
+JUnit 5 Kiểm thử tự động các lớp giao thức, nghiệp vụ và âm thanh.
+PlantUML Kết xuất sơ đồ phân tích và thiết kế từ tệp .puml.
+Có thể chạy tất cả trên một máy để kiểm tra ban đầu. Khi trình diễn mạng LAN, 
+bố trí một máy chủ và từ hai máy trạm trở lên. Các máy tham gia gọi cần có micrô và 
+thiết bị phát tiếng. Mã dự án nằm trong src/main/java, tài nguyên JavaFX và lược đồ 
+SQL nằm trong src/main/resources.
+3.2 Cài đặt và chạy chương trình
+Cài JDK, Maven và MySQL trên máy phù hợp. Từ thư mục có pom.xml, mở tệp 
+src/main/resources/database/dituvippro.sql trong MySQL Workbench và thực thi để 
+tạo cơ sở dữ liệu cùng các bảng. Tài khoản thực thi phải có quyền tạo và cập nhật cơ 
+sở dữ liệu.
+Trong server.properties, đặt db.host, db.port, db.name, db.user và db.password 
+theo môi trường. Cấu hình mặc định dùng cơ sở dữ liệu dituvippro và cổng MySQL 
+3306. server.port là cổng mà Client kết nối đến, mặc định 5000. Với nhiều máy trạm, 
+kiểm tra cổng TCP này có thể truy cập từ cùng mạng LAN.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+35 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+3.3 Hướng dẫn sử dụng các chức năng
+3.3.1 Khởi chạy server
+Trên máy A, mở Command Prompt tại thư mục dự án và chạy run-server.bat. Log 
+khởi động cho biết tình trạng kết nối MySQL và cổng lắng nghe. Nếu Server báo lỗi 
+kết nối cơ sở dữ liệu, kiểm tra dịch vụ MySQL, lược đồ và thông số truy cập trước khi 
+mở máy trạm.
+Dùng ipconfig để lấy địa chỉ IPv4 của card mạng đang kết nối LAN. Giữ địa chỉ 
+này để nhập trên các máy trạm. Khi thử trên cùng máy có thể dùng 127.0.0.1. Trong 
+lúc trình diễn, giữ Server chạy để các phiên Client nhận sự kiện.
+3.3.2 Khởi chạy client
+Chạy run-client.bat trên từng máy trạm. Nhập Server IP và cổng, chọn Kiểm tra 
+kết nối rồi đăng nhập. Mỗi máy trạm nên dùng một tài khoản khác nhau để theo dõi 
+việc đẩy bản tin giữa các phiên. Nếu kết nối thất bại, đối chiếu IP và cổng với log 
+Server trước khi kiểm tra tài khoản.
+Hình 3.1. Giao diện cấu hình kết nối và đăng nhập
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+36 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+3.3.3. Luồng hoạt động và sử dụng của người dùng
+3.3.3.1. Đăng nhập và đăng ký tài khoản
+Chọn Đăng ký, điền thông tin rồi gửi biểu mẫu. Sau khi tạo tài khoản, quay về 
+màn hình đăng nhập. Client mở màn hình chính khi nhận LOGIN_SUCCESS và hiển 
+thị lỗi tại biểu mẫu nếu thông tin sai.
+3.3.3.2. Quản lý hồ sơ cá nhân
+Mở Hồ sơ để xem tên hiển thị, tiểu sử và ảnh đại diện. Khi cập nhật, máy trạm gửi 
+dữ liệu về máy chủ và làm mới phần hiển thị sau khi nhận kết quả. Ảnh đại diện phải 
+đáp ứng kiểm tra định dạng và giới hạn dung lượng của AvatarValidator.
+Hình 3.2. Giao diện quản lý hồ sơ cá nhân
+3.3.3.3. Tìm kiếm và quản lý quan hệ bạn bè
+Trong mục Bạn bè, mở Tìm bạn để tra cứu tài khoản và gửi lời mời. Người nhận 
+xem Lời mời nhận được rồi chọn chấp nhận hoặc từ chối. Khi đã kết bạn, danh sách 
+hiển thị nút Nhắn tin để mở cuộc trò chuyện với tài khoản tương ứng.
+Hình 3.3. Giao diện tìm kiếm và quản lý bạn bè
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+37 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+3.3.3.4. Đăng bài và tương tác trên Bảng tin
+Tại Bảng tin, nhập nội dung, dùng Chọn ảnh nếu muốn kèm ảnh và chọn Đăng 
+bài. Máy trạm khác dùng chức năng làm mới để tải kết quả mới. Người dùng có thể 
+thích bài viết, xem phần bình luận và gửi bình luận. Các sự kiện liên quan được hiện 
+qua thông báo cho tác giả khi phù hợp.
+Hình 3.4. Bảng tin và các thao tác tương tác bài viết
+Ảnh bài đăng được truyền dưới dạng Base64 ở lớp bản tin. Lịch sử bài viết giữ 
+đường dẫn hoặc thông tin nhận diện ảnh do Server quản lý. Máy trạm tải lại ảnh qua 
+yêu cầu tương ứng và cập nhật giao diện khi dữ liệu sẵn sàng.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+38 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+3.3.3.5. Trò chuyện và truyền tệp đa phương tiện
+Chọn bạn bè hoặc hội thoại đã có, nhập nội dung rồi chọn Gửi. Các nút cạnh ô 
+nhập cho phép đính kèm ảnh, tài liệu hoặc thu âm tin nhắn thoại. Với tệp nhận được, 
+mở thao tác xem, phát hoặc tải theo loại nội dung. Khi mở lại cuộc trò chuyện, Client 
+lấy lịch sử đã lưu từ Server.
+Hình 3.5. Giao diện trò chuyện và chia sẻ tệp đa phương tiện
+Nút Tạo nhóm mở quy trình chọn người tham gia và đặt tên hội thoại. Người dùng 
+gửi tin trong hội thoại nhóm theo conversationId. Chủ nhóm có thể quản lý thành viên. 
+Sau khi Server cập nhật danh sách, các máy trạm liên quan nhận sự kiện và đồng bộ lại 
+giao diện.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+39 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+3.3.3.6. Gọi thoại trực tiếp và gọi thoại nhóm
+Trong cuộc trò chuyện trực tiếp, chọn Gọi thoại. Máy nhận có thể chấp nhận hoặc 
+từ chối. Khi cuộc gọi kết nối, Java Sound đọc và phát PCM 16 kHz, 16 bit, mono. 
+NetworkClient gửi khung PCM dưới dạng gói CALL_AUDIO_FRAME qua máy chủ. 
+Nút kết thúc dừng phiên và giải phóng tài nguyên âm thanh.
+Hình 3.6. Trình tự thiết lập và trao đổi âm thanh cuộc gọi cá nhân
+Bộ thu dùng bộ đệm 3.200 byte, tương ứng khoảng 100 ms với bộ đệm đầy. Dữ 
+liệu thô của một luồng là 32.000 byte mỗi giây. Khung nhận được qua Server sẽ được 
+đưa vào hàng đợi phát của máy trạm, tách việc đọc socket khỏi việc phát âm thanh.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+40 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+Trong hội thoại nhóm, người tạo bắt đầu cuộc gọi và các thành viên chọn tham 
+gia. GroupCallRegistry quản lý tập người đã vào phiên. Server định tuyến khung PCM 
+đến những người tham gia khác. Máy nhận thu khung theo từng người gửi, cộng các 
+mẫu tương ứng rồi giới hạn tổng trong miền số nguyên 16 bit trước khi phát.
+Mỗi người gửi có hàng đợi âm thanh riêng tại máy nhận. Khi hàng đợi đầy, bộ 
+trộn loại khung cũ để nhận khung mới. Nếu nguồn âm thanh chưa có dữ liệu, nó chưa 
+đóng góp mẫu ở lượt trộn đó. Chặn tổng mẫu trong miền 16 bit tránh tràn số khi nhiều 
+người cùng nói. Chất lượng nghe còn phụ thuộc nhịp thu phát và độ trễ của từng 
+đường truyền.
+Hình 3.7. Trình tự tham gia và trao đổi âm thanh cuộc gọi nhóm
+3.3.3.7. Theo dõi thông báo và đăng xuất
+Mục Thông báo tổng hợp sự kiện kết bạn, thích, bình luận và cuộc gọi nhỡ. Giao 
+diện lấy số chưa đọc từ máy chủ. Người dùng có thể mở sự kiện để xem nội dung liên 
+quan hoặc đánh dấu đã đọc. Khi đăng xuất, Client kết thúc phiên và quay lại màn hình 
+đăng nhập.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+41 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+3.4 Kiểm thử và kết quả
+Kiểm thử tự động sử dụng JUnit 5 và Maven Surefire. Lần chạy được ghi nhận 
+ngày 17/11/2026 có 76 ca trong 31 lớp, với 0 ca thất bại, 0 lỗi và 0 ca bỏ qua. Các 
+nhóm kiểm thử và kết quả được tổng hợp từ những tệp XML trong target/surefirereports.
+Bảng 3.2. Kết quả kiểm thử tự động của đồ án
+Nhóm kiểm thử Số ca Lỗi Nội dung chính
+Giao thức 10 0 Dữ liệu bản tin, sự kiện, thoại và số chưa đọc.
+Máy chủ và gọi nhóm 5 0 Điểm khởi động và cách chọn người nhận.
+Nghiệp vụ 24 0 Ảnh đại diện, hội thoại và quyền quản lý thành viên.
+Âm thanh 7 0 Định dạng PCM và trộn khung nhiều nguồn.
+Dữ liệu 5 0 Khởi tạo lược đồ và cấu hình kết nối.
+Máy trạm và giao 
+diện 13 0
+Đích hội thoại, thành viên nhóm, hiển thị và tài 
+nguyên.
+Tiện ích 12 0 Thông báo, tệp đính kèm và xử lý lỗi bất đồng bộ.
+Tổng cộng 76 0 Kết quả lưu trong bộ báo cáo kiểm thử.
+Các lớp CallAudioFrameTest và GroupCallProtocolTest kiểm tra dữ liệu của gói 
+thoại và gói gọi nhóm. GroupCallRegistryTest và GroupCallPacketRouterTest kiểm 
+tra thành viên trong phiên và tập người nhận. AudioFormatsTest và 
+GroupPcmMixerTest kiểm tra định dạng cùng cách trộn PCM. Các lớp khác kiểm tra 
+quyền quản lý nhóm, ảnh đại diện, tài nguyên giao diện và kết nối dữ liệu ở cấp lớp.
+Các kiểm thử lớp cho biết hành vi của những trường hợp đã mã hóa trong bộ test. 
+Kịch bản tích hợp còn phải xác nhận thao tác đi qua giao diện, kết nối, máy chủ và dữ 
+liệu thật. Vì thế kết quả tự động được đọc cùng bảng nghiệm thu LAN, thay vì dùng số 
+ca đạt để suy ra độ trễ hoặc số người dùng hệ thống có thể phục vụ.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+42 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+Bảng 3.3. Kịch bản kiểm thử tích hợp trên LAN
+Mã Thao tác kiểm tra Kết quả mong đợi
+LAN-01 Thử cổng đúng, cổng sai và 
+đăng nhập
+Cổng đúng có phản hồi. Cổng sai báo lỗi. 
+Tài khoản hợp lệ vào màn hình chính.
+LAN-02 Gửi lời mời, chấp nhận và đăng 
+bài có ảnh
+Danh sách bạn bè cập nhật. Máy còn lại tải 
+và mở được ảnh.
+LAN-03 Gửi chữ, tài liệu và tin thoại
+Người nhận đọc, tải hoặc phát được nội 
+dung phù hợp. Người gửi nhận cập nhật đã 
+xem.
+LAN-04 Đăng xuất rồi đăng nhập lại sau 
+khi có tin mới
+Tin xuất hiện trong lịch sử và số chưa đọc 
+được đồng bộ.
+LAN-05 Chấp nhận cuộc gọi cá nhân, 
+nói hai chiều, kết thúc
+Hai đầu nghe được âm thanh và rời phiên 
+gọi.
+LAN-06 Gọi nhóm rồi xóa một thành 
+viên
+Người bị xóa nhận cập nhật và rời phiên 
+liên quan.
+Nhật ký target/server-startup-verification.out ghi nhận một lần khởi tạo kết nối 
+MySQL và lắng nghe TCP 5000 thành công. Ảnh giao diện minh họa các màn hình đã 
+có trong dự án. Các ca LAN trong bảng là kịch bản nghiệm thu với kết quả mong đợi. 
+Việc xác nhận độ trễ thoại, tải đồng thời và chất lượng âm thanh cần một đợt đo thực 
+tế.
+Với ca LAN-03, ngoài việc tải được tệp, cần so sánh kích cỡ và nội dung sau tải. 
+Với ca LAN-04, ghi nhận lịch sử cùng số chưa đọc trước và sau đăng nhập lại. Với các 
+ca thoại, kiểm tra cả hai chiều nói và nghe, quyền tham gia, thao tác rời cuộc gọi và 
+tình trạng thiết bị sau khi kết thúc.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+43 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN
+Sau khi học môn Lập trình mạng và thực hiện đồ án DiTuVippro, nhóm đã củng 
+cố kiến thức về mô hình Client–Server, địa chỉ IP, cổng dịch vụ, TCP và UDP. Việc 
+đối chiếu mô hình OSI với chồng giao thức TCP/IP giúp nhóm hiểu quá trình dữ liệu 
+đi từ giao diện ứng dụng qua kết nối mạng đến máy chủ, đồng thời phân biệt lỗi đường 
+truyền với lỗi xác thực và xử lý nghiệp vụ.
+Về thực hành, nhóm đã vận dụng Java Socket để thiết lập kết nối, trao đổi bản tin 
+JSON theo dòng và xử lý nhiều phiên bằng nhóm luồng. Nhóm biết tổ chức yêu cầu, 
+phản hồi và sự kiện; quản lý tài khoản đã đăng nhập; phối hợp giao diện JavaFX với 
+xử lý nền và lưu dữ liệu bằng MySQL. Các chức năng nhắn tin, chia sẻ tệp và gọi 
+thoại là những tình huống cụ thể để áp dụng các kiến thức này.
+Quá trình thực hiện đồ án cũng giúp nhóm rèn luyện kỹ năng phân tích yêu cầu, 
+vẽ sơ đồ hệ thống, đọc nhật ký lỗi và xây dựng ca kiểm thử. Nhóm nhận thấy kết quả 
+kiểm thử từng lớp cần được đối chiếu với kiểm thử tích hợp trên nhiều máy, vì chất 
+lượng hoạt động còn phụ thuộc đường truyền, thiết bị âm thanh và cách phối hợp các 
+thành phần.
+Kết quả đạt được là một ứng dụng mạng xã hội trong phạm vi LAN cùng bộ tài 
+liệu phân tích, thiết kế và hướng dẫn sử dụng. Trong thời gian tới, nhóm có thể tiếp tục 
+đo độ trễ khi truyền tệp và gọi thoại đồng thời, hoàn thiện phân quyền tải tệp, bổ sung 
+mã hóa đường truyền và kiểm thử tải. Đây là cơ sở để vận dụng kiến thức của môn học 
+vào những ứng dụng mạng có yêu cầu cao hơn.
+ĐỒ ÁN MÔN HỌC : LẬP TRÌNH MẠNG GVHD: THS. NGUYỄN THANH CẨM
+Khoa Khoa học máy tính – 24JIT
+24SE1
+44 ĐẶNG CÔNG TÙNG
+HUỲNH DIỆP
+TÀI LIỆU THAM KHẢO
+1. Giáo trình và tài liệu học tập
+[1] Huỳnh Công Pháp, Giáo trình Lập trình mạng, Trường Đại học Công nghệ Thông 
+tin và Truyền thông Việt – Hàn, 2021.
+[2] Lê Cao Sơn Tiến và Trần Viết Đạt, Báo cáo Lập trình mạng R-Connect. Tham 
+khảo cấu trúc trình bày và phần lý thuyết chung.
+2. Tài liệu tiêu chuẩn và đặc tả kỹ thuật
+[3] J. Postel, User Datagram Protocol, RFC 768, 1980.
+Tài liệu trực tuyến
+[4] T. Bray (biên tập), The JavaScript Object Notation Interchange Format, RFC 8259, 
+2017.
+Tài liệu trực tuyến
+[5] W. Eddy (biên tập), Transmission Control Protocol, RFC 9293, 2022.
+Tài liệu trực tuyến
+[6] R. Fielding và cộng sự, HTTP Semantics, RFC 9110, 2022.
+Tài liệu trực tuyến
+3. Tài liệu công nghệ và hướng dẫn triển khai
+[7] Oracle, Java SE 17 API Specification, lớp ServerSocket.
+Tài liệu trực tuyến
+[8] Oracle, Java SE 17 API Specification, gói javax.sound.sampled.
+Tài liệu trực tuyến
+[9] PlantUML, tài liệu biểu đồ UML và hướng dẫn sử dụng.
+Tài liệu trực tuyến
+[10] Mã nguồn DiTuVippro, README.md, pom.xml, src/main và src/test.

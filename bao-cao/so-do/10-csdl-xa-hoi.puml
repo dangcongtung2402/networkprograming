@@ -1,0 +1,54 @@
+@startuml
+!pragma layout smetana
+skinparam dpi 200
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam roundcorner 8
+
+title Lược đồ Cơ sở Dữ liệu: Phân hệ Mạng xã hội và Bảng tin
+
+entity "users" as users {
+    * id : INT <<PK>>
+    --
+    username : VARCHAR(50) <<UNIQUE>>
+    password_hash : VARCHAR(255)
+    full_name : VARCHAR(100)
+    avatar_path : VARCHAR(255)
+    status : VARCHAR(20)
+    created_at : TIMESTAMP
+}
+
+entity "posts" as posts {
+    * id : INT <<PK>>
+    --
+    user_id : INT <<FK>>
+    content : TEXT
+    image_path : VARCHAR(255)
+    created_at : TIMESTAMP
+}
+
+entity "comments" as comments {
+    * id : INT <<PK>>
+    --
+    post_id : INT <<FK>>
+    user_id : INT <<FK>>
+    content : TEXT
+    created_at : TIMESTAMP
+}
+
+entity "post_likes" as post_likes {
+    * id : INT <<PK>>
+    --
+    post_id : INT <<FK>>
+    user_id : INT <<FK>>
+    created_at : TIMESTAMP
+}
+
+users ||--o{ posts : "đăng (1..n)"
+posts ||--o{ comments : "có (0..n)"
+posts ||--o{ post_likes : "nhận (0..n)"
+users ||--o{ comments : "viết (0..n)"
+users ||--o{ post_likes : "thích (0..n)"
+
+@enduml

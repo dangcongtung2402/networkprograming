@@ -1,0 +1,38 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 18
+skinparam dpi 160
+skinparam shadowing false
+skinparam monochrome true
+skinparam ArrowColor black
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor black
+skinparam ParticipantBackgroundColor white
+skinparam ParticipantBorderColor black
+skinparam ActivityBackgroundColor white
+skinparam ActivityBorderColor black
+skinparam StateBackgroundColor white
+skinparam StateBorderColor black
+skinparam RectangleBackgroundColor white
+skinparam RectangleBorderColor black
+skinparam ComponentBackgroundColor white
+skinparam ComponentBorderColor black
+skinparam DatabaseBackgroundColor white
+skinparam DatabaseBorderColor black
+hide footbox
+participant "Client" as C
+participant "Server" as S
+database "MySQL" as D
+participant "Client liên quan" as F
+
+C -> S : Gửi yêu cầu đăng xuất và đóng kết nối
+S -> S : Dọn phiên trực tuyến
+S -> D : Cập nhật trạng thái ngoại tuyến
+S --> F : Thông báo người dùng đã ngoại tuyến
+== Khi đăng nhập lại ==
+C -> S : Đăng nhập và mở phiên mới
+S -> D : Đọc tin nhắn và thông báo chưa nhận
+D --> S : Trả dữ liệu cần đồng bộ
+S --> C : Trả dữ liệu và số lượng chưa đọc
+@enduml

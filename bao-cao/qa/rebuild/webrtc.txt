@@ -1,0 +1,1468 @@
+
+===== PAGE 1 =====
+Bcbtl - báo cáo
+ Lập Trình Mạng (Trường Đại Học Công Nghệ Thông Tin Và Truyền Thông Việt Hàn)
+Scan to open on Studeersnel
+Studocu is not sponsored or endorsed by any college or university
+ Bcbtl - báo cáo
+ Lập Trình Mạng (Trường Đại Học Công Nghệ Thông Tin Và Truyền Thông Việt Hàn)
+Scan to open on Studeersnel
+Studocu is not sponsored or endorsed by any college or university
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+lOMoARcPSD|60868103
+
+
+===== PAGE 2 =====
+TRƯỜNG ĐẠI HỌC CÔNG NGHỆ THÔNG TIN &
+TRUYỀN THÔNG VIỆT HÀN
+Khoa Khoa Học Máy Tính
+BÀI TẬP LỚN: LẬP TRÌNH MẠNG
+XÂY DỰNG HỆ THỐNG HỌP TRỰC
+TUYẾN SỬ DỤNG WEBRTC ỨNG DỤNG
+MÔ HÌNH HYBRID P2P KẾT HỢP
+CLIENT/SERVER
+Sinh viên thực hiện: Phan Trọng Thanh – 23IT.B198
+Phan Nhật Khanh – 23IT.B094
+Lớp: 23MC
+Giảng viên hướng dẫn: Th.S Nguyễn Thanh Cẩm
+Đà Nẵng, tháng 4 năm 2026
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 3 =====
+TRƯỜNG ĐẠI HỌC CÔNG NGHỆ THÔNG TIN &
+TRUYỀN THÔNG VIỆT HÀN
+Khoa Khoa Học Máy Tính
+BÀI TẬP LỚN: LẬP TRÌNH MẠNG
+XÂY DỰNG HỆ THỐNG HỌP TRỰC
+TUYẾN SỬ DỤNG WEBRTC ỨNG DỤNG
+MÔ HÌNH HYBRID P2P KẾT HỢP
+CLIENT/SERVER
+Sinh viên thực hiện: Phan Trọng Thanh – 23IT.B198
+Phan Nhật Khanh – 23IT.B094
+Lớp: 23MC
+Giảng viên hướng dẫn: Th.S Nguyễn Thanh Cẩm
+                                      
+Đà Nẵng, tháng 4 năm 2026
+i
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 4 =====
+NHẬN XÉT CỦA GIẢNG VIÊN HƯỚNG DẪN
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+----------------------------
+Giảng viên hướng dẫn
+ii
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 5 =====
+LỜI CẢM ƠN
+Để thực hiện và hoàn thành tốt bài  tập lớn này, chúng em đã nhận được sự giúp
+đỡ và hướng dẫn rất tận tình của các thầy cô thuộc Đại Học Công Nghệ Thông Tin Và
+Truyền Thông Việt Hàn – Đại Học Đà Nẵng. Chúng em xin cảm ơn các thầy cô thuộc
+bộ môn chuyên ngành đã cung cấp cho chúng em các thông tin, kiến thức vô cùng quý
+báu và cần thiết trong suốt thời gian quá để có thể thực hiện và hoàn thành đồ án của
+mình. Đặc biệt xin chân thành cảm ơn thầy  Th.S Nguyễn Thanh Cẩm , người đã trực
+tiếp hướng dẫn chúng em trong thời gian thực hiện đồ án này.
+Cuối cùng, xin chân thành cảm ơn các bạn trong ngành công nghệ thông tin đã
+ủng hộ, giúp đỡ, chia sẻ kiến thức, kinh nghiệm và tài liệu có được giúp chúng tôi
+trong quá trình nghiên cứu và thực hiện đề tài.
+Do giới hạn về mặt thời gian và kiến thức cũng như kinh nghiệm thực tiễn nên đề
+tài không tránh khỏi những sai sót. Chúng em rất mong nhận được sự thông cảm của
+quý thầy cô và mong đón nhận những góp ý của thầy cô và các bạn.
+Em xin chân thành cảm ơn!
+Sinh viên
+Phan Trọng Thanh
+Phan Nhật Khanh
+iii
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 6 =====
+MỤC LỤC
+MỞ ĐẦU.................................................................................................................... 1
+1. Giới thiệu................................................................................................................... 1
+2. Mục tiêu, nhiệm vụ của đề tài..................................................................................... 1
+3. Đối tượng, phạm vi và phương pháp tiếp cận.............................................................. 2
+4. Bố cục của đề tài......................................................................................................... 2
+CHƯƠNG I CƠ SỞ LÝ THUYẾT............................................................................ 3
+1. Giới thiệu về lập trình mạng........................................................................................ 3
+1.2.1. Mô hình ngang hàng (Peer-to-Peer)..................................................................... 3
+1.2.1.1. Giới thiệu.................................................................................................... 3
+1.2.1.2. Nguyên lý hoạt động của mạng P2P........................................................... 3
+1.2.1.3. Loại mạng................................................................................................... 4
+1.2.1.4. Ứng dụng.................................................................................................... 4
+1.2.2. Mô hình Client Server.......................................................................................... 5
+1.2.2.1. Giới thiệu.................................................................................................... 5
+1.2.2.2. Nguyên lý hoạt động của mô hình Client Server........................................ 5
+1.2.2.3. Ứng dụng.................................................................................................... 5
+1.3. Các giao thức............................................................................................................ 6
+1.3.1. Khái niệm............................................................................................................ 6
+1.3.2. Một số giao thức ứng dụng mạng phổ biến.......................................................... 6
+1.3.2.1. HTTP/HTTPS (HyperText Transfer Protocol)........................................... 6
+1.3.2.2. FTP (File Transfer Protocol)...................................................................... 7
+1.3.2.3. STURN/TURN........................................................................................... 7
+1.3.2.4. WEBSOCKET............................................................................................ 8
+1.3.2.5.  RTP  và  RTCP  (Real-time  Transport  Protocol  /  Real-time  Transport
+Control Protocol)............................................................................................... 8
+1.3.2.6. DNS (Domain Name System...................................................................... 9
+1.3.2.7. DHCP (Dynamic Host Configuration Protocol)......................................... 9
+1.3.2.8. ICE (Interactive Connectivity Establishment)............................................ 9
+iv
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 7 =====
+1.4. Công nghệ thực hiện............................................................................................... 10
+1.4.1. Công nghệ WebRTC.......................................................................................... 10
+1.4.2. Giới thiệu ngôn ngữ lập trình NodeJs................................................................ 11
+1.4.3.  Giới thiệu MongoDB........................................................................................ 12
+2. Kết chương 1............................................................................................................. 12
+CHƯƠNG II. PHÂN TÍCH THIẾT KẾ HỆ THỐNG..............................................13
+1. Giới thiệu sơ lược về bài toán cần giải quyết............................................................ 13
+2. Phân tích thiết kế hệ thống........................................................................................ 13
+2.1. Xây dựng chương trình Client-Server với giao thức TCP..................................... 13
+2.1.1. Sử dụng TCP Socket.................................................................................... 13
+2.2. Biểu đồ Use Case.................................................................................................. 18
+2.3. Đặc tả usecase....................................................................................................... 18
+2.3.1. Use Case: Đăng nhập / Đăng ký.................................................................. 18
+2.3.2. Use Case: Tạo phòng họp............................................................................ 19
+2.3.3. Use Case: Tham gia phòng.......................................................................... 20
+2.3.4. Use Case: Tạo liên kết mời.......................................................................... 21
+2.3.5. Use Case: Chia sẻ màn hình........................................................................ 21
+2.3.6. Use Case: Chat văn bản............................................................................... 22
+2.3.7. Use Case: Rời phòng / Kết thúc................................................................... 23
+2.4. Sơ đồ activity........................................................................................................ 24
+2.4.1. Activity – Đăng nhập................................................................................... 24
+2.4.2. Activity – Đăng ký...................................................................................... 25
+2.4.3. Activity – Tạo phòng................................................................................... 26
+2.4.4. Activity – Tham gia phòng.......................................................................... 27
+2.4.5. Activity – Tạo liên kết mời.......................................................................... 28
+2.4.6. Activity – Chia sẻ màn hình........................................................................ 29
+2.4.7. Activity – Chat văn bản............................................................................... 30
+2.5. Sơ đồ sequence..................................................................................................... 30
+2.5.1. Sequence – Đăng nhập / Đăng ký................................................................ 30
+v
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 8 =====
+2.5.2. Sequence – Tạo phòng họp.......................................................................... 31
+2.5.3. Sequence – Tham gia phòng........................................................................ 31
+2.5.5. Sequence – Tạo liên kết mời........................................................................ 32
+2.5.6. Sequence – Chia sẻ màn hình...................................................................... 33
+2.5.7. Sequence – Chat văn bản............................................................................. 34
+2.5.8. Sequence – Rời phòng / Kết thúc................................................................ 34
+CHƯƠNG III. CÀI ĐẶT KIỂM THỬ VÀ KẾT QUẢ ĐẠT ĐƯỢC...................... 35
+1. Các bước tiến hành cài đặt trên môi trường............................................................... 35
+1.1. Cài đặt NodeJS..................................................................................................... 35
+1.2. Cài đặt Git............................................................................................................. 35
+1.3. Chuẩn bị môi trường Electron............................................................................... 35
+1.4. Tải mã nguồn dự án.............................................................................................. 36
+1.5. Cài đặt thư viện dự án........................................................................................... 37
+1.6. Cấu hình server cho WebRTC.............................................................................. 37
+1.7. Cấu hình địa chỉ máy chủ (SERVER_URL)......................................................... 38
+1.8. Kiểm tra quyền truy cập hệ thống......................................................................... 38
+1.9. Chuẩn bị cơ sở dữ liệu MongGo........................................................................... 39
+1.10. Chạy signaling server.......................................................................................... 40
+1.11. Chạy Electron..................................................................................................... 40
+2. Hướng dẫn sử dụng hệ thống..................................................................................... 41
+2.1. Giao diện đăng nhập............................................................................................. 41
+2.2.  Giao diện đăng ký................................................................................................ 41
+2.3. Giao diện trang chủ............................................................................................... 42
+2.4. Giao diện Tạo phòng họp...................................................................................... 43
+2.5. Giao diện Phòng họp............................................................................................. 43
+2.6. Giao diện Chat tất cả............................................................................................. 44
+2.7. Giao diện Chat nhóm............................................................................................ 44
+2.8. Giao diện Chat Riêng tư........................................................................................ 45
+vi
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 9 =====
+2.9. Giao diện Chia sẻ màn hình.................................................................................. 45
+2.10. Giao diện chia sẻ bảng trắng............................................................................... 45
+KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN................................................................46
+TÀI LIỆU THAM KHẢO........................................................................................ 47
+ 
+vii
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 10 =====
+DANH MỤC HÌNH ẢNH
+Hình 1. Mô hình mạng ngang hàng (Peer two Peer)............................................................ 4
+Hình 2.Mô hình Client – Server trong hệ thống mạng........................................................ 6
+Hình 3. Minh họa công nghệ WebRTC............................................................................. 11
+Hình 4. Hình mình họa ngôn ngữ lập trình Node Js.......................................................... 11
+Hình 5. Hình mình Hệ quản trị cơ sở dữ liệu MongoDB................................................... 12
+Hình 6. Mô hình Socket trong kiến trúc TCP/IP của chương trình Client/Server..............14
+Hình 7. Mô hình kênh kết nối Client – Server thông qua Socket...................................... 14
+Hình 8. Trình tự giao tiếp giữa Socket phía Client và Socket phía Server........................ 15
+Hình 9. Thuật toán xây dựng chương trình Server............................................................ 16
+Hình 10. Thuật toán xây dựng chương trình client............................................................ 17
+Hình 11. Thuật toán xây dựng ứng dụng client-server tổng quát....................................... 17
+Hình 12. Biểu đồ Use Case hệ thống họp trực tuyến......................................................... 18
+Hình 13. Biểu đồ Activity – Đăng nhập............................................................................ 24
+Hình 14. Biểu đồ Activity – Đăng ký................................................................................ 25
+Hình 15. Biểu đồ Activity – Tạo phòng............................................................................ 26
+Hình 16. Biểu đồ Activity – Tham gia phòng.................................................................... 27
+Hình 17. Biểu đồ Activity – Tạo liên kết mời................................................................... 28
+Hình 18. Biểu đồ Activity – Chia sẻ màn hình.................................................................. 29
+Hình 19. Biểu đồ Activity – Chat văn bản......................................................................... 30
+Hình 20. Biểu đồ Sequence – Đăng nhập / Đăng ký......................................................... 30
+Hình 21. Biểu đồ Sequence – Đăng nhập / Đăng ký......................................................... 31
+Hình 22. Biểu đồ Sequence – Tham gia phòng................................................................. 31
+Hình 23. Biểu đồ Sequence – Tạo liên kết mời................................................................. 32
+Hình 24. Biểu đồ Sequence – Chia sẻ màn hình................................................................ 33
+Hình 25. Biểu đồ Sequence – Chat văn bản...................................................................... 34
+Hình 26. Biểu đồ Sequence – Rời phòng / Kết thúc.......................................................... 34
+Hình 27. Kiểm tra phiên bản Node.js và npm trên môi trường phát triển.......................... 35
+Hình 28. Thiết lập công cụ Git cho quá trình phát triển.................................................... 35
+Hình 29. - Cài đặt các thư viện phụ thuộc của dự án bằng npm........................................ 35
+viii
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 11 =====
+Hình 30. Cấu trúc thư mục của dự án WebRTC Video Conferencing............................... 36
+Hình 31. Tải mã nguồn dự án từ GitHub bằng Git............................................................ 36
+Hình 32. Cài đặt thư viện hỗ trợ chạy đồng thời bằng npm............................................... 37
+Hình 33. Cấu hình HTTPS và chứng chỉ bảo mật cho hệ thống WebRTC........................ 38
+Hình 34. Cấu hình địa chỉ và cổng máy chủ của hệ thống................................................. 38
+Hình 35. Cấu hình Electron cho phép truy cập HTTPS và phát media tự động.................38
+Hình 36. Cấu hình Electron cấp quyền truy cập media và chia sẻ màn hình..................... 39
+Hình 37. Quản lý dữ liệu người dùng trong MongoDB Atlas........................................... 39
+Hình 38. Khởi động máy chủ ứng dụng WebRTC............................................................ 40
+Hình 39. Khởi chạy ứng dụng desktop Electron của hệ thống........................................... 40
+Hình 40. Giao diện đăng nhập........................................................................................... 41
+Hình 41. Giao diện đăng ký............................................................................................... 42
+Hình 42. Giao diện trang chủ............................................................................................ 42
+Hình 43. Giao diện tạo phòng họp nhanh.......................................................................... 43
+Hình 44. Giao diện tạo phòng họp tùy chỉnh..................................................................... 43
+Hình 45. Giao diện phòng họp.......................................................................................... 44
+Hình 46. Giao diện chat tất cả........................................................................................... 45
+Hình 47. Giao diện chat nhóm........................................................................................... 45
+Hình 48. Giao diện chat riêng tư....................................................................................... 46
+Hình 49. Giao diện chia sẻ màn hình................................................................................. 46
+Hình 50. Giao diện chia sẻ bảng trắng............................................................................... 47
+ix
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 12 =====
+DANH MỤC BẢNG
+Bảng 1. Đặc tả Use Case: Đăng nhập / Đăng ký............................................................... 19
+Bảng 2. Đặc tả Use Case: Tạo phòng họp......................................................................... 20
+Bảng 3. Đặc tả Use Case: Tham gia phòng....................................................................... 20
+Bảng 4. Đặc tả Use Case: Tạo liên kết mời....................................................................... 21
+Bảng 5. Đặc tả Use Case: Chia sẻ màn hình...................................................................... 22
+Bảng 6. Đặc tả Use Case: Chat văn bản............................................................................ 23
+Bảng 7. Đặc tả Use Case: Rời phòng / Kết thúc................................................................ 23
+x
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 13 =====
+DANH MỤC CÁC TỪ VIẾT TẮT
+VIẾT TẮT NỘI DUNG
+P2P Peer-to-Peer – Mô hình mạng ngang hàng
+WebRTC Web Real-Time Communication – Công nghệ truyền thông thời
+gian thực trên web
+HTTP HyperText Transfer Protocol – Giao thức truyền siêu văn bản
+HTTPS HyperText Transfer Protocol Secure – Giao thức HTTP bảo mật
+TCP Transmission Control Protocol – Giao thức điều khiển truyền
+vận
+IP Internet Protocol – Giao thức Internet
+UDP User Datagram Protocol – Giao thức truyền dữ liệu không kết
+nối
+FTP File Transfer Protocol – Giao thức truyền tệp
+STUN Session Traversal Utilities for NAT – Hỗ trợ vượt NAT
+TURN Traversal Using Relays around NAT – Trung chuyển dữ liệu
+qua NAT
+ICE Interactive Connectivity Establishment – Thiết lập kết nối tương
+tác
+RTP Real-time Transport Protocol – Giao thức truyền tải thời gian
+thực
+RTCP Real-time Transport Control Protocol – Giao thức điều khiển
+RTP
+xi
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 14 =====
+DNS Domain Name System – Hệ thống phân giải tên miền
+DHCP Dynamic Host Configuration Protocol – Giao thức cấp phát IP
+động
+xii
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 15 =====
+xiii
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 16 =====
+MỞ ĐẦU
+1. Giới thiệu
+Trong thời đại công nghệ số, nhu cầu giao tiếp, học tập và làm việc từ xa ngày
+càng tăng mạnh, đặc biệt sau đại dịch COVID-19. Các nền tảng họp trực tuyến như
+Zoom, Google Meet hay Microsoft Teams đã trở thành công cụ quen thuộc, tuy nhiên
+đa số đều là giải pháp thương mại, yêu cầu chi phí và hạ tầng phức tạp.
+Nhằm tự xây dựng một hệ thống họp trực tuyến linh hoạt, tiết kiệm tài nguyên và
+mang tính học thuật, nhóm lựa chọn đề tài “Xây dựng hệ thống họp trực tuyến sử dụng
+WebRTC ứng dụng mô hình P2P kết hợp Client – Server” 
+ Mục tiêu là tạo ra một nền tảng họp trực tuyến hoạt động trực tiếp giữa các trình
+duyệt (browser-to-browser), giảm tải cho máy chủ, đồng thời tìm hiểu và ứng dụng thực
+tế công nghệ WebRTC – một chuẩn truyền thông thời gian thực hiện đại của web.
+2. Mục tiêu, nhiệm vụ của đề tài
+- Mục tiêu của đề tài nhằm tìm hiểu
+Hệ thống họp trực tuyến được xây dựng để truyền tải âm thanh, video và chat
+thời gian thực giữa nhiều người dùng, chia sẻ bảng trắng, quay màn hình với giao diện
+thân thiện và dễ sử dụng trên nền web. Ứng dụng mô hình Client Server kết hợp Hybird
+P2P giúp truyền dữ liệu trực tiếp giữa người dùng, giảm tải cho máy chủ trung tâm,
+đồng thời giúp tăng trải nghiệm người dùng. Hệ thống hỗ trợ tạo phòng họp, chia sẻ
+màn hình, cũng như bật/tắt micro và camera linh hoạt, mang đến trải nghiệm họp hiệu
+quả và tối ưu cho người dùng. Công nghệ WebRTC được tích hợp để đảm bảo truyền
+thông đa phương tiện thời gian thực với độ trễ thấp và bảo mật cao, đồng thời tận dụng
+các ưu điểm của mô hình mạng ngang hàng cho các cuộc họp hội nghị trực tuyến mượt
+mà, sẵn sàng mở rộng quy mô khi cần thiết.
+- Nhiệm vụ của đề tài nhằm đáp ứng.
+● Nghiên cứu WebRTC, Socket.IO, và các giao thức hỗ trợ truyền thông thời gian
+thực (STUN/TURN).
+● Thiết kế hệ thống signaling server để kết nối các peer.
+● Xây  dựng  frontend  bằng  HTML/CSS/JS  hoặc  framework  hiện  đại  như
+React/Vue.
+● Xây dựng backend bằng Node.js hoặc Ktor, quản lý người dùng, phòng họp và
+signaling.
+● Kiểm thử khả năng truyền tải và độ ổn định trong nhiều tình huống (mạng yếu,
+nhiều người cùng tham gia).
+1
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 17 =====
+3. Đối tượng, phạm vi và phương pháp tiếp cận
+- Đối tượng nghiên cứu
+Các công nghệ và giao thức truyền thông thời gian thực trên nền web như
+WebRTC, WebSocket, STUN/TURN server, và mô hình P2P.
+- Phạm vi và phương pháp tiếp cận
+Hệ thống họp trực tuyến cơ bản chạy trên trình duyệt sử dụng WebRTC để
+truyền tải âm thanh, video và chat thời gian thực, hỗ trợ từ 3 đến 6 người dùng trong
+một phòng họp. Node.js hoặc Ktor làm backend quản lý signaling và người dùng, kết
+hợp với Socket.IO để xử lý tín hiệu kết nối giữa các client. WebRTC giúp thiết lập kết
+nối P2P truyền tải dữ liệu đa phương tiện trực tiếp, giảm tải cho máy chủ, đảm bảo độ
+trễ thấp và trải nghiệm mượt mà. Hệ thống tập trung vào tính năng cơ bản, không hỗ trợ
+ghi hình hay mã hóa nâng cao, phù hợp cho các ứng dụng họp nhóm nhỏ đơn giản.
+4. Bố cục của đề tài
+Sau phần Mở đầu, báo cáo được trình bày trong ba chương, cụ thể như sau:
+Chương 1. Cơ sở lý thuyết Trong chương này, báo cáo trình bày các khái niệm, đặc
+điểm,
+Chương 2. Phân tích thiết kế hệ thống. 
+Chương 3. Cài đặt kiểm thử và kết quả đạt được
+Cuối cùng là Kết luận, Tài liệu tham khảo và Phụ lục liên quan đến đề tài.
+2
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 18 =====
+CHƯƠNG I CƠ SỞ LÝ THUYẾT
+1. Giới thiệu về lập trình mạng
+Lập trình mạng tập trung vào việc tạo ra các ứng dụng hoặc phần mềm dùng
+trong môi trường mạng thông qua các giao thức như TCP/IP, UDP, HTTP… để truyền
+và nhận dữ liệu giữa các máy tính hoặc thiết bị. Nó thường sử dụng các ngôn ngữ lập
+trình như Java, C, C++ hoặc .NET cùng với các thư viện, công cụ hỗ trợ lập trình mạng.
+Bên cạnh đó, lập trình mạng còn bao gồm việc thiết kế mô hình giao tiếp như
+client–server hoặc peer-to-peer, đảm bảo tính ổn định, bảo mật và hiệu năng của hệ
+thống. Các ứng dụng phổ biến của lập trình mạng có thể kể đến như hệ thống chat, gọi
+video, chia sẻ dữ liệu, dịch vụ web và các ứng dụng phân tán, đóng vai trò quan trọng
+trong hạ tầng công nghệ thông tin hiện đại.
+1.2. Giới thiệu các mô hình lập trình mạng
+1.2.1. Mô hình ngang hàng (Peer-to-Peer)
+1.2.1.1. Giới thiệu
+Mạng peer to peer (P2P) là một kiến trúc ứng dụng phân tán nhằm phân vùng
+nhiệm vụ hoặc khối lượng công việc giữa các peer. Các peer là những thiết bị tham gia
+trong ứng dụng có đặc quyền như nhau. Chúng tạo thành một mạng lưới các node ngang
+hàng. 
+- Thuật ngữ cần hiểu đúng trong P2P
+ Peer (node): một thiết bị hoặc phần mềm tham gia mạng P2P
+ Overlay network: lớp mạng logic chạy “đè” lên Internet, giúp các node tìm nhau
+và định tuyến trong P2P
+ Discovery: cơ chế giúp một peer tìm được các peer khác để kết nối
+ Distributed control: điều khiển phân tán, không có một trung tâm duy nhất điều
+phối mọi thứ
+1.2.1.2. Nguyên lý hoạt động của mạng P2P
+  Dựa trên việc mỗi node giữ một bản sao dữ liệu hoặc tài nguyên, có thể tìm kiếm,
+truy cập và chia sẻ trực tiếp với các node khác trong mạng. Mạng P2P có tính phi tập
+trung cao, không phụ thuộc vào một điểm điều khiển duy nhất, do đó tăng tính ổn định
+và khả năng chịu lỗi nếu một hoặc nhiều node bị mất kết nối. Mạng còn có khả năng mở
+rộng linh hoạt khi có thêm nhiều node tham gia, mỗi node mới vừa tiêu thụ vừa đóng
+góp tài.
+3
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 19 =====
+1.2.1.3. Loại mạng
+● Mạng P2P không cấu trúc (unstructured) kết nối các nút ngẫu nhiên, phù hợp với
+việc chia sẻ tài nguyên tự do nhưng tìm kiếm kém hiệu quả.
+● Mạng P2P có cấu trúc (structured) tổ chức các nút theo hình thức có định hướng,
+giúp tìm kiếm và định tuyến dữ liệu nhanh và chính xác hơn.
+● Mạng P2P kết hợp dùng mô hình hybrid, phối hợp giữa server trung tâm và mô
+hình ngang hàng để cân bằng tính linh hoạt và quản lý.
+1.2.1.4. Ứng dụng 
+- Chia sẻ và phân phối tệp quy mô lớn
+Các hệ thống phân phối tệp P2P cho phép tải dữ liệu từ nhiều nguồn thay vì dồn
+vào một server. Nhờ đó, hiệu năng phân phối có thể tốt hơn khi có nhiều peer cùng tham
+gia.
+- Truyền thông thời gian thực và kết nối trực tiếp
+Một số công nghệ như WebRTC hướng tới kết nối thời gian thực giữa các thiết
+bị. Trong thực tế, thường cần cơ chế hỗ trợ vượt NAT như STUN để thiết lập kết nối
+trong nhiều tình huống.
+- Blockchain và mạng node phân tán
+Nhiều mạng blockchain vận hành theo kiểu node ngang hàng. Dữ liệu được lan
+truyền giữa các node, đồng thời chịu các rủi ro đặc thù của môi trường P2P.
+Hình 1. Mô hình mạng ngang hàng (Peer two Peer)
+4
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 20 =====
+1.2.2. Mô hình Client Server
+1.2.2.1. Giới thiệu
+Client server là mô hình mạng máy tính gồm có 2 thành phần chính đó là máy
+khách (client) và máy chủ (server). Server chính là nơi giúp lưu trữ tài nguyên cũng như
+cài đặt các chương trình dịch vụ theo đúng như yêu cầu của client. Ngược lại, Client bao
+gồm máy tính cũng như các loại thiết bị điện tử nói chung sẽ tiến hành gửi yêu cầu đến
+server.
+1.2.2.2. Nguyên lý hoạt động của mô hình Client Server
+- Client: 
+Client chính là khách hàng sử dụng dịch vụ. Nó có thể là một tổ chức hay cá
+nhân cụ thể nào đó. Và khi khái niệm này được sử dụng trong lĩnh vực kỹ thuật số thì
+cũng mang ý nghĩa tương tự như vậy. Trong  Client Server thì Client chính là một máy
+tính (Host). Chúng có khả năng nhận thông tin từ nhà cung cấp và sử dụng dịch vụ cụ
+thể (Server).
+- Server
+Server là từ dùng để nói về một máy chủ hoặc một phương tiện được sử dụng để
+phục vụ các dịch vụ nào đó. Khi khái niệm này được sử dụng trong lĩnh vực công nghệ
+thì Server là một máy tính từ xa. Chúng có chức năng là cung cấp các thông tin (dữ liệu)
+cho một dịch vụ cụ thể nào đó hoặc quyền truy cập đối với dịch vụ.
+1.2.2.3. Ứng dụng 
+Trong mạng máy tính: Mô hình Client-Server được sử dụng để cung cấp các dịch
+vụ như truy cập web, email, và chia sẻ tập tin. Các dịch vụ được cung cấp bởi các máy
+chủ chuyên dụng, giúp đảm bảo hiệu suất và bảo mật.
+Trong hệ thống quản lý doanh nghiệp: Mô hình Client-Server được sử dụng để
+xây dựng các hệ thống quản lý doanh nghiệp (ERP), hệ thống hoạch định nguồn lực
+doanh nghiệp (MRP) và hệ thống quản lý chuỗi cung ứng (SCM) giúp đáp ứng nhu cầu
+của các doanh nghiệp có quy mô khác nhau.
+Trong ứng dụng web: Mô hình Client-Server được sử dụng để xây dựng các ứng
+dụng web như trang web thương mại điện tử, ứng dụng mạng xã hội, và ứng dụng trò
+chơi trực tuyến. Các ứng dụng này có thể được truy cập bởi nhiều người dùng cùng một
+lúc, do đó cần có khả năng mở rộng cao.
+5
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 21 =====
+Hình 2.Mô hình Client – Server trong hệ thống mạng
+1.3. Các giao thức 
+1.3.1. Khái niệm
+Giao thức ứng dụng mạng (Application Layer Protocol) là tập hợp các quy tắc
+quy định cách các chương trình ứng dụng giao tiếp và trao đổi dữ liệu với nhau thông
+qua mạng máy tính. Đây là tầng cao nhất trong mô hình TCP/IP, cung cấp giao diện
+trực tiếp giữa người dùng (hoặc ứng dụng) với hệ thống mạng.
+Mỗi giao thức ứng dụng được thiết kế để phục vụ một loại dịch vụ mạng cụ thể
+như: truy cập web, gửi/nhận email, truyền tệp tin, truy cập từ xa, hay truyền dữ liệu IoT.
+1.3.2. Một số giao thức ứng dụng mạng phổ biến
+1.3.2.1. HTTP/HTTPS (HyperText Transfer Protocol)
+HTTPS là viết tắt của HyperText Transfer Protocol Secure, đây là phiên bản
+nâng cấp an toàn của giao thức HTTP. Chữ “S” ở cuối cùng đại diện cho “Secure” (Bảo
+mật). Chức năng cốt lõi của HTTPS là sử dụng mã hóa, thông qua một  Chứng chỉ
+SSL/TLS để bảo vệ dữ liệu được truyền tải giữa trình duyệt của người dùng và máy chủ
+web một cách an toàn.
+HTTP là một giao thức ứng dụng của bộ giao thức TCP/IP (các giao thức nền
+tảng cho Internet). Bộ giao thức TCP/IP là một bộ các giao thức truyền thông cài đặt
+chồng giao thức mà Internet và hầu hết các mạng máy tính thương mại đang chạy trên
+đó. Bộ giao thức này được đặt theo tên hai giao thức chính là TCP (Transmission
+Control Protocol – Giao thức điều khiển truyền vận) và IP (Internet Protocol – Giao
+thức Internet).
+6
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 22 =====
+1.3.2.2. FTP (File Transfer Protocol)
+FTP (viết tắt của File Transfer Protocol – Giao thức chuyển nhượng tập tin): Đây
+là một giao truyền tải tập tin từ một máy tính đến máy tính khác (thường là máy tính cá
+nhân và server) thông qua một mạng TCP hoặc qua mạng Internet. 
+Tại FTP, bạn sẽ có quyền quản lý toàn bộ các dữ liệu dạng tập tin và thư mục có
+trên host ngoại trừ database. Tất cả các gói host bạn mua có hỗ trợ control panel cPanel,
+DirectAdmin… đều hỗ trợ sẵn FTP qua cổng kết nối 21 (21 là cổng mặc định, cổng này
+có thể thay đổi nếu nhà cung cấp Hosting đổi port). Thông qua giao thức FTP, người
+dùng có thể tải dữ liệu như hình ảnh, văn bản, các tập tin media (nhạc, video) từ máy
+tính của mình lên máy chủ đang đặt ở một nơi khác hoặc tải các tập tin có trên máy chủ
+về máy tính cá nhân.
+1.3.2.3. STURN/TURN
+Giao thức STUN (Session Traversal Utilities for NAT) và TURN (Traversal
+Using Relays around NAT) là hai thành phần then chốt giúp các ứng dụng peer-to-peer
+(P2P) – đặc biệt là trong các kịch bản thoại, video hoặc dữ liệu thời gian thực như trong
+hệ thống chat & call – có thể thiết lập kết nối qua các mạng phức tạp như NAT hoặc
+firewall.
+STUN cho phép một thiết bị ở phía sau NAT xác định được địa chỉ IP công khai
+và cổng mạng (port) mà NAT ánh xạ cho thiết bị đó. Khi biết được thông tin này, thiết
+bị có thể trao đổi với bên còn lại để cố gắng thiết lập kết nối trực tiếp. Tuy nhiên STUN
+chỉ hiệu quả khi NAT không quá chặn kết nối (ví dụ NAT kiểu full cone, restricted
+cone) và sẽ không hoạt động tốt khi gặp NAT phức tạp như symmetric NAT.
+Khi STUN không thể thiết lập được kết nối trực tiếp – chẳng hạn vì NAT quá
+nghiêm ngặt hoặc firewall chặn UDP – thì giao thức TURN được sử dụng như một
+phương án dự phòng. Trong mô hình TURN, toàn bộ lưu lượng dữ liệu được trung
+chuyển qua máy chủ 
+TURN như một “relay” giữa hai thiết bị. Qua đó đảm bảo kết nối thành công bất
+chấp các rào cản mạng, mặc dù chi phí băng thông và độ trễ có thể cao hơn so với
+truyền trực tiếp. 
+Tóm lại, STUN và TURN thường được sử dụng kết hợp trong khuôn khổ giao
+thức ICE (Interactive Connectivity Establishment): STUN được ưu tiên dùng trước để
+tìm kết nối trực tiếp, nếu thất bại thì chuyển sang TURN làm relay. Việc cấu hình và
+triển khai đúng hai giao thức này quyết định đáng kể đến độ tin cậy và chất lượng của
+kết nối thời gian thực qua Internet.
+7
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 23 =====
+1.3.2.4. WEBSOCKET
+WebSocket là một giao thức truyền thông đầy đủ song song hai chiều giữa máy
+khách và máy chủ qua một kết nối TCP duy nhất. Điều này cho phép các ứng dụng web
+và máy chủ trao đổi dữ liệu theo thời gian thực, với độ trễ thấp và không cần phải gửi
+các yêu cầu HTTP liên tục.
+WebSocket rất phù hợp với các ứng dụng như trò chuyện trực tuyến, trò chơi thời
+gian thực và các dịch vụ thông báo theo thời gian thực, nơi mà các thông tin phải được
+truyền tải và phản hồi ngay lập tức mà không cần phải thiết lập kết nối mới sau mỗi lần
+gửi dữ liệu.
+Trong các ứng dụng chat hoặc các ứng dụng giao tiếp trực tiếp, WebSocket cung
+cấp một giải pháp truyền dữ liệu nhẹ hơn và nhanh hơn so với HTTP. Tuy nhiên,
+WebSocket thường cần một máy chủ để khởi tạo kết nối và không hoàn toàn phù hợp
+với mô hình P2P phân tán, vì vậy nó thường được sử dụng trong các ứng dụng yêu cầu
+kết nối liên tục giữa máy chủ và máy khách.
+1.3.2.5. RTP và RTCP (Real-time Transport Protocol / Real-time Transport Control
+Protocol)
+RTP (Real-time Transport Protocol) là một giao thức tầng ứng dụng được thiết
+kế để truyền tải dữ liệu thời gian thực, chẳng hạn như âm thanh (voice), video, hoặc
+dòng dữ liệu liên tục (streaming) qua mạng Internet. Giao thức này được chuẩn hóa
+trong IETF RFC 3550 và thường hoạt động dựa trên giao thức UDP, nhằm giảm độ trễ
+trong  quá  trình  truyền  tải.  RTP  cung  cấp  các  cơ  chế  đánh  số  thứ  tự  (sequence
+numbering),  đóng  dấu  thời  gian  (timestamping)  và  đồng  bộ  hóa  dòng  dữ  liệu
+(synchronization) giúp cho thiết bị nhận có thể phát lại luồng dữ liệu theo đúng thứ tự
+và thời gian gốc, đảm bảo tính liên tục trong các ứng dụng gọi thoại hoặc video call. 
+Bên cạnh RTP, giao thức RTCP (Real-time Transport Control Protocol) được sử
+dụng song song để giám sát và điều khiển luồng dữ liệu RTP. RTCP cung cấp các báo
+cáo về chất lượng truyền dẫn (QoS) như độ trễ (delay), tỷ lệ mất gói (packet loss), độ
+dao động trễ (jitter), và thông tin đồng bộ giữa nhiều luồng RTP. Dựa trên các thông tin
+này, hệ thống có thể điều chỉnh tốc độ truyền hoặc thay đổi phương thức mã hóa nhằm
+duy trì chất lượng truyền thông tối ưu. 
+Trong các hệ thống WebRTC và VoIP, RTP thường được sử dụng để truyền tải
+nội dung media (âm thanh, hình ảnh) trực tiếp giữa các peer, còn RTCP đóng vai trò
+kiểm soát chất lượng và duy trì sự ổn định của kết nối. Sự kết hợp của hai giao thức này
+đảm bảo rằng dữ liệu đa phương tiện có thể được truyền đi một cách liên tục, ổn định và
+8
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 24 =====
+có khả năng phục hồi lỗi, đáp ứng yêu cầu khắt khe của các ứng dụng truyền thông thời
+gian thực hiện nay.
+1.3.2.6. DNS (Domain Name System
+DNS, viết tắt của Domain Name System (Hệ thống tên miền), là một hệ thống
+giúp chuyển đổi các tên miền dễ nhớ như “www.example.com” thành các địa chỉ IP
+(Internet Protocol) như “192.0.2.1” mà máy tính có thể hiểu và sử dụng để kết nối với
+các trang web. Có thể hình dung DNS như một “cuốn danh bạ” của Internet, giúp dịch
+tên miền thành các địa chỉ IP mà máy tính cần để tìm thấy các máy chủ web.
+1.3.2.7. DHCP (Dynamic Host Configuration Protocol)
+DHCP (Dynamic Host Configuration Protocol) hay DHCP còn gọi là giao thức
+cấu hình động máy chủ. DHCP có bản chất là một máy chủ mạng. Nó tự động cung cấp,
+gán địa chỉ IP, cổng mặc định và các thông số mạng khác cho các thiết bị client và các
+cấu hình liên quan khác như subnet mask và gateway mặc định.
+DHCP cung cấp một database trung tâm để theo dõi tất cả các máy tính trong hệ
+thống mạng, với mục đích quan trọng là tránh xảy ra trường hợp hai máy tính khác nhau
+lại có cùng địa chỉ IP. Một máy chủ DHCP tự động gửi các thông số mạng cần thiết đến
+khách hàng để có thể giao tiếp chính xác trên mạng. Nếu không có DHCP, các máy tính
+có thể cấu hình IP thủ công (cấu hình IP tĩnh). Ngoài việc cung cấp IP, thì DHCP còn
+cung cấp các thông tin cụ thể như DNS. Hiện nay thì DHCP có 2 phiên bản là IPv4 và
+IPv6. 
+1.3.2.8. ICE (Interactive Connectivity Establishment)
+ICE (Interactive Connectivity Establishment) là một giao thức được tiêu chuẩn
+hóa bởi IETF trong RFC 8445, được thiết kế nhằm thiết lập và duy trì kết nối mạng giữa
+hai thiết bị (peer) trong các ứng dụng truyền thông thời gian thực như WebRTC, VoIP
+hoặc video conference. ICE hoạt động như một cơ chế trung gian giúp các thiết bị tìm ra
+đường kết nối tối ưu nhất giữa hai đầu mạng, ngay cả khi người dùng đang ở sau NAT
+(Network Address Translation) hoặc tường lửa (firewall). 
+Cơ chế của ICE dựa trên việc thu thập và kiểm tra các "ứng viên kết nối"
+(connection candidates) từ nhiều nguồn khác nhau, bao gồm:
+Sau khi thu thập các ứng viên, ICE sẽ thực hiện quá trình kiểm tra tính khả dụng
+(connectivity checks) bằng cách gửi các gói tin thử nghiệm (STUN Binding Requests)
+giữa hai thiết bị. Kết quả của các thử nghiệm này được dùng để chọn ra đường truyền có
+độ trễ thấp nhất và độ tin cậy cao nhất để thực hiện truyền thông dữ liệu thực tế. 
+9
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 25 =====
+ICE không truyền dữ liệu media trực tiếp mà chỉ đóng vai trò điều phối quá trình
+tìm và chọn kết nối tối ưu. Sau khi hoàn tất, các giao thức như RTP/RTCP hoặc SCTP
+sẽ được sử dụng để truyền dữ liệu âm thanh, video hoặc text.
+ Giao thức ICE giúp đảm bảo rằng kết nối giữa các peer luôn được duy trì ổn
+định, giảm thiểu hiện tượng mất kết nối hoặc chặn bởi NAT/firewall, từ đó nâng cao độ
+tin cậy cho các hệ thống truyền thông thời gian thực.
+1.4. Công nghệ thực hiện
+1.4.1. Công nghệ WebRTC
+WebRTC (Web Real-Time Communications) là một công nghệ mã nguồn mở
+được phát triển bởi Google, cho phép truyền trực tiếp các dữ liệu âm thanh, hình ảnh và
+video giữa các trình duyệt web, giúp tạo ra các ứng dụng truyền thông trực tuyến như
+cuộc gọi video, hội nghị trực tuyến và chia sẻ tệp. 
+WebRTC cho phép truyền trực tiếp dữ liệu giữa các trình duyệt, không cần phải
+thông qua một máy chủ trung gian, điều này làm giảm đáng kể độ trễ và giảm thiểu các
+vấn đề về băng thông. Nó sử dụng các giao thức bảo mật để bảo vệ dữ liệu truyền qua
+mạng, đảm bảo tính riêng tư và bảo mật. WebRTC là một công nghệ quan trọng trong
+việc phát triển các ứng dụng truyền thông trực tuyến, nó được hỗ trợ trên nhiều trình
+duyệt web như Google Chrome, Mozilla Firefox, Opera và Microsoft Edge.
+- Cơ chế hoạt động:
+WebRTC hoạt động bằng cách sử dụng các công nghệ tiêu chuẩn của web như
+HTML, JavaScript và các giao thức mạng như UDP và TCP/IP để cho phép các trình
+duyệt web truyền trực tiếp các dữ liệu như âm thanh, hình ảnh và video giữa các thiết bị
+mà không cần thông qua một máy chủ trung gian.
+Cơ chế hoạt động của WebRTC bao gồm các thành phần sau:
+getUserMedia: là API trong HTML5 cho phép truy cập camera và microphone
+của thiết bị.
+RTCPeerConnection: đại diện cho một kết nối trực tiếp giữa các thiết bị.
+RTCDataChannel: là một kênh dữ liệu tùy chọn cho phép truyền các dữ liệu khác
+như văn bản, hình ảnh, tệp tin giữa các thiết bị.
+Khi sử dụng WebRTC, các trình duyệt sẽ sử dụng API getUserMedia để truy cập
+camera  và  microphone  của  thiết  bị.  Sau  đó,  các  dữ  liệu  sẽ  được  truyền  tới
+RTCPeerConnection, nơi mà các dữ liệu được mã hóa, nén và chuyển tiếp tới đích
+thông qua các kết nối trực tiếp. Nếu có sự cố xảy ra trong quá trình truyền dữ liệu,
+10
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 26 =====
+WebRTC sẽ tự động đàm phán lại các thỏa thuận về băng thông và chất lượng để đảm
+bảo rằng dữ liệu vẫn được truyền tải một cách mượt mà và chất lượng cao.
+Hình 3. Minh họa công nghệ WebRTC
+1.4.2. Giới thiệu ngôn ngữ lập trình NodeJs
+Nodejs là một trình thông dịch thực thi mã JavaScript cho phép tạo các ứng dụng
+web như video clip và diễn đàn, đặc biệt có thể mở rộng nhanh chóng và dễ dàng cũng
+như thu hẹp phạm vi hoạt động của các trang mạng mạng xã hội. Đây là một nền tảng
+(platform) phát triển độc lập dựa trên V8 JavaScript engine, được xây dựng và phát triển
+từ năm 2009, bảo trợ bởi công ty Joyent, trụ sở tại California, Hoa Kỳ.
+Đây được xem là một lợi thế khi NodeJS có thể hoạt động trên nhiều nền tảng hệ
+điều hành khác nhau, từ Windows, Linux đến OS X. NodeJS cung cấp một thư viện
+phong phú dưới dạng các mô-đun Javascript khác nhau giúp đơn giản hóa việc lập trình
+và giảm thiểu thời gian cần thiết.
+Ý tưởng chính của Node js là sử dụng non – blocking, nhanh chóng định tuyến
+đầu vào/ đầu ra dữ liệu thông qua các tác vụ thời gian thực. Bởi vì Node js có khả năng
+mở rộng nhanh chóng và có thể xử lý một số lượng lớn các kết nối đồng thời với thông
+lượng cao.
+Hình 4. Hình mình họa ngôn ngữ lập trình Node Js
+11
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 27 =====
+1.4.3.  Giới thiệu MongoDB
+MongoDB là một hệ quản trị cơ sở dữ liệu NoSQL (Not Only SQL) mã nguồn
+mở, được thiết kế để lưu trữ và quản lý dữ liệu dưới dạng document (tài liệu) theo cấu
+trúc JSON hoặc BSON. Khác với các hệ quản trị cơ sở dữ liệu quan hệ (RDBMS) sử
+dụng bảng và dòng, MongoDB lưu trữ dữ liệu theo dạng linh hoạt, giúp dễ dàng mở
+rộng và thay đổi cấu trúc mà không cần sửa đổi toàn bộ hệ thống.
+MongoDB hỗ trợ khả năng mở rộng theo chiều ngang (horizontal scaling), sao
+lưu phân tán (replication) và truy vấn nhanh thông qua chỉ mục (indexing). Nhờ tính
+năng này, MongoDB rất phù hợp cho các ứng dụng web hiện đại yêu cầu xử lý dữ liệu
+lớn, phi cấu trúc hoặc thay đổi thường xuyên. Ngoài ra, MongoDB còn có hiệu năng cao
+khi làm việc với các hệ thống real-time, ứng dụng mạng xã hội, và nền tảng chat hoặc
+truyền thông trực tuyến, nơi tốc độ truy xuất và lưu trữ dữ liệu là yếu tố quan trọng.
+Hình 5. Hình mình Hệ quản trị cơ sở dữ liệu MongoDB
+2. Kết chương 1
+Thông qua tìm hiểu về cơ sở lý thuyết từ đó, làm cơ sở đề xuất phân tích
+bài toán sẽ được trình bày trong chương tiếp theo. 
+12
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 28 =====
+CHƯƠNG II. PHÂN TÍCH THIẾT KẾ HỆ THỐNG
+1. Giới thiệu sơ lược về bài toán cần giải quyết
+Trong bối cảnh nhu cầu làm việc từ xa, học trực tuyến và hội nghị trực tuyến
+ngày càng phổ biến, các hệ thống video conferencing trở thành công cụ quan trọng hỗ
+trợ giao tiếp và cộng tác. Tuy nhiên, hầu hết các giải pháp phổ biến như Zoom, Google
+Meet hay Microsoft Teams hoạt động dựa trên mô hình máy chủ trung gian (SFU hoặc
+MCU), dẫn đến chi phí vận hành cao, phụ thuộc vào hạ tầng máy chủ và tiềm ẩn rủi ro
+về quyền riêng tư.
+Bài toán đặt ra là xây dựng một hệ thống video conferencing hoạt động theo mô
+hình ngang hàng (Peer-to-Peer - P2P), trong đó các trình duyệt người dùng kết nối trực
+tiếp với nhau thông qua WebRTC, cho phép:
+● Authentication - Đăng ký, đăng nhập, xác thực JWT token
+● WebRTC Video Call - Gọi video nhóm, quản lý peer connections
+● Screen Sharing - Chia sẻ màn hình (Browser + Electron)
+● Media Controls - Bật/tắt mic, camera, khôi phục camera
+● Chat - Chat phòng, tin nhắn riêng, chat nhóm
+● Reactions - Gửi emoji với rate limiting
+● Recording - Ghi video, tự động download
+● Socket.IO Signaling - WebRTC offer/answer/ICE candidates
+● UI/UX - Auth screen, room selection, video tiles, chat modal
+2. Phân tích thiết kế hệ thống
+2.1. Xây dựng chương trình Client-Server với giao thức TCP
+2.1.1. Sử dụng TCP Socket
+Socket được xem như điểm giao tiếp của ứng dụng với mạng, do đó chương trình
+client/server sẽ thực hiện hai thao tác cơ bản sau: 
+ Để truyền dữ liệu, chương trình chỉ cần gửi dữ liệu vào socket 
+ Để nhận dữ liệu, chương trình chỉ cần đọc dữ liệu từ socket
+13
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 29 =====
+Hình 6. Mô hình Socket trong kiến trúc TCP/IP của chương trình Client/Server
+Một socket TCP bao gồm ba thành phần cơ bản:
+ Địa chỉ IP của máy
+ Số hiệu cổng (port)
+ Giao thức vận chuyển (TCP)
+Khi hai socket ở client và server kết nối với nhau, chúng tạo thành một kênh giao
+tiếp hai chiều, cho phép gửi và nhận dữ liệu như làm việc với luồng I/O thông thường.
+Một TCP socket được xem như là điểm cuối của kênh kết nối hai chiều liên kết
+giữa hai chương trình trên mạng. 
+Hình 7. Mô hình kênh kết nối Client – Server thông qua Socket
+Các loại socket chính:
+ Stream Socket (TCP): đảm bảo độ tin cậy, có thiết lập kết nối.
+ Datagram Socket (UDP): không đảm bảo độ tin cậy nhưng tốc độ cao.
+Trong cơ chế hoạt động, socket đóng vai trò điều phối dữ liệu giữa chương trình
+ứng dụng và tầng vận chuyển. Ứng dụng chỉ cần thao tác qua các lệnh đọc/ghi, còn TCP
+chịu trách nhiệm đảm bảo tính toàn vẹn và đúng thứ tự.
+- Các hoạt động của TCP socket sẽ bao gồm như sau:
+ TCP Socket phía server: 
+- Lắng nghe yêu cầu kết nối từ socket phía client 
+- Chấp nhận kết nối từ socket phía client 
+14
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 30 =====
+- Gửi dữ liệu 
+- Nhận dữ liệu 
+- Đóng kết nối 
+ TCP Socket phía client: 
+- Yêu cầu kết nối với socket phía server 
+- Gửi dữ liệu
+- Nhận dữ liệu 
+- Đóng kết nối
+Hình 8. Trình tự giao tiếp giữa Socket phía Client và Socket phía Server
+15
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 31 =====
+Xây dựng chương trình server
+Hình 9. Thuật toán xây dựng chương trình Server
+Bước 1. Tạo TCP socket 
+Bước 2. Gắn TCP socket với một số hiệu cổng
+Bước 3. Chờ và lắng nghe yêu cầu kết nối từ chương trình client 
+Bước 4. Nếu có yêu cầu kết nối, chấp nhận kết nối từ chương trình client 
+Bước 5. Sau khi kênh kết nối được thiết lập, trao đổi dữ liệu với chương trình
+client 
+Bước 6. Đóng kết nối
+16
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 32 =====
+Xây dựng chương trình client
+Hình 10. Thuật toán xây dựng chương trình client
+Chương trình client được xây dựng gồm các bước sau: 
+Bước 1. Tạo TCP socket 
+Bước 2. Yêu cầu kết nối đến server. Nếu được server chấp nhận, một kênh kết
+nối được thiết lập 
+Bước 3. Trao đổi dữ liệu với chương trình server 
+Bước 4. Đóng kết nối
+Xây dựng chương trình client – server tổng quát
+Hình 11. Thuật toán xây dựng ứng dụng client-server tổng quát
+17
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 33 =====
+Sau khi chương trình server tạo TCP socket và gắn một số hiệu cổng vào TCP
+socket, chương trình server bắt đầu chờ và lắng nghe yêu cầu kết nối từ chương trình
+client. 
+Do TCP là giao thức truyền thông có kết nối nên để trao đổi được dữ liệu với
+chương trình server, chương trình client phải tạo một kênh kết nối đến chương trình
+server. Chương trình client đầu tiên tạo một TCP socket, sau đó gửi yêu cầu kết nối đến
+chương trình server đang chạy tại một địa chỉ IP và số hiệu cổng đã xác định. 
+Chương trình server nhận được yêu cầu kết nối gửi đến, nếu không có lỗi sẽ chấp
+nhận kết nối. Ngay khi chương trình server chấp nhận kết nối, một kênh kết nối được
+thiết lập để cho phép chương trình client và server trao đổi dữ liệu với nhau.
+2.2. Biểu đồ Use Case 
+Hình 12. Biểu đồ Use Case hệ thống họp trực tuyến
+2.3. Đặc tả usecase
+2.3.1. Use Case: Đăng nhập / Đăng ký
+Mục Mô tả
+Tên Đăng nhập / Đăng ký
+Tác  nhân
+chính
+Người dùng
+18
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 34 =====
+Mô tả Cho phép người dùng truy cập hệ thống bằng tài khoản có sẵn
+hoặc tạo tài khoản mới.
+Tiền điều kiện Người dùng truy cập trang web ứng dụng.
+Luồng chính 1. Người dùng chọn “Đăng nhập” hoặc “Đăng ký”.
+2. Nhập thông tin (email, mật khẩu hoặc đăng nhập bằng
+OAuth/SSO).
+3. Hệ thống xác thực thông tin.
+4. Nếu hợp lệ → cho phép truy cập trang chính.
+Luồng phụ - Nếu sai thông tin: hiển thị thông báo lỗi.
+Hậu điều kiện Người dùng được xác thực và có thể sử dụng các chức năng
+khác.
+Bảng 1. Đặc tả Use Case: Đăng nhập / Đăng ký
+2.3.2. Use Case: Tạo phòng họp
+Mục Mô tả
+Tên Tạo phòng họp
+Tác nhân chính Chủ phòng (Host)
+Mô tả Chủ phòng tạo một phòng họp mới để người khác có thể
+tham gia.
+Tiền điều kiện Người dùng đã đăng nhập hệ thống.
+Luồng chính 1. Host chọn “Tạo phòng họp”.
+2. Nhập tên phòng, mật khẩu (nếu cần).
+19
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 35 =====
+3. Hệ thống tạo mã phòng và URL mời.
+4. Host được chuyển đến giao diện phòng họp.
+Hậu điều kiện Phòng họp được tạo thành công, sẵn sàng cho người khác
+tham gia.
+Bảng 2. Đặc tả Use Case: Tạo phòng họp
+2.3.3. Use Case: Tham gia phòng
+Mục Mô tả
+Tên Tham gia phòng
+Tác nhân chính Người dùng (Participant/Guest)
+Mô tả Người dùng nhập mã phòng hoặc URL mời để tham gia
+cuộc họp.
+Tiền điều kiện Phòng họp đã tồn tại.
+Luồng chính 1. Người dùng chọn “Tham gia phòng”.
+2. Nhập mã phòng hoặc truy cập link mời.
+3. Hệ thống xác thực thông tin phòng.
+4. Nếu hợp lệ, người dùng được thêm vào phòng.
+5. Bắt đầu quá trình khởi tạo kết nối P2P.
+Hậu điều kiện Người dùng tham gia thành công và kết nối với các thành
+viên khác.
+Bảng 3. Đặc tả Use Case: Tham gia phòng
+20
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 36 =====
+2.3.4. Use Case: Tạo liên kết mời
+Mục Mô tả
+Tên Tạo liên kết mời
+Tác nhân chính Hệ thống
+Mô tả Khi Host chọn “Mời người khác”, hệ thống tự động tạo
+đường dẫn mời chứa mã phòng.
+Tiền điều kiện Phòng đã được tạo thành công.
+Luồng chính 1.  Hệ  thống  sinh  URL  mời  có  mã  phòng  (VD:  /join?
+id=12345).
+2. URL được hiển thị cho Host.
+Hậu điều kiện Liên kết có thể dùng để người khác tham gia phòng.
+Bảng 4. Đặc tả Use Case: Tạo liên kết mời
+2.3.5. Use Case: Chia sẻ màn hình
+Mục Mô tả
+Tên Chia sẻ màn hình
+Tác nhân chính Người dùng
+Mô tả Người dùng chia sẻ một cửa sổ, tab trình duyệt hoặc toàn
+bộ màn hình.
+Tiền điều kiện Người dùng đã tham gia phòng và trình duyệt cho phép
+chia sẻ.
+21
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 37 =====
+Luồng chính 1. Người dùng chọn “Chia sẻ màn hình”.
+2. Gọi getDisplayMedia ().
+3. Trình duyệt yêu cầu quyền chia sẻ.
+4. Nếu chấp nhận, media track được thêm vào kết nối
+P2P.
+5. Các peer khác nhận được video màn hình.
+Luồng phụ - Người dùng dừng chia sẻ → track bị ngắt tự động.
+Hậu điều kiện Màn hình được chia sẻ và hiển thị với các thành viên
+khác.
+Bảng 5. Đặc tả Use Case: Chia sẻ màn hình
+2.3.6. Use Case: Chat văn bản
+Mục Mô tả
+Tên Chat văn bản
+Tác nhân chính Người dùng
+Mô tả Cho phép các thành viên trong phòng gửi tin nhắn cho
+nhau thông qua Socket qua giao thức TCP.
+Tiền điều kiện 1. Người dùng đã đăng nhập thành công
+2. Người dùng đã tham gia phòng họp
+3. Kết nối WebSocket với server đã thiết lập
+Luồng chính 4. Người dùng nhập nội dung chat
+5. Người dùng mở chat panel bằng cách click nút "Chat"
+(floating button)
+6. Người dùng chọn chế độ chat:
+22
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 38 =====
+7. Tất cả (Public): Gửi cho tất cả người trong phòng
+8. Riêng tư (Private): Gửi cho 1 người cụ thể
+9. Nhóm (Group): Gửi cho nhóm đã tạo
+10. Người dùng nhập tin nhắn vào input field
+11. Người dùng nhấn Enter hoặc click nút "Send"
+Hậu điều kiện Tin nhắn được gửi/nhận thành công giữa các peer.
+Bảng 6. Đặc tả Use Case: Chat văn bản
+2.3.7. Use Case: Rời phòng / Kết thúc
+Mục Mô tả
+Tên Rời phòng / Kết thúc
+Tác nhân chính Người dùng hoặc Host
+Mô tả Người dùng thoát khỏi cuộc gọi, hoặc Host kết thúc
+phòng họp.
+Tiền điều kiện Người dùng đang trong cuộc họp.
+Luồng chính 1. Người dùng chọn “Rời phòng”.
+2. Hệ thống đóng RTCPeerConnection.
+3. Gửi thông báo rời phòng đến các peer còn lại.
+Hậu điều kiện Người dùng thoát khỏi cuộc họp, tài nguyên được giải
+phóng.
+Bảng 7. Đặc tả Use Case: Rời phòng / Kết thúc
+23
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 39 =====
+2.4. Sơ đồ activity
+2.4.1. Activity – Đăng nhập
+Hình 13. Biểu đồ Activity – Đăng nhập
+2.4.2. Activity – Đăng ký
+24
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 40 =====
+Hình 14. Biểu đồ Activity – Đăng ký
+25
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 41 =====
+2.4.3. Activity – Tạo phòng
+Hình 15. Biểu đồ Activity – Tạo phòng
+26
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 42 =====
+2.4.4. Activity – Tham gia phòng 
+Hình 16. Biểu đồ Activity – Tham gia phòng
+27
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 43 =====
+2.4.5. Activity – Tạo liên kết mời
+Hình 17. Biểu đồ Activity – Tạo liên kết mời
+28
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 44 =====
+2.4.6. Activity – Chia sẻ màn hình
+Hình 18. Biểu đồ Activity – Chia sẻ màn hình
+29
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 45 =====
+2.4.7. Activity – Chat văn bản
+Hình 19. Biểu đồ Activity – Chat văn bản
+2.5. Sơ đồ sequence
+2.5.1. Sequence – Đăng nhập / Đăng ký
+30
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 46 =====
+2.5.2. Sequence – Tạo phòng họp
+Hình 20. Biểu đồ Sequence – Đăng nhập / Đăng ký
+2.5.3. Sequence – Tham gia phòng
+Hình 21. Biểu đồ Sequence – Tham gia phòng
+31
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 47 =====
+2.5.5. Sequence – Tạo liên kết mời
+Hình 22. Biểu đồ Sequence – Tạo liên kết mời
+32
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 48 =====
+2.5.6. Sequence – Chia sẻ màn hình
+Hình 23. Biểu đồ Sequence – Chia sẻ màn hình
+33
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 49 =====
+2.5.7. Sequence – Chat văn bản
+Hình 24. Biểu đồ Sequence – Chat văn bản
+ 
+2.5.8. Sequence – Rời phòng / Kết thúc
+Hình 25. Biểu đồ Sequence – Rời phòng / Kết thúc
+34
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 50 =====
+CHƯƠNG III. CÀI ĐẶT KIỂM THỬ VÀ KẾT QUẢ
+ĐẠT ĐƯỢC
+1. Các bước tiến hành cài đặt trên môi trường
+1.1. Cài đặt NodeJS
+Node.js là nền tảng chạy phía máy chủ và cũng là môi trường để thực thi các lệnh
+npm quản lý dependency.
+● Truy cập: https://nodejs.org
+● Chọn bản LTS (Long Term Support) để đảm bảo ổn định.
+● Kiểm tra sau khi cài đặt:
+Hình 26. Kiểm tra phiên bản Node.js và npm trên môi trường phát triển
+ 1.2. Cài đặt Git 
+Git hỗ trợ quản lý mã nguồn và đồng bộ dự án giữa các thiết bị.
+Hình 27. Thiết lập công cụ Git cho quá trình phát triển
+ 1.3. Chuẩn bị môi trường Electron
+Electron cho phép chạy giao diện web như ứng dụng desktop.
+Electron sẽ được cài đặt tự động qua npm khi chạy lệnh:
+Hình 28. - Cài đặt các thư viện phụ thuộc của dự án bằng npm
+- Trong dự án, Electron đóng vai trò:
+● hiển thị giao diện video call,
+35
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 51 =====
+● cấp quyền truy cập camera/micro,
+● hỗ trợ chia sẻ màn hình trên ứng dụng desktop.
+1.4. Tải mã nguồn dự án
+- Dự án có cấu trúc:
+Hình 29. Cấu trúc thư mục của dự án WebRTC Video Conferencing
+Nếu dùng Git: 
+Hình 30. Tải mã nguồn dự án từ GitHub bằng Git
+36
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 52 =====
+1.5. Cài đặt thư viện dự án
+- Tại thư mục gốc của dự án, chạy:
+- Lệnh này sẽ:
+● cài đặt Express, Socket.IO, Electron, WebRTC dependencies,
+● thiết lập đầy đủ môi trường chạy.
+- Nếu sử dụng lệnh chạy song song (npm run dev), cần cài thêm:
+Hình 31. Cài đặt thư viện hỗ trợ chạy đồng thời bằng npm
+1.6. Cấu hình server cho WebRTC
+- Khởi tạo HTTPS server trên Node.js
+Signaling  server  được  triển  khai  bằng  Express  +  Socket.IO.   Để  phục  vụ
+WebRTC, server chạy dưới giao thức HTTPS thay vì HTTP nhằm đáp ứng yêu cầu
+“Secure Context”.
+- Tự động sinh chứng chỉ HTTPS (Self-signed)
+- Server kiểm tra sự tồn tại của 2 file:
+● key.pem
+● cert.pem
+37
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 53 =====
+Hình 32. Cấu hình HTTPS và chứng chỉ bảo mật cho hệ thống WebRTC
+1.7. Cấu hình địa chỉ máy chủ (SERVER_URL)
+Thiết lập đường dẫn server, máy chủ phải nằm chung mạng LAN với máy chạy
+ứng dụng Electron.
+Hình 33. Cấu hình địa chỉ và cổng máy chủ của hệ thống
+1.8. Kiểm tra quyền truy cập hệ thống
+Electron khởi động và kết nối HTTPS tới Server. Ứng dụng Electron đóng vai trò
+là Client WebRTC. Do server đang dùng HTTPS tự ký (self-signed), Electron phải được
+cấu hình để không chặn certificate:
+Hình 34. Cấu hình Electron cho phép truy cập HTTPS và phát media tự động
+ 
+38
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 54 =====
+- Cấp quyền chia sẻ màn hình & camera
+Electron sử dụng Session Permission Handler để cấp quyền, điều này cho phép
+truy cập camera/micro (media), chia sẻ màn hình (display-capture)
+Hình 35. Cấu hình Electron cấp quyền truy cập media và chia sẻ màn hình
+1.9. Chuẩn bị cơ sở dữ liệu MongGo
+Hệ thống sử dụng MongoDB để quản lý thông tin người dùng. Mỗi tài khoản
+được lưu  trữ  trong  collection  users  với  các  trường  cơ  bản  như  username,  email,
+password (đã mã hóa) và thời gian tạo. Cơ sở dữ liệu này phục vụ cho chức năng đăng
+ký và đăng nhập, không lưu trữ thông tin phòng họp hay dữ liệu media.
+Hình 36. Quản lý dữ liệu người dùng trong MongoDB Atlas
+ 
+39
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 55 =====
+1.10. Chạy signaling server
+Signaling server là thành phần trung tâm của hệ thống WebRTC, chịu trách
+nhiệm kết nối hai người dùng thông qua các bản tin điều khiển (signaling messages)
+gồm Offer, Answer và ICE Candidate. Đây không phải là server truyền tải video/audio,
+mà chỉ hỗ trợ thiết lập kết nối ngang hàng (peer-to-peer) giữa hai người dùng.
+Hình 37. Khởi động máy chủ ứng dụng WebRTC 
+1.11. Chạy Electron
+Ứng dụng Electron đóng vai trò như một WebRTC client chạy trên desktop, kết
+hợp giao diện web (HTML/CSS/JS) với khả năng truy cập tài nguyên hệ thống (camera,
+micro, màn hình, xử lý cửa sổ...). Khi hệ thống được triển khai trong mô hình Video
+Call – Screen Sharing, Electron là thành phần chạy ở phía người dùng, đảm nhiệm toàn
+bộ quá trình tương tác với signaling server và thiết lập kết nối WebRTC.
+Hình 38. Khởi chạy ứng dụng desktop Electron của hệ thống
+ 
+40
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 56 =====
+2. Hướng dẫn sử dụng hệ thống
+2.1. Giao diện đăng nhập
+Giao diện đăng nhập của VT Meet được thiết kế đơn giản và trực quan. Người
+dùng nhập email và mật khẩu vào các trường tương ứng, sau đó nhấn nút “Đăng
+nhập” để truy cập hệ thống. Hướng dẫn sử dụng
+1. Nhập tên đăng nhập đã đăng ký.
+2. Nhập mật khẩu của tài khoản.
+3. Nhấn “Đăng nhập” để vào hệ thống.
+4. Nếu chưa có tài khoản, chọn “Đăng ký”.
+Hình 39. Giao diện đăng nhập
+ 
+2.2.  Giao diện đăng ký 
+Giao diện đăng ký tài khoản được thiết kế rõ ràng và dễ sử dụng. Người dùng chỉ
+cần nhập các thông tin cơ bản như họ tên, email, mật khẩu và xác nhận mật khẩu.
+Hướng dẫn sử dụng
+1. Nhập tên đăng nhập
+2. Nhập email hợp lệ.
+41
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 57 =====
+3. Tạo mật khẩu, sau đó nhập lại để xác nhận.
+4. Nhấn “Đăng ký” để hoàn tất.
+Hình 40. Giao diện đăng ký
+2.3. Giao diện trang chủ
+Hình 41. Giao diện trang chủ
+ 
+Trang chủ của VT Meet được thiết kế giúp người dùng dễ dàng bắt đầu cuộc họp.
+Hướng dẫn sử dụng trang chủ
+1. Chọn “Tạo phòng mới” để bắt đầu một cuộc họp ngay lập tức.
+42
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 58 =====
+2. Nhập mã phòng và nhấn “Tham gia” nếu muốn vào một cuộc họp có sẵn.
+3. Sử dụng menu bên phải tạo cuộc họp mới.
+2.4. Giao diện Tạo phòng họp
+Giao diện “Tạo cuộc họp mới” cho phép người dùng thiết lập một cuộc họp
+nhanh chóng Hướng dẫn sử dụng và có thể tạo tùy chỉnh
+1. Chọn mới
+2. Có thể chọn tạo nhanh hoặc tạo tùy chỉnh
+- Giao diện Tạo nhanh
+Hình 42. Giao diện tạo phòng họp nhanh
+- Giao diện tạo tùy chỉnh
+Hình 43. Giao diện tạo phòng họp tùy chỉnh
+2.5. Giao diện Phòng họp
+Hình 44. Giao diện phòng họp
+43
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 59 =====
+Giao diện phòng họp được thiết kế tối giản với nền tối, giúp người dùng tập
+trung hơn vào nội dung cuộc họp. Phần đầu màn hình hiển thị tên phòng, trạng thái hoạt
+động và số lượng người tham gia. Ở cuối màn hình là thanh điều khiển gồm các nút
+bật/tắt micro, camera, chia sẻ màn hình, danh sách người tham gia, cài đặt và menu mở
+rộng. Nút “Kết thúc” được làm nổi bật bằng màu đỏ để người dùng dễ dàng thoát hoặc
+kết thúc cuộc họp.
+- Hướng dẫn sử dụng
+1. Bật/Tắt micro bằng biểu tượng micro.
+2. Bật/Tắt camera bằng biểu tượng camera
+3. Bật/Tắt chức năng quay màn hình
+4. Nhấn biểu tượng cảm xúc để bày tỏ cảm xúc đối với người khác
+5. Nhấn biểu tượng màn hình để bắt đầu chia sẻ.
+6. Dùng biểu tượng người để xem danh sách người tham gia.
+7. Nhấn “Kết thúc” để rời phòng hoặc kết thúc cuộc họp.
+2.6. Giao diện Chat tất cả
+Giao diện chat trong nhóm cho phép các thành viên trao đổi tin nhắn theo thời
+gian thực trong cùng một phòng họp. Tin nhắn được hiển thị theo thứ tự thời gian, kèm
+tên người gửi, giúp dễ dàng theo dõi nội dung thảo luận. Người dùng vừa có thể trò
+chuyện vừa tham gia cuộc gọi video mà không bị gián đoạn.
+Hình 45. Giao diện chat tất cả
+2.7. Giao diện Chat nhóm
+Giao diện chat nhóm cho phép người dùng trao đổi tin nhắn trong một nhóm cụ
+thể bên trong phòng họp. Các tin nhắn được gắn nhãn tên nhóm, hiển thị rõ người gửi
+và nội dung theo thời gian thực. Chức năng này hỗ trợ thảo luận theo nhóm nhỏ song
+song với cuộc gọi video chính.
+Hình 46. Giao diện chat nhóm
+ 
+44
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 60 =====
+2.8. Giao diện Chat Riêng tư
+Giao diện chat riêng tư cho phép người dùng gửi tin nhắn trực tiếp đến một thành
+viên cụ thể trong phòng họp. Tin nhắn được đánh dấu rõ là riêng tư, giúp đảm bảo tính
+cá nhân và tránh làm gián đoạn cuộc thảo luận chung. Chức năng này phù hợp cho trao
+đổi nhanh hoặc nội dung nhạy cảm trong khi vẫn tham gia gọi video
+Hình 47. Giao diện chat riêng tư
+2.9. Giao diện Chia sẻ màn hình
+Đây là chức năng chia sẻ màn hình, cho phép người dùng phát nội dung màn
+hình làm việc (ví dụ: trình soạn thảo mã nguồn) cho các thành viên khác trong phòng
+họp. Những người tham gia có thể xem trực tiếp màn hình được chia sẻ song song với
+video call, hỗ trợ thuyết trình, hướng dẫn và làm việc nhóm từ xa.
+Hình 48. Giao diện chia sẻ màn hình
+2.10. Giao diện chia sẻ bảng trắng
+Đây là chức năng bảng trắng (Whiteboard), cho phép người dùng vẽ, ghi chú và
+minh họa trực tiếp trong phòng họp. Các thao tác vẽ được đồng bộ theo thời gian thực
+để tất cả thành viên cùng quan sát. Chức năng này hỗ trợ hiệu quả cho giảng dạy, thuyết
+trình và thảo luận ý tưởng.
+Hình 49. Giao diện chia sẻ bảng trắng
+ 
+45
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 61 =====
+KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN
+1. Kết quả đạt được
+Trong khuôn khổ đồ án môn học, hệ thống gọi trực tuyến đã được xây dựng dựa
+trên công nghệ WebRTC theo mô hình Client Server kết hợp mô hình ngang hàng
+(P2P). Hệ thống hiện cho phép truyền tải âm thanh, video, chat thời gian thực và chia sẻ
+màn hình giữa nhiều người dùng trực tiếp trên trình duyệt mà không cần plugin, đáp
+ứng tốt các tiêu chí về độ trễ thấp, bảo mật và giảm tải tài nguyên cho máy chủ trung
+tâm.
+- Bên cạnh những kết quả đạt được, vẫn còn một số hạn chế như:
+Chưa triển khai các tính năng nâng cao như ghi hình cuộc họp, mã hóa đầu cuối
+hoặc hỗ trợ số lượng người dùng lớn. Khả năng tương thích trình duyệt và tối ưu hiệu
+năng vẫn cần được cải thiện để phù hợp với môi trường thực tế đa dạng hơn.
+2. Hướng phát triển
+Trong quá trình thực hiện đồ án môn học, hệ thống đã cho thấy hiệu quả của mô
+hình hội nghị trực tuyến dựa trên WebRTC Client Server kết hợp P2P, đặc biệt ở khả
+năng truyền tải dữ liệu real-time đa phương tiện với độ trễ thấp và bảo mật tốt. Tuy
+nhiên, để nâng cao hơn nữa chất lượng dịch vụ, cần bổ sung các tính năng như mã hóa
+đầu cuối cho dữ liệu âm thanh, video và màn hình, mở rộng số lượng người dùng có thể
+tham gia, tối ưu hiệu quả truyền dẫn và hỗ trợ đa nền tảng. Bên cạnh đó, việc tích hợp
+chức năng ghi/lưu trữ cuộc họp, chia sẻ file cũng như nghiên cứu các giải pháp AI như
+lọc tạp âm, nhận diện khuôn mặt hoặc ghi chú thông minh sẽ giúp cải thiện trải nghiệm,
+đáp ứng nhu cầu ngày càng cao của hội nghị trực tuyến hiện đại. Đồ án này không chỉ
+củng cố nền tảng lý thuyết và thực hành về công nghệ mạng, mà còn nâng cao kỹ năng
+xây dựng ứng dụng web real-time, đồng thời khai thác tốt tiềm năng thực tiễn của
+WebRTC trong tương lai. 
+46
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 62 =====
+TÀI LIỆU THAM KHẢO
+Tài liệu tiếng việt
+- Sách và giáo trình
+[1] VKU – Trường Đại học Công nghệ Thông tin và Truyền thông Việt – Hàn,
+Slide bài giảng Lập trình mạng, lưu hành nội bộ.
+[2] Huỳnh Công Pháp, Giáo trình Lập trình mạng Socket , tài liệu lưu hành nội bộ,
+Trường Đại học Công nghệ Thông tin và Truyền thông Việt – Hàn.
+[3] Trần Đắc Tốt (2016),  Lập trình mạng (Network Programming) , Trường Đại
+học Công nghiệp Thực phẩm TP. HCM, tài liệu Quốc Định TV. Truy cập tại:
+https://quocdinhtv.files.wordpress.com/2016/08/chuong-01_-nhung-van-de-co-
+ban-cua-ltm.pdf (10/2025). 
+- Bài báo và báo cáo liên quan
+[4] (Đồ án liên quan) Nguyễn Thành Nguyên (2024), Sử dụng mô hình P2P và
+giao thức TCP/IP để xây dựng ứng dụng chat, Đồ án môn học, Đại học CNTT và
+TT Việt-Hàn. 
+- Tài liệu Web và Kỹ thuật
+[5] HTTPS là gì? Phân biệt với HTTP và lý do website cần HTTPS Truy cập tại
+https://vietnix.vn/https-la-gi/#so-sanh-chi-tiet-http-va-https     
+[6] Client Server là gì? Tìm hiểu mô hình Client Server từ A – Z tại: 
+https://fptcloud.com/client-server/ 
+[7] Mozilla Developer Network (MDN). (2025).  WebRTC API Documentation.
+Truy  cập  tại:  https://www.videosdk.live/developer-hub/webrtc/webrtc-tutorial-
+comprehensive-guide
+[8]  Socket.IO  (2025),  Socket.IO  v4  Documentation.  Truy  cập  tại
+https://socket.io/docs/v4/ (10/2025).
+[9] NodeJS là gì? Những kiến thức cơ bản liên quan tới NodeJS Truy cập tại: 
+https://aptech.fpt.edu.vn/nodejs-la-gi.html
+[10]  Peer  to  peer  connection  on  LAN  using  Node  js .  Truy  cập  tại:
+https://stackoverflow.com/questions/59767766/peer-to-peer-connection-on-lan-
+using-node-js/59769356
+47
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 63 =====
+48
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103

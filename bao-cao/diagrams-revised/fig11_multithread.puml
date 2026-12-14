@@ -1,0 +1,61 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 18
+skinparam dpi 160
+skinparam shadowing false
+skinparam monochrome true
+skinparam ArrowColor black
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor black
+skinparam ParticipantBackgroundColor white
+skinparam ParticipantBorderColor black
+skinparam ActivityBackgroundColor white
+skinparam ActivityBorderColor black
+skinparam StateBackgroundColor white
+skinparam StateBorderColor black
+skinparam RectangleBackgroundColor white
+skinparam RectangleBorderColor black
+skinparam ComponentBackgroundColor white
+skinparam ComponentBorderColor black
+skinparam DatabaseBackgroundColor white
+skinparam DatabaseBorderColor black
+hide footbox
+top to bottom direction
+package "Phía Client" {
+  rectangle "Client A" as A
+  rectangle "Client B" as B
+  rectangle "Client C" as C
+  rectangle "Các Client khác" as N
+}
+package "Phía Server" {
+  rectangle "Luồng lắng nghe chung" as L
+  rectangle "Nhóm luồng xử lý" as P
+  rectangle "Luồng xử lý của Client A" as HA
+  rectangle "Luồng xử lý của Client B" as HB
+  rectangle "Luồng xử lý của Client C và các Client khác" as HC
+  rectangle "Dịch vụ dùng chung" as S
+  rectangle "Bộ quản lý phiên trực tuyến" as O
+}
+database "MySQL" as DB
+folder "Kho tệp" as F
+
+A --> L
+B --> L
+C --> L
+N --> L
+L --> P : Giao từng kết nối
+P --> HA
+P --> HB
+P --> HC
+HA --> S
+HB --> S
+HC --> S
+S --> DB
+S --> F
+HA --> O
+HB --> O
+HC --> O
+O --> A : Sự kiện cho Client A
+O --> B : Sự kiện cho Client B
+@enduml

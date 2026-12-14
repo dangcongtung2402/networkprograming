@@ -1,0 +1,878 @@
+
+===== PAGE 1 =====
+BÁO CÁO LẬP Trình MẠNG ltm
+ Lập trình WEB (Trường Đại Học Công Nghệ Thông Tin Và Truyền Thông Việt Hàn)
+Scan to open on Studeersnel
+Studocu is not sponsored or endorsed by any college or university
+ BÁO CÁO LẬP Trình MẠNG ltm
+ Lập trình WEB (Trường Đại Học Công Nghệ Thông Tin Và Truyền Thông Việt Hàn)
+Scan to open on Studeersnel
+Studocu is not sponsored or endorsed by any college or university
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+lOMoARcPSD|60868103
+
+
+===== PAGE 2 =====
+TRƯỜNG ĐẠI HỌC CÔNG NGHỆ THÔNG TIN &
+TRUYỀN THÔNG VIỆT  HÀN
+KHOA KHOA HỌC MÁY TÍNH
+ĐỒ ÁN MÔN HỌC LẬP TRÌNH MẠNG
+     SỬ DỤNG GIAO THỨC TCP/IP, FTP VÀ MÔ HÌNH
+CLIENT/SERVER ĐỂ XÂY DỰNG
+CHƯƠNG TRÌNH FTP
+Sinh viên thực hiện:  NGUYỄN VĂN PHÚC TRÌNH
+                                     HUỲNH THỊ NHỊ
+Lớp:  22ITe
+Giảng viên hướng dẫn: ThS. NGUYỄN THANH CẨM
+Đà Nẵng, tháng 10 năm 2024
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 3 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+TRƯỜNG ĐẠI HỌC CÔNG NGHỆ THÔNG TIN &
+TRUYỀN THÔNG VIỆT - HÀN
+KHOA KHOA HỌC MÁY TÍNH
+ĐỒ ÁN MÔN HỌC LẬP TRÌNH MẠNG
+SỬ DỤNG GIAO THỨC FTP, TCP VÀ MÔ HÌNH
+CLIENT/SERVER ĐỂ XÂY DỰNG
+CHƯƠNG TRÌNH FTP
+                      Sinh viên thực hiện:  NGUYỄN VĂN PHÚC TRÌNH - 22IT.EB083
+                                HUỲNH THỊ NHỊ - 22IT.EB059 
+                      Lớp:                           22ITe
+                      Giảng viên hướng dẫn: ThS. NGUYỄN THANH CẨM
+Đà Nẵng, tháng 10 năm 2024
+2
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 4 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+NHẬN XÉT CỦA GIẢNG VIÊN HƯỚNG DẪN
+……………………………………………………………………………………………
+……………………………………………………………………………………………
+……………………………………………………………………………………………
+……………………………………………………………………………………………
+……………………………………………………………………………………………
+……………………………………………………………………………………………
+……………………………………………………………………………………………
+3
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 5 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+LỜI NÓI ĐẦU
+Trong thời đại công nghệ thông tin hiện nay, việc trao đổi và chia sẻ dữ liệu giữa các hệ 
+thống máy tính là một yếu tố vô cùng quan trọng đối với sự phát triển của các ứng dụng 
+và hệ thống thông tin. Một trong những phương thức truyền tải dữ liệu phổ biến và hiệu 
+quả nhất chính là FTP (File Transfer Protocol). FTP cho phép người dùng dễ dàng truyền 
+tải, tải xuống và quản lý các tập tin giữa các máy chủ và máy khách qua mạng.
+Báo cáo này trình bày quá trình xây dựng một chương trình FTP, từ việc nghiên cứu các 
+khái niệm cơ bản đến việc triển khai và kiểm thử chương trình. Em sẽ đi qua các bước 
+quan trọng trong việc phát triển hệ thống FTP, bao gồm thiết kế giao diện người dùng, xử
+lý kết nối mạng, bảo mật thông tin và tối ưu hóa hiệu suất. Mục tiêu của báo cáo là cung 
+cấp cái nhìn tổng quan về cách thức xây dựng một chương trình FTP đơn giản nhưng 
+hiệu quả, từ đó ứng dụng vào các dự án thực tế.
+Em hy vọng báo cáo này sẽ mang đến những kiến thức bổ ích, góp phần vào việc hiểu rõ 
+hơn về các giao thức truyền tải dữ liệu cũng như cách thức triển khai chúng trong thực tế.
+4
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 6 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+LỜI CẢM ƠN
+Để có thể hoàn thành dự án, chúng em đã nhận được rất nhiều sự giúp  đỡ từ phía nhà
+trường, khoa Khoa học máy tính. Chúng em xin cảm ơn các thầy cô đã nhiệt tình hướng
+dẫn trong các buổi học
+Xin cảm ơn thầy Nguyễn Thanh Cẩm hướng dẫn, truyền đạt những kiến thức bổ ích liên
+quan tới ngành học một cách hiệu quả và dễ tiếp cận trong thời gian qua, Nhờ những kiến
+thức được giảng dạy thì chúng em có đủ kiến thức để bắt tay vô hoàn thành một học,
+trang bị cho mình những hành trang vô cùng đắt giá này và tin rằng môn học này sẽ giúp
+rất nhiều cho việc phát triển sau này một cách hiện đại, tiên tiến, nhanh chóng, hiệu quả. 
+Trong quá trình thực hiện, chúng em đã cố gắng hết sức, tuy nhiên do kinh nghiệm, kiến
+thức và thời gian thực hiện còn hạn chế nên không tránh khỏi những thiếu sót. Chúng em
+mong nhận được sự góp ý của thầy cô để chúng em học hỏi thêm được nhiề u kinh
+nghiệm và giúp cho bài báo cáo, dự án của chúng em được hoàn thiện hơn.
+Chúng em xin chân thành cảm ơn!! 
+Sinh viên thực hiện
+Nguyễn Văn Phúc Trình
+Huỳnh Thị Nhị
+5
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 7 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+MỤC LỤC
+CHƯƠNG 1: TỔNG QUAN VỀ ĐỀ TÀI.............................9
+1.1 Giới thiệu về Lập trình mạng.............................................................................. .....9
+1.2 Các mô hình trong Lập trình mạng.........................................................................10
+1.3 Các mô hình ứng dụng trong Lập trình mạng.........................................................13
+1.4 Các giao thức mạng trong Lập trình mạng.............................................................16
+1.5 Giới thiệu về công nghệ và ngôn ngữ.....................................................................18
+CHƯƠNG 2: PHÂN TÍCH HỆ THỐNG ỨNG DỤNG....21
+2.1 Tổng quan về FTP client/server:............................................................................ 21
+2.1.1 Khái niệm về FTP:.................................................................................... ......21
+2.1.2 Cấu Trúc Cơ Bản Của Hệ Thống FTP Client-Server:.....................................21
+2.1.3 Quá Trình Hoạt Động Của Hệ Thống FTP:.....................................................22
+2.1.4 Ưu Điểm và Hạn Chế của FTP:.......................................................................23
+2.2 Yêu cầu chức năng hệ thống:.................................................................................24
+2.3 Phân tích thiết kế hệ thống................................................................................. ....27
+CHƯƠNG 3: MÔ TẢ ỨNG DỤNG....................................31
+CHƯƠNG 4: KẾT LUẬN....................................................32
+3.1 Kết quả thực hiện...................................................................................... .............32
+3.2 Hướng phát triển........................................................................................ ............32
+6
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 8 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+DANH MỤC HÌNH ẢNH
+Hình 1 Mô hình OSI............................................................................................ .............10
+Hình 2 Mô hình TCP/IP........................................................................................ ...........12
+Hình 3 Mô hình client/server................................................................................... .........13
+Hình 4 Mô hình Peer-to-Peer................................................................................... ........15
+Hình 5 Mô hình hoạt động của FTP.................................................................................23
+Hình 6 Sơ đồ usecase tổng quát................................................................................. ......26
+Hình 7 Sơ đồ Activity diagram đăng nhập.......................................................................26
+Hình 8 Sơ đồ Activity diagram tải lên file....................................................................... 27
+Hình 9 Sơ đồ Activity diagram tải xuống file..................................................................27
+Hình 10 Sơ đồ Activity diagram xóa file..........................................................................28
+7
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 9 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+CHƯƠNG 1: TỔNG QUAN VỀ ĐỀ TÀI
+1.1 Giới thiệu về Lập trình mạng
+Lập trình mạng  có thể được hiểu đơn giản là xây dựng các ứng dụng thông qua mạng
+máy tính. Lập trình viên sẽ dùng các phần mềm để phát triển thà nh ứng dụng trong hệ
+thống của doanh nghiệp. Các phần mềm này có thể là phần mềm kế toá n, nhân sự
+hay ứng dụng trò chơi, giải trí,…
+Lập trình mạng ngày nay có vai trò quan trọng vì nhiều công việc cần đến các ứng
+dụng tiên tiến. Hầu hết các doanh nghiệp đều cần dùng đến các ứng dụng  để hỗ trợ cho
+công việc. Những ứng dụng này giúp nhập dữ liệu dễ dàng, cập nhật nhanh chóng, quản
+lý thu chi hiệu quả,…
+Công thức được sử dụng phổ biến để định lập trình mạng: LTM = KTM + MH + NN.
+Trong đó:
+ LTM: Lập trình mạng
+ KTM: Kiến thức mạng truyền thông, bao gồm mạng máy tính, PSTN, hệ thống
+GPS, mạng như BlueTooth, WUSB, mạng sensor,…
+ MH: Những mô hình lập trình mạng là các kiến thức về cơ sở dữ liệu, xây dựng hệ
+thống mạng,…Những mô hình này bao gồm các hệ thống mạng máy tính quen
+thuộc như mạng LAN, WAN, PAN, MAN.
+ NN: Các ngôn ngữ lập trình quen thuộc như Java, .NET, C, C++,…Hiện nay, có
+rất nhiều ngôn ngữ lập trình khác nhau. Việc lựa chọn ngôn ngữ lập trình sẽ dựa
+vào nhu cầu, khả năng và mục của người lập trình.
+8
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 10 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+1.2 Các mô hình trong Lập trình mạng
+1.2.1 Mô hình OSI
+Mô hình OSI hay Open Systems Interconnection có nhiệm vụ thiết lậ p kết nối giữa các
+thiết bị giao tiếp trên toàn cầu. OSI được coi là mã nguồn mở vì  khả năng phù hợp với
+mọi hệ thống mạng của nó. Mô hình cung cấp một tiêu chuẩn dưới dạng  kiến trúc phân
+tầng cho phép các hệ thống khác nhau có thể giao tiếp được với nhau,  trong đó gồm có 7
+tầng với những cấu trúc và chức năng riêng đã được định nghĩa sẵn.
+Hình 1 Mô hình OSI
+Mỗi tầng có một chức năng riêng và chỉ giao tiếp với các tầng  tiếp giáp với nó, mọi sự
+thay đổi về vị trí các tầng trong kiến trúc trên đều không được chấp nhận.
+Tầng ứng dụng (Application Layer): là tầng duy nhất tương tác trực tiếp với tiến trình
+ứng dụng, có trách nhiệm cung cấp giao diện cũng như các thao tác dữ liệu giúp người
+dùng và phần mềm ứng dụng tương tác với nhau. Một số giao thức có t rong tầng ứng
+dụng như: HTTP, FTP, POP, DHCP,…
+Tầng trình diễn (Presentation Layer): là tầng ngay dưới tầng ứng dụng, nó đáp ứng các
+nhu cầu của tầng ứng dụng như phiên dịch, mã hóa, giải mã, nén dữ li ệu. Phiên dịch dữ
+liệu theo cú pháp mà ứng dụng có thể hiểu, mã hóa dữ liệu gửi đi cũng như giải mã dữ
+liệu nhận, nén dữ liệu trước khi truyền xuống tầng phiên.
+9
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 11 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+Tầng phiên (Session Layer): là tầng ngay dưới tầng trình diễn, cung cấp các nhu cầu
+dịch vụ cho tầng trình diễn. Tầng phiên chịu trách nhiệm đóng và mở luồng giao tiếp giữa
+hai thiết bị, thời gian giữa mở và đóng được gọi là phiên, nó đảm bảo phiên mở đủ lâu để
+dữ liệu có thể gửi đi và đóng đủ nhanh để tránh lãng phí tài nguyên.
+Tầng giao vận (Transport Layer): là tầng ngay dưới tầng phiên, nó đáp ứng các nhu
+cầu của tầng phiên. Tầng giao vận chịu trách nhiệm thiết lập kết nối giữa hai thiết bị, nó
+nhận dữ liệu từ tầng phiên rồi xử lý để gửi xuống tầng dưới cũng như nhậ n dữ liệu từ
+tầng dưới xử lý để chuyển lên tầng phiên.
+Tầng giao vận có thể cung cấp dịch vụ kiểm soát luồng và kiểm so át lỗi để đảm bảo dữ
+liệu được chuyển đi được chính xác và không quá tải bên nhận.
+Tầng mạng (Network Layer): đáp ứng các nhu cầu của tầng giao vận, chịu trách nhiệm
+giúp dữ liệu có thể truyền giữa các thiết bị ở các mạng khác nh au, nếu 2 thiết bị cùng
+trong một mạng thì ta không cần thiết phải có tầng này. Tầng mạng c òn cung cấp các
+thuật toán dò đường cho các bộ định tuyến để xác định đường truyền vật  lý tốt nhất cho
+dữ liệu.
+Tầng liên kết dữ liệu (Data Link Layer): đáp ứng các nhu cầu của tầng mạng, về cơ
+bản tầng này giống với tầng mạng nhưng nó hỗ trợ dữ liệu có thể đượ c tuyền đi giữa các
+thiết bị trong cùng một mạng.
+Tầng vật lý (Physical Layer): bao gồm các thiết bị phần cứng giúp truyển tải dữ liệu
+như cáp, bộ định tuyến,…. Ở tầng này dữ kiệu được truyền tải dưới dạng bit 0 và 1.
+1.2.2 Mô hình TCP/IP
+Giống với OSI, mô hình TCP/IP cũng có kiến trúc phân tầng cho phép dữ liệu được
+truyền tải thông qua các giao thức được tích hợp sẵn. TCP/IP c hỉ có 4 tầng so với 7 tầng
+của OSI, thực chất 4 tầng đó là sự kết hợp của các tầng trong mô hình OSI nhưng chức
+năng cũng như tính chất của các tầng trong TCP/IP có sự thay đổi so với OSI.
+10
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 12 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+Hình 2 Mô hình TCP/IP
+Trong mô hình TCP/IP mỗi tầng được phân một chức năng riêng và có  thể giao tiếp với
+các tầng kề bên nó, việc thay đổi vị trí các tầng cũng không được c hấp nhận trong mô
+hình này.
+Tầng ứng dụng: có nhiệm vụ tương tác trực tiếp với tiến trình ứng dụng, cung cấ p giao
+diện giữa người dùng và ứng dụng. Vì không có tầng nào giữa tầng ứng dụng và tầng
+giao vận như mô hình OSI nên đôi khi tầng ứng dụng của TCP/IP bao gồm các chức năng
+của tầng phiên, tầng trình diễn bên mô hình OSI.
+Tầng giao vận: đáp ứng nhu cầu của tầng ứng dụng, cung cấp các giao thức giúp dữ liệu
+được vận chuyển từ tiến trình ứng dụng ở hệ thống nguồn đến tiến tr ình ứng dụng ở hệ
+thống đích. Ngoài ra, còn cung cấp các dịch vụ kiểm soát luồng, kiểm  tra lỗi gói tin, gửi
+xác nhận khi vận chuyển thành công. Một vài giao thức thông dụng nhất hiện nay trong
+tầng giao vận là TCP và UDP.
+Tầng mạng: đáp ứng nhu cầu của tầng giao vận, có nhiệm vụ dẫn đường cho dữ l iệu có
+thể được vận chuyển từ điểm đầu đến điểm đích an toàn, nó tìm kiế m đường truyền dữ
+liệu tốt nhất thông qua các giao thức cũng như các thuật toán dò đườ ng được tích hợp
+trên các bộ định tuyến (Routing). Một vài giao thức có trong tầng m ạng: IP, ICMP,
+IGMP,…
+Tầng liên kết (Network Access Layer): đáp ứng nhu cầu của tầng mạng, nó đóng vai trò
+như tầng liên kết dữ liệu và tầng vật lý của mô hình OSI. Tầng l iên kết nhận dữ liệu dưới
+11
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 13 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+dạng bit sau đó đưa dữ liệu vào trong 1 gói dữ liệu rồi gửi lên mạng lưới máy tính để
+truyền đến điểm đích.
+1.3 Các mô hình ứng dụng trong Lập trình mạng
+ 1. Mô hình client/server 
+Chương trình ứng dụng mạng tổ chức theo mô hình client/server được  sử dụng phổ biến
+trong thực tế. Chương trình ứng dụng mạng theo mô hình này gồm có 2 phần mềm: Phần
+mềm server(phục vụ) và phần mềm client(máy khách) và nó thể hiện như hình 2. Một
+chương trình server có thể phục vụ nhiều chương trình client đồngthời hoặc tuần tự(kiểu
+lặp).
+Hình 3 Mô hình client/server
+ Chương trình client:client là một chương trình chạy trên máy cục bộ mà đưa ra yêu
+cầu dịch vụ đối với server. Chương trình client có thời gian c hạy hữu hạn. Nó được
+khởi đầu bởi người sử dụng( hoặc một chương trình ứng dụng khác) và kết thúc khi
+12
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 14 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+dịch vụ đã thực hiện hoàn thành. Sau khi khởi tạo, client thực hiện mở một kênh
+truyền thông sử dụng địa chỉ IP của máy trạm từ xa và địa chỉ cổng(nhãn)  đã biết rõ
+của chương trình server cụ thể chạy trên máy tính từ xa đó. Cách mở đó của client
+được gọi là mở tích cực( active open). Sau khi kênh truyền thông được mở client sẽ
+gửi yêu cầu tới server và nhận đáp ứng trả về từ server. 
+ Chương trình server: Chương trình này có đặc điểm là có thời gian chạy vô tận và chỉ
+dừng chạy bởi người sử dụng hoặc tắt máy tính. Chương trình này sau  khi khởi tạo,
+nó sẽ thực hiện mở thụ động (passive Open) và được đặt ở trạng thái  “nghe” chờ tín
+hiệu gửi tới từ client, nếu có, nó sẽ nhận yêu cầugửi tới từ  client, thực hiện xử lý và
+đáp ứngyêu cầu đó.
+Chế độ hoạt động:
+Trong mô hình này, server luôn hoạt động (chế độ luôn mở) để chờ phục vụ client.
+Chương trình server phải hoạt động trên máy có địa chỉ ip cố định
+Client có thể hoạt động ở chế độ luôn mở (always-on) hoặc mở không thường  xuyên
+(sometimes-on). Các client không giao tiếp trực tiếp với nhau mà chỉ giao tiếp với server.
+Chương trình client phải biết được địa chỉ IP của máy chủ
+Do chương trình server luôn hoạt động và chạy trên máy tính có I P cố định và được công
+bố; chương trình khách có thể liên lạc với máy chủ bất kì sử dụng dịch vụ do chương
+trình máy chủ cung cấp.
+Giao tiếp Client – Server:
+Việc giao tiếp giữa client và server được thực hiện dưới hình thức trao đổi các thông điệp
+(message):
+- Client gửi thông điệp yêu cầu cho server mô ta công việc cần thực hiện.
+- Khi nhận được thông điệp nà, server sẽ phân tích và xác định công việc cần thực
+hiện
+- Nếu quá trình xử lí sinh ra kết quả cần trả cho client thì s erver sẽ gửi cho client
+thông điệp trả lời
+13
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 15 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+- Định dạng và ý nghĩa của các thông điệp trao đổi giữa client và se rver được quy
+định bởi giao thức trong ứng dụng
+ 2. Mô hình peer-to-peer
+Chương trình ứng dụng mạng làm việc theo mô hình peer-to-peer(nga ng cấp, bình đẳng)
+có thể nói là các chương trình mà có thể thực hiện vai trò c ủa cả server và của client.
+Chương trình này khi chạy có thể yêu cầu chương trình khác phục vụ nó và nó cũng có
+thể phục vụ yêu cầu gừi tới từ chương trình khác. 
+Hình 4 Mô hình Peer-to-Peer
+ 3. Mô hình đa tầng
+Mô hình đa tầng gồm nhiều tầng mà tiêu biểu nhất là mô hình 3 tầng.
+Trong mô hình này, tầng thấp nhất là tầng thông tin, tầng trung gian  và tầng đỉnh. Một số
+ví dụ tiêu biểu của mô hình 3 tầng đó là dịch vụ Web với tầng đỉnh là tầng trình duyệt ,
+14
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 16 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+tầng trung gian là Webserver và tầng thông tin là cơ sở dữ liệ u. Mô hình nhiều tầng được
+khảo sát kĩ trong phần lập trình ứng  dụng mạng nâng cao và các kĩ t huật Servlet,
+EJB,Portlet…
+1.4 Các giao thức mạng trong Lập trình mạng
+- Giao thức mạng: giao thức mạng như một bộ quy tắc và chúng phải tuân  theo những
+quy tắc bắt buộc đó. Nó giống như những tiêu chuẩn và chính sách chính thức và gộp lại,
+tạo nên những quy tắc đó. các giao thức mạng này nhằm thực hiện những  hành động,
+chính sách và giải quyết vấn đề từ đầu đến cuối giúp quá trình gia o tiếp mạng hoặc dữ
+liệu diễn ra kịp thời.
+- Giao thức mạng phổ biến bao gồm trong đó có sự liên kết giữa m áy tính, router, máy
+chủ và các thiết bị hỗ trợ mạng khác khi chúng muốn giao tiếp với nhau. Để đảm bảo quá
+trình giao tiếp dữ liệu/mạng diễn ra suôn sẻ thì các giao thức  mạng luôn phải được xác
+nhận và cài đặt bởi người gửi và người nhận.  
+Các giao thức mạng phổ biển hiện nay:
+1. Bộ giao thức TCP/IP , ( TCP/IP protocol suite)  hay còn gọi là bộ giao thức Internet
+( Internet protocol suite  hoặc IP suite) là một mô hình khái niệm (conceptual model)
+và một tập hợp các giao thức truyền thông dùng trong mạng Internet và các hệ thống
+mạng máy tính tương tự. Tên gọi TCP/IP đến từ hai giao thức nền tảng của bộ giao
+thức là TCP (Transmission Control Protocol) và IP (Internet Prot ocol). TCP và IP
+cũng là hai giao thức đầu tiên được định nghĩa. 
+Như nhiều bộ giao thức khác, bộ giao thức TCP/IP có thể được coi là một  tập hợp các
+tầng, mỗi tầng giải quyết một tập các vấn đề có liên quan đến việc truyền dữ liệu, và
+cung cấp cho các giao thức tầng cấp trên một dịch vụ được định nghĩa rõ ràng dựa
+trên việc sử dụng các dịch vụ của các tầng thấp hơn. Về mặt logic , các tầng trên gần
+với người dùng hơn và làm việc với dữ liệu trừu tượng hơn, chúng dựa vào các giao
+15
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 17 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+thức tầng cấp dưới để biến đổi dữ liệu thành các dạng mà cuối cùng có thể được
+truyền đi một cách vật lý.
+2. Protocol Stack (Chồng giao thức) là hình thức cài đặt phần mềm cho một bộ giao
+thức mạng máy tính. Chúng là là tập hợp đầy đủ các lớp giao thức và chúng hoạt động
+cùng nhau để cung cấp khả năng kết nối mạng đến các thiết bị khác.  
+3. File Transfer Protocol (FTP) - Giao thức truyền tập tin . Và hướng được dùng để
+trao đổi tập tin qua mạng lưới truyền thông dùng giao thức TCP/IP .
+4. Secured Shell (SSH) là một giao thức mạng dùng để thiết lập kết nối mạng một cách
+bảo mật. SSH hoạt động ở lớp trên trong mô hình phân lớp TCP/IP. Có thể nói SSH là
+phương thức chính được sử dụng để quản lý các thiết bị mạng một các h an toàn ở cấp
+lệnh. Nó được thay thế cho Telnet vì tính bảo mật an toàn hơn. 
+5. Internet Protocol (IP) còn được gọi là giao thức Internet và chúng là giao thức chính
+trong Internet protocol suite. Với khả năng chuyển tiếp dữ liệu qua mạng và giúp thiết
+lập internet thông qua việc định tuyến  của Internet Protocol.       
+IP cung cấp một dịch vụ gửi dữ liệu không đảm bảo  nên gói dữ liệu  có thể đến nơi
+mà không còn nguyên vẹn, nó có thể đến không theo thứ tự. IP rất thông dụng  trong
+mạng internet  ngày nay. Giao thức tầng mạng thông dụng nhất ngày nay là Ipv4 hoặc
+Ipv6.
+6. Hypertext Transfer Protocol (HTTP) - Giao thức truyền tải siêu văn bản. Chúng là
+một trong năm giao thức chuẩn của mạng Internet. Giao thức này dùng để  liên hệ
+thông tin giữa máy cung cấp dịch vụ (Web server) và Máy sử dụng dịch vụ (Web
+client).  Chúng  hoạt  trông  trong  mô  hình  Client/Server  dùng  cho  World  Wide
+Web(www)
+7. Domain Name System (DNS)- hệ thống phân giải tên miền. Hệ thống này là một hệ
+thống cho phép thiết lập tương ứng giữa địa chỉ IP và tên miền  trên internet. Nhờ giao
+thức này nên có thể chuyển đổi tên miền thành địa chỉ IP
+16
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 18 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+8. Post Office Protocol phiên bản 3 (POP3)  là một giao thức tầng ứng dụng, dùng để
+lấy thư điện từ từ server mail, thông qua kết nối TCP/IP. Tr ong phiên bản 3 này cho
+phép client lấy nội dung hoàn chỉnh từ hộp thư của server và xóa nội dung khỏi server
+đó.
+9. Internet Message Access Protocol (IMAP)  là giao thức chuẩn mạng Internet  được
+sử dụng bởi các ứng dụng email để truy xuất thư email từ máy chủ thư qua kết nối
+TCP/IP. IMAP không xóa nội dung khỏi hộp thư của máy chủ.      
+10.  Hypertext Transfer Protocol over SSL/TLS (HTTPS)  là một giao thức kết hợp
+giữa giao thức HTTP và giao thức bảo mật SSL hay TLS  cho phép trao đổi thông tin
+một cách bảo mật trên Internet.    
+11.  Simple Network Management Protocol (SNMP)  là một tập hợp các giao thức
+không chỉ cho phép kiểm tra các thiết bị mạng như router, Switch, Se rver... vận hành
+mà còn hỗ trợ vận hành các thiết bị này một cách tối ưu. Chức năng SNMP là  giám
+sát, cấu hình và điều khiển các thiết bị mạng từ xa. SNMP tr ap cũng có thể được cấu
+hình trên các thiết bị mạng nhằm thông báo khi có hoạt động cụ thể. 
+12. Telnet (Terminal Network) là phương thức chính được sử dụng để quản lý các thiết
+bị mạng ở cấp lệnh. Hay chúng được dùng trên các kết nối với internet  hoặc các kết
+nối tại mạng máy tính cục bộ LAN.   
+13. Simple Mail Transfer Protocol (SMTP) - giao thức truyền tải thư tín đơn giản, là
+một chuẩn truyền tải thư điện tử qua mạng internet. Chúng có chức năng chính là
+chuyển email từ mail server nguồn đến mail server đích và chuyể n email từ người
+dùng cuối sang hệ thống mail.   
+1.5 Giới thiệu về công nghệ và ngôn ngữ
+1.5.1 Công nghệ (Phần mềm)
+Để xây dựng chương trình FTP, nhóm sử dụng IntelliJ IDEA - một môi trường phát triển
+tích hợp (IDE) mạnh mẽ và chuyên nghiệp, hỗ trợ nhiều tính năng cho l ập trình mạng.
+17
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 19 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+IntelliJ IDEA cung cấp các công cụ hỗ trợ tích hợp để viết m ã, kiểm thử và gỡ lỗi, giúp
+tăng năng suất làm việc, quản lý mã nguồn và đơn giản hóa quá trình phát triển ứng dụng.
+Một số tính năng nổi bật của IntelliJ IDEA:
+ Hỗ trợ nhiều ngôn ngữ lập trình: Tích hợp các ngôn ngữ như Java, Python, v à nhiều
+công cụ, thư viện hỗ trợ mạnh mẽ.
+ Tự động hoàn thành mã thông minh: IntelliJ IDEA gợi ý và hoàn thành mã  nhanh
+chóng, giúp tiết kiệm thời gian và giảm lỗi.
+ Tích hợp Git và các hệ thống quản lý mã nguồn khác: Hỗ trợ thao tác với Git, GitHub,
+và các hệ thống quản lý mã nguồn, dễ dàng theo dõi phiên bản và phối hợp nhóm.
+ Hỗ trợ Debug và kiểm thử: Công cụ kiểm thử mạnh mẽ, hỗ trợ gỡ lỗi , tối ưu hóa ứng
+dụng.
+1.5.2 Ngôn ngữ Lập trình mạng
+Nói chung tất cả các ngôn ngữ lập trình đều có thể sử dụng để lập trình mạng. Nhưng mỗi
+ngôn ngữ có những ưu, nhược điểm khác nhau và được hỗ trợ thư viện API ở các mức độ
+khác nhau. Tuỳ từng ứng dụng mạng cụ thể, hệ điều hành mạng cụ thể và  thói quen lập
+trình mà người lập trình có thể chọn ngôn ngữ phù hợp để phát triển các ứng dụng mạng. 
+Các ngôn ngữ lập trình phổ biến hiện nay gồm những ngôn ngữ sau:
+18
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 20 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+Hợp ngữ( Assembly Language)
+C/C++
+VC++, VB, Delphi
+Java
+.NET
+ASP
+Đối với phát triển ứng dụng mạng hiện nay có 2 ngôn ngữ lập trình đượ csử dụng phổ
+biến nhất, đó là .NET và JAVA. Người lập trình có thể sử dụng thà nh thạo một trong 2
+dòng ngôn ngữ đó để phát triển ứng dụng mạng(ở với Việt Nam nói chung nên nắm tốt cả
+2 công nghệ này). 
+Ngôn ngữ lập trình Java:
+Java là ngôn ngữ lập trình chính được sử dụng trong chương trình FTP này. Một số lý do
+lựa chọn Java:
+ Đa nền tảng: Java có khả năng chạy trên nhiều hệ điều hành khác nhau, như
+Windows, macOS, và Linux, nhờ vào nền tảng JVM.
+ Quản lý kết nối mạng mạnh mẽ: Java cung cấp thư viện java.net với các lớp hỗ trợ
+việc xử lý kết nối TCP, UDP, giúp triển khai mô hình Client/Server hiệu quả.
+ Quản lý bộ nhớ và bảo mật: Java có cơ chế quản lý bộ nhớ tự động và tích hợp các
+tính năng bảo mật, phù hợp cho việc xây dựng các ứng dụng truyền tải dữ liệu như
+FTP.
+Nhờ vào IntelliJ IDEA và Java, quá trình phát triển và thử nghiệ m chương trình FTP trở
+nên nhanh chóng và hiệu quả, giúp nhóm có thể hoàn thành dự án với cá c tính năng
+truyền tải dữ liệu an toàn, đáng tin cậy và dễ sử dụng.
+19
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 21 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+20
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 22 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+CHƯƠNG 2: PHÂN TÍCH HỆ THỐNG ỨNG DỤNG
+2.1 Tổng quan về FTP client/server:
+2.1.1 Khái niệm về FTP:
+FTP (File Transfer Protocol)  là một giao thức chuẩn trong mạng máy tính, cho phép
+người dùng truyền tải dữ liệu giữa hai máy tính thông qua kết nối mạng , đặc biệt là qua
+giao thức TCP/IP. FTP thường được sử dụng trong các môi trường cần truyền tải và quản
+lý tập tin từ xa, nhờ tính năng chuyển file ổn định, tốc độ cao v à tính bảo mật (khi sử
+dụng FTP an toàn qua SSL/TLS).
+2.1.2 Cấu Trúc Cơ Bản Của Hệ Thống FTP Client-Server:
+Mô hình FTP được triển khai theo kiến trúc Client-Server, bao gồm hai thành phần chính:
+ FTP Server
+FTP Server là thành phần chịu trách nhiệm lắng nghe và xử lý các yêu cầu từ FTP Client.
+Nó thực hiện các chức năng quản lý tập tin, bao gồm tải lên,  tải xuống, và liệt kê thư
+mục. FTP Server thường hoạt động trên một cổng cố định, phổ biến nhấ t là cổng 21 cho
+kết nối điều khiển.
+Chức năng chính của FTP Server:
+ Xác thực người dùng: FTP Server xác thực người dùng thông qua tên đăng nhập 
+và mật khẩu để đảm bảo chỉ người dùng hợp lệ mới có thể truy cập.
+ Lắng nghe và xử lý kết nối: Server luôn lắng nghe trên một cổng cố định và xử lý
+các yêu cầu từ nhiều Client một cách đồng thời.
+ Quản lý và phân quyền tập tin: Cung cấp các quyền truy cập khác nhau cho các 
+người dùng (đọc, ghi, xóa) dựa trên các yêu cầu.
+ Truyền tải dữ liệu: Server sẽ gửi hoặc nhận dữ liệu từ client theo yêu cầu, bao 
+gồm việc hỗ trợ nhiều chế độ truyền tải (nhị phân và ASCII).
+21
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 23 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+ FTP Client
+FTP Client là ứng dụng được sử dụng để kết nối tới FTP Server và gửi các yêu cầu điều
+khiển đến server, chẳng hạn như liệt kê tập tin, tải lên hoặc t ải xuống tập tin. FTP Client
+có thể là một giao diện đồ họa (GUI) hoặc giao diện dòng lệnh.
+Chức năng chính của FTP Client:
+ Kết nối tới FTP Server: Kết nối với server qua địa chỉ IP và cổng xác định 
+(thường là cổng 21).
+ Gửi yêu cầu tới server: Client gửi các lệnh như LIST, UPLOAD, DOWNLOAD 
+và nhận phản hồi từ server.
+ Nhận và hiển thị dữ liệu: Sau khi nhận dữ liệu từ server, client có thể hiển thị 
+thông tin tập tin hoặc lưu trữ tập tin vào thư mục cục bộ.
+2.1.3 Quá Trình Hoạt Động Của Hệ Thống FTP:
+   Kết nối điều khiển: Client khởi tạo kết nối TCP tới server qua cổng điều khiển (cổng
+21). Sau khi kết nối, client gửi thông tin đăng nhập để xác thực.
+   Gửi lệnh: Sau khi kết nối thành công, client có thể gửi các lệnh điều khiển tới server
+như LIST, RETR (tải xuống), STOR (tải lên),…
+   Thiết lập kết nối dữ liệu: Khi nhận được lệnh liên quan đến truyền dữ liệu (như RETR
+hoặc STOR), server sẽ tạo một kênh kết nối dữ liệu thứ hai qua cổng dữ liệu (c ổng 20 hoặc
+cổng ngẫu nhiên tùy thuộc chế độ Active hoặc Passive).
+   Truyền dữ liệu: Kết nối dữ liệu sẽ được sử dụng để truyền các tập tin giữa c lient và
+server. Sau khi hoàn tất, kết nối dữ liệu sẽ đóng lại, nhưng kết nối  điều khiển vẫn mở để
+chờ các lệnh khác.
+   Đóng kết nối: Sau khi client hoàn tất các thao tác, nó sẽ gửi lệnh để ngắt  kết nối với
+server.
+22
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 24 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+Hình 5 Mô hình hoạt động của FTP
+2.1.4 Ưu Điểm và Hạn Chế của FTP:
+ Ưu điểm:
+ Cho phép truyền tải dữ liệu ổn định với tốc độ cao.
+ Dễ sử dụng và có thể tích hợp vào các ứng dụng quản lý dữ liệu từ xa.
+ Hạn chế:
+ Không bảo mật cao nếu sử dụng FTP thông thường vì dữ liệu truyền tả i không
+được mã hóa.
+ Chế độ Active có thể gặp khó khăn khi client hoặc server nằm trong mạng bị
+firewall chặn kết nối ngược.
+2.2 Yêu cầu chức năng hệ thống:
+23
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 25 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+ Chức Năng Của FTP Server
+FTP Server đóng vai trò xử lý các yêu cầu từ phía client và quản lý tập tin trên server.
+Các chức năng chính của FTP Server bao gồm:
+ Quản lý kết nối:
+o Lắng nghe các yêu cầu từ nhiều client trên một cổng cố định.
+o Thiết lập và duy trì các phiên kết nối với từng client.
+ Xác thực người dùng:
+o Kiểm tra thông tin đăng nhập (tên đăng nhập và mật khẩu) để đảm bảo  chỉ
+những người dùng được ủy quyền mới có thể truy cập vào server.
+ Quản lý tập tin:
+o Liệt kê tập tin: Xử lý lệnh LIST để gửi danh sách các tập tin và thư mục trong 
+một thư mục cụ thể trên server cho client.
+o Tải lên tập tin: Xử lý lệnh STOR từ client để nhận tập tin và lưu trữ vào thư 
+mục lưu trữ của server.
+o Tải xuống tập tin: Xử lý lệnh RETR để gửi tập tin từ server cho client theo yêu 
+cầu.
+o Xóa tập tin: Xử lý lệnh DELE để xóa tập tin từ server nếu được ủy quyền.
+ Bảo mật:
+o Kiểm tra quyền hạn truy cập để ngăn chặn việc truy cập hoặc thay đổi tập tin 
+không hợp lệ.
+o Hỗ trợ mã hóa dữ liệu (nếu có), hoặc FTPS (FTP Secure) để bảo mật kết nối.
+24
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 26 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+ Chức Năng Của FTP Client
+FTP Client gửi các yêu cầu tới FTP Server để truy cập, quản  lý và truyền tải tập tin. Các
+chức năng chính của FTP Client bao gồm:
+ Kết nối tới FTP Server:
+o Khởi tạo kết nối tới FTP Server qua địa chỉ IP và cổng đã xác định.
+ Xác thực đăng nhập:
+o Gửi tên đăng nhập và mật khẩu để xác thực với FTP Server trước  khi thực
+hiện các thao tác khác.
+ Quản lý tập tin từ xa:
+o Liệt kê tập tin và thư mục : Gửi lệnh LIST để nhận danh sách các tập tin và
+thư mục có trên server.
+o Tải lên tập tin: Gửi lệnh STOR cùng với tập tin để tải lên server.
+o Tải xuống tập tin : Gửi lệnh RETR để tải một tập tin từ server về máy cục
+bộ.
+o Xóa tập tin từ xa : Gửi lệnh DELE để xóa tập tin trên server nếu được cấp
+quyền.
+ Quản lý thư mục:
+o Tạo thư mục: Gửi lệnh MKD để tạo một thư mục mới trên server.
+o Xóa thư mục: Gửi lệnh RMD để xóa thư mục trống trên server.
+o Thay đổi thư mục làm việc : Gửi lệnh  CWD để chuyển tới một thư mục
+khác trên server.
+ Ngắt kết nối:
+o Sau khi hoàn tất các tác vụ, client có thể gửi lệnh QUIT để ngắ t kết nối với
+server.
+25
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 27 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+2.3 Phân tích thiết kế hệ thống
+ Sơ đồ usecase tổng thể:
+Hình 6 Sơ đồ usecase tổng quát
+ Use case đăng nhập
+Hình 7 Sơ đồ Activity diagram đăng nhập
+26
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 28 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+ Use case tải lên file
+Hình 8 Sơ đồ Activity diagram tải lên file
+ Use case tải xuống file
+Hình 9 Sơ đồ Activity diagram tải xuống file
+27
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 29 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+ Use case xóa file
+Hình 10 Sơ đồ Activity diagram xóa file
+28
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 30 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+CHƯƠNG 3: MÔ TẢ ỨNG DỤNG
+3.1 Chi tiết hoạt động 
+Quy trình hoạt động tổng quát:
+Ứng dụng được thiết kế theo mô hình Client/Server, trong đó client gửi yêu cầu tới server
+và server phản hồi lại. Quá trình này dựa trên giao thức TCP để đảm bảo độ tin cậy trong
+truyền dữ liệu. Dưới đây là các bước chi tiết về cách hoạt động của ứng dụng:
+1. Kết nối giữa Client và Server
+o Khi khởi động, client sẽ yêu cầu người dùng nhập thông tin kết nối bao gồm đị a
+chỉ IP và cổng của server.
+o Server sẽ lắng nghe kết nối trên một cổng cố định, và nếu kết nối th ành công, một
+phiên làm việc sẽ được thiết lập.
+2. Gửi yêu cầu từ Client
+o Người dùng tại client có thể chọn các thao tác như duyệt thư mục , tải file lên
+server, hoặc tải file từ server về.
+o Mỗi thao tác sẽ gửi một lệnh FTP dưới dạng chuỗi văn bản, chẳng hạn:
+ LIST: Hiển thị danh sách file trong thư mục hiện tại của server.
+ STOR [filename]: Tải file từ client lên server.
+ RETR [filename]: Tải file từ server về client.
+o Các yêu cầu này được gửi qua kênh điều khiển (control channel) sử dụng giao
+thức TCP.
+3. Xử lý yêu cầu tại Server
+o Server nhận lệnh từ client, phân tích và thực hiện xử lý tương ứng:
+29
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 31 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+ Với lệnh LIST, server liệt kê danh sách file/thư mục và gửi kết quả về
+client.
+ Với lệnh STOR, server chuẩn bị nhận dữ liệu file và lưu trữ t ại thư mục
+đích.
+ Với lệnh RETR, server đọc file và gửi dữ liệu qua kênh truyền dữ liệu (data
+channel).
+o Mỗi phản hồi của server bao gồm mã trạng thái (ví dụ: 200 - Thành công, 550  -
+Lỗi không tìm thấy file).
+4. Nhận và hiển thị kết quả tại Client
+o Client nhận dữ liệu phản hồi từ server, giải mã thông tin và hiể n thị cho người
+dùng.
+o Ví dụ: danh sách file sẽ được hiển thị dưới dạng bảng, hoặc trạng thái "Upload
+thành công" được hiện thông báo.
+5. Kết thúc phiên làm việc
+o Người dùng có thể gửi lệnh QUIT để ngắt kết nối.
+o Server sẽ đóng phiên và giải phóng tài nguyên.
+Luồng dữ liệu cụ thể cho các chức năng
+ Tải file lên server (STOR): Client đọc file từ máy cục bộ, gửi lệnh STOR tới
+server, sau đó truyền từng khối dữ liệu qua data channel. Server nhận, ghép nối, và
+lưu thành file hoàn chỉnh.
+ Tải file từ server (RETR): Client gửi lệnh RETR, server xác định file yêu cầu, đọc
+nội dung và gửi qua data channel về client.
+30
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 32 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+ Hiển thị danh sách file (LIST): Server quét thư mục hiện tại  và trả về danh sách
+file dạng chuỗi; client hiển thị kết quả.
+3.2 Giao diện tương tác:
+Đây là giao diện của FTP Client, ở đây có các chức năng như gử i file, nhận file hoặc xóa
+file:
+Hình 11 Giao diện của FTP Client
+31
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 33 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+CHƯƠNG 4: KẾT LUẬN
+4.1 Kết quả thực hiện 
+Sau khi cùng nhau hoàn thành đồ án môn thì nhóm chúng em đã rút ra được rất nhiều
+kinh nghiệm trong quá trình làm, những kiến thức về các giáo thức, m ô hình được ứng
+dụng trong lập trình mạng … nhóm chúng em đã được phát triển lên rấ t nhiều so với lúc
+đầu, chắc chắn đó sẽ là hành trang đáng có mà tụi em đã tích lũy được ở môi trường đại
+học, không nhưng về kiến thức về chuyên môn mà tụi em cũng đã cải thiện được rất
+nhiều về kỹ năng mềm về làm việc nhóm. Chúng em cùng hợp tác phân chia công việc và
+thời gian làm việc để công việc đạt một hiệu quả tốt nhất, bên cạ nh đó nhóm còn biết
+khai thác được điểm mạnh và khắc phục những điểm yếu của từng thành vi ên trong
+nhóm. 
+- Về mặt thực nghiệm, chúng em tiến hành nghiên cứu và tìm hiểu nhiề u giáo thức hay
+mô hình để ứng dụng vào hệ thống cũng như ứng dụng đời sống thực tiễn. 
+4.2 Hướng phát triển 
+Qua môn học này, chúng em đã rút được rất nhiều kinh nghiệm về cách m ột hệ
+thông mạng vận hành. Tuy nhiên lập trình mạng là một lĩnh vực rộng lớn, bao gồm nhiều
+khái niệm, giao thức và kỹ thuật. Việc bao quát tất cả các khía cạnh trong một báo cáo
+ngắn gọn có thể dẫn đến thiếu chi tiết ở một số phần quan trọng. Chúng em sẽ cố gắng và
+hoàn thiện hệ thống một cách tốt nhất.
+32
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103
+
+
+===== PAGE 34 =====
+Sử dụng giao thức TCP/IP,FTP và mô hình Client/ Server để xây dựng chương trình FTP
+TÀI LIỆU THAM KHẢO
+[1]  Advanced Network Programming Principles and Techniques - Bogdan Ciubot aru
+Gabriel-Miro Muntean
+[2] 2021-Giao_trinh_Lap_trinh_mang_TCPSocket.pdf – Huỳnh Công Pháp
+[3] https://123docz.net/document/3416958-bai-giang-mon-lap-trinh-mang.htm
+Người soạn : TS. Nguyễn Văn Hiệp
+[4]https://nst.utb.edu.vn/thu-vien/tai-lieu-nganh-tin/205-giao-trinh-lap-trinh-mang.html
+Giáo trình nội bộ Trường Đại học Tây Bắc - Tác giả: Nguyễn Duy Hiếu, Mai Văn Tám
+[5] https://www.tailieudaihoc.com/3doc/2498209.html
+[6] https://funix.edu.vn/chia-se-kien-thuc/lap-trinh-mang/
+33
+KHMT                                                                                       Phúc Trình 22IT.EB083
+                     Huỳnh Thị Nhị 22IT.EB059
+ Downloaded by ??NG CÔNG TÙNG (tungdc.24it@vku.udn.vn)
+ Scan to open on Studeersnel
+lOMoARcPSD|60868103

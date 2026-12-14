@@ -1,0 +1,59 @@
+@startuml
+!pragma layout smetana
+skinparam dpi 200
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam roundcorner 8
+left to right direction
+
+title Biểu đồ Ca sử dụng Chi tiết: Phân hệ Xác thực và Bạn bè Mạng LAN
+
+actor "Khách vãng lai" as Guest
+actor "Người dùng đã xác thực" as User
+actor "Người dùng đối tác (Bạn bè)" as Peer
+
+rectangle "Phân hệ Xác thực & Kết nối Socket" {
+    usecase "Đăng ký tài khoản mới" as UC1
+    usecase "Kết nối tới IP và cổng máy chủ" as UC_Sock
+    usecase "Đăng nhập hệ thống" as UC2
+    usecase "Băm & Kiểm tra mật khẩu (BCrypt)" as UC_Hash
+    usecase "Đăng xuất & Giải phóng tài nguyên" as UC3
+
+    UC2 ..> UC_Hash : <<include>>
+    UC1 ..> UC_Hash : <<include>>
+}
+
+rectangle "Phân hệ Quản lý Hồ sơ & Bạn bè LAN" {
+    usecase "Cập nhật hồ sơ & Avatar" as UC4
+    usecase "Tìm kiếm người dùng theo từ khóa" as UC5
+    usecase "Gửi yêu cầu kết bạn" as UC6
+    usecase "Chấp nhận lời mời kết bạn" as UC7
+    usecase "Từ chối lời mời kết bạn" as UC8
+    usecase "Hủy kết bạn" as UC9
+    usecase "Theo dõi trạng thái Online/Offline" as UC10
+    usecase "Phát thông báo đẩy (Push Event qua Socket)" as UC_Push
+
+    UC6 ..> UC_Push : <<include>>
+    UC7 ..> UC_Push : <<include>>
+    UC10 ..> UC_Push : <<include>>
+}
+
+Guest --> UC1
+Guest --> UC_Sock
+Guest --> UC2
+
+User --> UC3
+User --> UC4
+User --> UC5
+User --> UC6
+User --> UC7
+User --> UC8
+User --> UC9
+User --> UC10
+
+Peer --> UC7
+Peer --> UC8
+Peer --> UC10
+
+@enduml

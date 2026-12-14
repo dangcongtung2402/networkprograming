@@ -1,0 +1,42 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 18
+skinparam dpi 160
+skinparam shadowing false
+skinparam monochrome true
+skinparam ArrowColor black
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor black
+skinparam ParticipantBackgroundColor white
+skinparam ParticipantBorderColor black
+skinparam ActivityBackgroundColor white
+skinparam ActivityBorderColor black
+skinparam StateBackgroundColor white
+skinparam StateBorderColor black
+skinparam RectangleBackgroundColor white
+skinparam RectangleBorderColor black
+skinparam ComponentBackgroundColor white
+skinparam ComponentBorderColor black
+skinparam DatabaseBackgroundColor white
+skinparam DatabaseBorderColor black
+hide footbox
+participant "Client A\nNgười đăng bài" as A
+participant "Server" as S
+database "MySQL" as D
+participant "Kho ảnh" as F
+participant "Client B\nNgười xem" as B
+
+A -> S : Gửi nội dung và ảnh bài viết
+S -> F : Lưu tệp ảnh
+S -> D : Lưu thông tin bài viết
+S --> A : Xác nhận đăng bài thành công
+B -> S : Yêu cầu tải bảng tin
+S -> D : Đọc danh sách bài viết phù hợp
+D --> S : Trả danh sách bài viết
+S --> B : Trả thông tin bảng tin
+B -> S : Yêu cầu tải ảnh của một bài viết
+S -> F : Đọc tệp ảnh
+F --> S : Trả dữ liệu ảnh
+S --> B : Trả ảnh cho Client B
+@enduml

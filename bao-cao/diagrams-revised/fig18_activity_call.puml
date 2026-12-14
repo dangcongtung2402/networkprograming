@@ -1,0 +1,49 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 18
+skinparam dpi 160
+skinparam shadowing false
+skinparam monochrome true
+skinparam ArrowColor black
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor black
+skinparam ParticipantBackgroundColor white
+skinparam ParticipantBorderColor black
+skinparam ActivityBackgroundColor white
+skinparam ActivityBorderColor black
+skinparam StateBackgroundColor white
+skinparam StateBorderColor black
+skinparam RectangleBackgroundColor white
+skinparam RectangleBorderColor black
+skinparam ComponentBackgroundColor white
+skinparam ComponentBorderColor black
+skinparam DatabaseBackgroundColor white
+skinparam DatabaseBorderColor black
+hide footbox
+start
+partition "Client A" {
+  :Bắt đầu cuộc gọi tới Client B;
+}
+partition "Server" {
+  :Kiểm tra quan hệ và trạng thái trực tuyến;
+  :Chuyển yêu cầu gọi tới Client B;
+}
+partition "Client B" {
+  if (Chấp nhận cuộc gọi?) then (Có)
+    :Gửi phản hồi chấp nhận;
+  else (Không)
+    :Gửi phản hồi từ chối hoặc để hết thời gian chờ;
+  endif
+}
+partition "Server" {
+  if (Cuộc gọi được chấp nhận?) then (Có)
+    :Thiết lập trạng thái đang kết nối;
+    :Chuyển tiếp âm thanh hai chiều;
+    :Kết thúc và lưu lịch sử cuộc gọi;
+  else (Không)
+    :Cập nhật trạng thái từ chối hoặc nhỡ;
+  endif
+}
+stop
+@enduml

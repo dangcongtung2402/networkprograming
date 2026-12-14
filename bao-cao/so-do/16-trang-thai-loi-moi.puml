@@ -1,0 +1,22 @@
+@startuml
+!pragma layout smetana
+skinparam dpi 200
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam roundcorner 8
+
+title Biểu đồ Trạng thái Lời mời Kết bạn qua Mạng LAN
+
+state "CHỜ PHẢN HỒI\n(PENDING)" as P
+state "ĐÃ CHẤP NHẬN\n(ACCEPTED)" as A
+state "ĐÃ TỪ CHỐI\n(REJECTED)" as R
+
+[*] --> P : Người gửi phát lệnh SEND_FRIEND_REQUEST
+P --> A : Người nhận chấp thuận (ACCEPT_FRIEND_REQUEST)
+P --> R : Người nhận từ chối (REJECT_FRIEND_REQUEST)
+R --> P : Người gửi phát lại lời mời sau thời gian chờ
+
+A --> [*]
+R --> [*]
+@enduml

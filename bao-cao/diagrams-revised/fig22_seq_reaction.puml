@@ -1,0 +1,37 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 18
+skinparam dpi 160
+skinparam shadowing false
+skinparam monochrome true
+skinparam ArrowColor black
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor black
+skinparam ParticipantBackgroundColor white
+skinparam ParticipantBorderColor black
+skinparam ActivityBackgroundColor white
+skinparam ActivityBorderColor black
+skinparam StateBackgroundColor white
+skinparam StateBorderColor black
+skinparam RectangleBackgroundColor white
+skinparam RectangleBorderColor black
+skinparam ComponentBackgroundColor white
+skinparam ComponentBorderColor black
+skinparam DatabaseBackgroundColor white
+skinparam DatabaseBorderColor black
+hide footbox
+participant "Client A" as A
+participant "Server" as S
+database "MySQL" as D
+participant "Client B\nChủ bài viết" as B
+
+A -> S : Gửi yêu cầu thích bài viết
+S -> D : Lưu lượt thích
+S --> A : Trả kết quả
+S --> B : Thông báo bài viết có lượt thích mới
+A -> S : Gửi nội dung bình luận
+S -> D : Lưu bình luận
+S --> A : Trả kết quả
+S --> B : Thông báo bài viết có bình luận mới
+@enduml

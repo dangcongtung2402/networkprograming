@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.*?>
+<?import com.dituvippro.component.AvatarView?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+<ScrollPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.dituvippro.controller.LoginController" fitToWidth="true" fitToHeight="true" hbarPolicy="NEVER">
+  <HBox fx:id="layout" alignment="CENTER" spacing="48" styleClass="auth-layout">
+    <VBox fx:id="hero" maxWidth="460" HBox.hgrow="ALWAYS" alignment="CENTER_LEFT" spacing="16">
+      <HBox alignment="CENTER_LEFT" spacing="12"><ImageView fitWidth="46" preserveRatio="true"><image><Image url="@../assets/dt.png"/></image></ImageView><Label text="DTPRO" styleClass="wordmark"/></HBox>
+      <Label text="Share moments.&#10;Stay connected." styleClass="hero-title"/>
+      <ImageView fx:id="photo" fitWidth="380" preserveRatio="true"><image><Image url="@../assets/photo2.jpg"/></image></ImageView>
+    </VBox>
+    <VBox fx:id="form" maxHeight="-Infinity" HBox.hgrow="ALWAYS" styleClass="auth-form" spacing="12">
+      <HBox alignment="CENTER_LEFT"><Label text="Chào mừng trở lại" styleClass="page-title"/><Region HBox.hgrow="ALWAYS"/><Button styleClass="quiet" onAction="#theme" accessibleText="Đổi giao diện"><graphic><FontIcon iconLiteral="fth-sun:20"/></graphic><tooltip><Tooltip text="Đổi giao diện"/></tooltip></Button></HBox>
+      <VBox spacing="6">
+        <Label text="Địa chỉ máy chủ" styleClass="strong" />
+        <HBox spacing="8"><TextField fx:id="serverIpField" onAction="#onCheckConnection" HBox.hgrow="ALWAYS" minWidth="96" promptText="localhost:5000"/>
+          <Button fx:id="check" onAction="#onCheckConnection" text="Kiểm tra" styleClass="soft" minWidth="-Infinity"><graphic><FontIcon iconLiteral="fth-server:17"/></graphic></Button></HBox>
+        <Label text="Kiểm tra kết nối trước khi đăng nhập." fx:id="connectionStatusLabel" styleClass="meta" wrapText="true"/>
+      </VBox>
+      <VBox spacing="6"><Label text="Tài khoản" styleClass="strong"/><TextField fx:id="usernameField" promptText="Tên người dùng"/></VBox>
+      <VBox spacing="6"><Label text="Mật khẩu" styleClass="strong"/>
+      <HBox spacing="8"><StackPane HBox.hgrow="ALWAYS"><PasswordField fx:id="passwordField" promptText="Nhập mật khẩu"/><TextField fx:id="visiblePassword" visible="false" managed="false" promptText="Nhập mật khẩu"/></StackPane>
+      <Button fx:id="eye" styleClass="quiet" accessibleText="Hiện hoặc ẩn mật khẩu"><tooltip><Tooltip text="Hiện hoặc ẩn mật khẩu"/></tooltip></Button></HBox></VBox>
+      <Label fx:id="error" styleClass="error-note" wrapText="true"/>
+      <CheckBox fx:id="remember" text="Duy trì đăng nhập trên máy này (7 ngày)"/>
+      <Button fx:id="loginBtn" text="Đăng nhập" defaultButton="true" onAction="#onLogin" styleClass="primary" maxWidth="Infinity"/>
+      <HBox alignment="CENTER"><Label text="Chưa có tài khoản?" styleClass="meta"/><Hyperlink fx:id="register" text="Đăng ký" onAction="#onGoToRegister"/></HBox>
+    </VBox>
+  </HBox>
+</ScrollPane>

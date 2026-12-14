@@ -1,0 +1,35 @@
+@startuml
+!pragma layout smetana
+skinparam dpi 200
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam sequenceMessageAlign center
+hide footbox
+
+participant "Máy B\n(Người gọi)" as B
+participant "Máy chủ A\n(Server Điều phối)" as S
+participant "Máy C\n(Người nhận)" as C
+
+== Giai đoạn Báo hiệu Cuộc gọi (Call Signaling qua TCP) ==
+B -> S : CALL_REQUEST (targetUserId = C)
+S -> C : CALL_INCOMING (callerId = B)
+alt Chấp nhận cuộc gọi
+    C -> S : CALL_ACCEPT
+    S -> B : CALL_ACCEPT
+    == Giai đoạn Truyền tải Luồng Âm thanh (Audio Streaming) ==
+    loop Trong quá trình đàm thoại trực tiếp
+        B -> S : CALL_AUDIO_FRAME (Khung PCM / Base64)
+        S -> C : Chuyển tiếp khung âm thanh tức thì
+        C -> S : CALL_AUDIO_FRAME (Khung PCM / Base64)
+        S -> B : Chuyển tiếp khung âm thanh tức thì
+    end
+    == Kết thúc Cuộc gọi ==
+    B -> S : CALL_END
+    S -> C : CALL_END
+else Từ chối cuộc gọi
+    C -> S : CALL_REJECT
+    S -> B : CALL_REJECT
+end
+@enduml

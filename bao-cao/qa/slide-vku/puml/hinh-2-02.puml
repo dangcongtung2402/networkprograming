@@ -1,0 +1,39 @@
+@startuml
+skinparam dpi 175
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 19
+skinparam shadowing false
+skinparam roundcorner 4
+skinparam ArrowColor #334A62
+skinparam defaultTextAlignment center
+skinparam BackgroundColor white
+skinparam ParticipantBackgroundColor #E9F2FA
+skinparam ParticipantBorderColor #567590
+skinparam ActivityBackgroundColor #EDF4FA
+skinparam ActivityBorderColor #59758B
+skinparam PackageBackgroundColor #F6F8FC
+skinparam RectangleBackgroundColor #EBF3FA
+skinparam NodeBackgroundColor #ECF4FB
+skinparam ComponentBackgroundColor #EDF4FA
+skinparam NoteBackgroundColor #FFF5DB
+skinparam DatabaseBackgroundColor #F4F4E8
+skinparam UsecaseBackgroundColor #EFF5FA
+skinparam ClassBackgroundColor #F2F6FB
+skinparam classAttributeIconSize 0
+hide footbox
+participant "NetworkClient" as C
+participant "ClientHandler" as S
+participant "ClientEventDispatcher" as E
+C -> S : GET_FEED / requestId = A
+C -> S : GET_UNREAD_COUNTS / requestId = B
+S --> C : Phản hồi / requestId = A
+C -> C : Hoàn tất future A
+S -> C : NEW_NOTIFICATION / ID mới ngoài danh sách chờ
+C -> E : Phân phối sự kiện
+S --> C : Phản hồi / requestId = B
+C -> C : Hoàn tất future B
+note over C,S
+ Mỗi bản tin là một dòng JSON UTF-8.
+ TCP có thể gộp hoặc chia byte khi truyền.
+end note
+@enduml

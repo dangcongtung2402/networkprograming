@@ -1,0 +1,38 @@
+@startuml
+!pragma layout smetana
+skinparam dpi 200
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam sequenceMessageAlign center
+hide footbox
+
+participant "Client 1" as C1
+participant "Client 2" as C2
+participant "..." as DOT
+participant "Client n" as CN
+participant "Server" as S
+
+C1 -> S : Packet(requestId = R1)
+S --> C1 : Response(requestId = R1)
+
+C2 -> S : Packet(requestId = R2)
+S --> C2 : Response(requestId = R2)
+
+DOT -> S : Các Client khác
+S --> DOT : Phản hồi tương ứng
+
+CN -> S : Packet(requestId = Rn)
+S --> CN : Response(requestId = Rn)
+
+S --> C1 : Sự kiện chủ động
+S --> C2 : Sự kiện chủ động
+S --> CN : Sự kiện chủ động
+
+note over C1,CN
+Mỗi Client duy trì một TCP Socket riêng.
+Server ghép phản hồi theo requestId và phát sự kiện
+đến đúng các Client đang kết nối.
+end note
+@enduml

@@ -1,0 +1,213 @@
+{
+  "pages": 53,
+  "tables": 11,
+  "captions": 51,
+  "images": 42,
+  "caption_page_checks": [
+    {
+      "caption": "Hình 1.1. Mô hình tham chiếu OSI gồm 7 tầng",
+      "page": 12
+    },
+    {
+      "caption": "Bảng 1.1. Các tầng trong mô hình tham chiếu OSI",
+      "page": 12
+    },
+    {
+      "caption": "Hình 1.2. Mô hình kiến trúc mạng TCP/IP gồm 4 tầng",
+      "page": 13
+    },
+    {
+      "caption": "Bảng 1.2. Các tầng trong mô hình kiến trúc TCP/IP",
+      "page": 13
+    },
+    {
+      "caption": "Hình 1.3. Ánh xạ giữa mô hình tham chiếu OSI và mô hình TCP/IP",
+      "page": 14
+    },
+    {
+      "caption": "Hình 1.4. Mô hình kiến trúc Client – Server",
+      "page": 15
+    },
+    {
+      "caption": "Bảng 1.3. So sánh mô hình Client – Server và Peer-to-Peer",
+      "page": 15
+    },
+    {
+      "caption": "Hình 1.5. Quá trình bắt tay ba bước (Three-way Handshake) của giao thức TCP",
+      "page": 18
+    },
+    {
+      "caption": "Bảng 2.1. Tổng hợp các nhóm chức năng chính của DiTuVippro",
+      "page": 22
+    },
+    {
+      "caption": "Hình 2.1. Kiến trúc phân tầng và quy ước giao tiếp của DiTuVippro",
+      "page": 23
+    },
+    {
+      "caption": "Hình 2.2. Trao đổi yêu cầu, phản hồi và sự kiện",
+      "page": 23
+    },
+    {
+      "caption": "Bảng 2.2. Cấu trúc thông tin của bản tin trao đổi",
+      "page": 24
+    },
+    {
+      "caption": "Hình 2.3. Quy trình trao đổi dữ liệu qua kết nối TCP",
+      "page": 25
+    },
+    {
+      "caption": "Hình 2.4. Minh họa giao tiếp bằng các gói dữ liệu UDP",
+      "page": 26
+    },
+    {
+      "caption": "Hình 2.5. Ánh xạ chức năng của DiTuVippro theo bảy tầng OSI",
+      "page": 27
+    },
+    {
+      "caption": "Hình 2.6. Kiến trúc tổng thể của hệ thống",
+      "page": 28
+    },
+    {
+      "caption": "Hình 2.7. Mô hình triển khai hai máy trạm và một máy chủ",
+      "page": 29
+    },
+    {
+      "caption": "Hình 2.8. Hai người dùng trao đổi tin nhắn qua máy chủ",
+      "page": 29
+    },
+    {
+      "caption": "Hình 2.9. Ca sử dụng tổng quát của hệ thống",
+      "page": 30
+    },
+    {
+      "caption": "Hình 2.10. Ca sử dụng kết nối và quản lý phiên",
+      "page": 30
+    },
+    {
+      "caption": "Hình 2.11. Ca sử dụng hồ sơ, bạn bè và bài viết",
+      "page": 31
+    },
+    {
+      "caption": "Hình 2.12. Ca sử dụng hội thoại, chia sẻ tệp và gọi thoại",
+      "page": 31
+    },
+    {
+      "caption": "Hình 2.13. Các bước chuẩn bị và tiếp nhận kết nối ở máy chủ",
+      "page": 32
+    },
+    {
+      "caption": "Hình 2.14. Các bước kết nối và sử dụng dịch vụ ở máy trạm",
+      "page": 32
+    },
+    {
+      "caption": "Hình 2.15. Mô hình xử lý nhiều phiên đồng thời",
+      "page": 33
+    },
+    {
+      "caption": "Hình 2.16. Hoạt động kết nối và xác thực tài khoản",
+      "page": 34
+    },
+    {
+      "caption": "Hình 2.17. Hoạt động gửi và tiếp nhận tin nhắn",
+      "page": 34
+    },
+    {
+      "caption": "Hình 2.18. Trình tự xác thực và thiết lập phiên trực tuyến",
+      "page": 35
+    },
+    {
+      "caption": "Hình 2.19. Trình tự gửi tin nhắn và cập nhật trạng thái đã xem",
+      "page": 35
+    },
+    {
+      "caption": "Hình 2.20. Trình tự chia sẻ và tải tệp đính kèm",
+      "page": 36
+    },
+    {
+      "caption": "Hình 2.21. Các nhóm thành phần trong mã nguồn",
+      "page": 37
+    },
+    {
+      "caption": "Hình 2.22. Các lớp phía máy chủ và trách nhiệm xử lý",
+      "page": 37
+    },
+    {
+      "caption": "Hình 2.23. Các lớp phía máy trạm và quan hệ cộng tác",
+      "page": 38
+    },
+    {
+      "caption": "Hình 2.24. Quan hệ dữ liệu tài khoản, bạn bè và nội dung",
+      "page": 38
+    },
+    {
+      "caption": "Bảng 2.3. Dữ liệu tài khoản, quan hệ và nội dung",
+      "page": 39
+    },
+    {
+      "caption": "Hình 2.25. Quan hệ dữ liệu hội thoại, tin nhắn và tệp",
+      "page": 39
+    },
+    {
+      "caption": "Bảng 2.4. Dữ liệu hội thoại và các bảng hỗ trợ",
+      "page": 40
+    },
+    {
+      "caption": "Hình 2.26. Trao đổi tin nhắn qua các tầng truyền thông",
+      "page": 41
+    },
+    {
+      "caption": "Hình 2.27. Đóng gói, vận chuyển và khôi phục bản tin",
+      "page": 41
+    },
+    {
+      "caption": "Hình 2.28. Thiết lập và kết thúc một kết nối",
+      "page": 42
+    },
+    {
+      "caption": "Hình 2.29. Chồng giao thức sử dụng trong DiTuVippro",
+      "page": 42
+    },
+    {
+      "caption": "Bảng 3.1. Môi trường và công cụ cài đặt hệ thống",
+      "page": 43
+    },
+    {
+      "caption": "Hình 3.1. Giao diện cấu hình kết nối và đăng nhập",
+      "page": 44
+    },
+    {
+      "caption": "Hình 3.2. Giao diện quản lý hồ sơ cá nhân",
+      "page": 45
+    },
+    {
+      "caption": "Hình 3.3. Giao diện tìm kiếm và quản lý bạn bè",
+      "page": 45
+    },
+    {
+      "caption": "Hình 3.4. Bảng tin và các thao tác tương tác bài viết",
+      "page": 46
+    },
+    {
+      "caption": "Hình 3.5. Giao diện trò chuyện và chia sẻ tệp đa phương tiện",
+      "page": 47
+    },
+    {
+      "caption": "Hình 3.6. Trình tự thiết lập và trao đổi âm thanh cuộc gọi cá nhân",
+      "page": 48
+    },
+    {
+      "caption": "Hình 3.7. Trình tự tham gia và trao đổi âm thanh cuộc gọi nhóm",
+      "page": 49
+    },
+    {
+      "caption": "Bảng 3.2. Kết quả kiểm thử tự động của đồ án",
+      "page": 50
+    },
+    {
+      "caption": "Bảng 3.3. Kịch bản kiểm thử tích hợp trên LAN",
+      "page": 51
+    }
+  ],
+  "sha256": "60bf0c67c250e930ac336ef532fcf9ecfe5c81496fa274db868fa39ac6daecec"
+}

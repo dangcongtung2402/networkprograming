@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import com.dituvippro.component.AvatarView?>
+
+<ScrollPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.dituvippro.controller.ProfileController"
+            fitToWidth="true"
+            styleClass="neutral">
+
+    <VBox alignment="TOP_CENTER" spacing="20" styleClass="feed">
+        <VBox maxWidth="680" spacing="20">
+
+            <!-- Profile Header Card -->
+            <VBox spacing="16"
+                  styleClass="surface">
+
+                <HBox spacing="20" alignment="CENTER_LEFT">
+                    <VBox alignment="CENTER" spacing="6">
+                        <AvatarView fx:id="profileAvatar"/>
+                        <Button text="Đổi ảnh" onAction="#onChangeAvatar" styleClass="neutral"/>
+                    </VBox>
+
+                    <VBox spacing="4" HBox.hgrow="ALWAYS">
+                        <Label fx:id="fullNameLabel" text="Họ và tên" styleClass="section"/>
+                        <Label fx:id="usernameLabel" text="\@username" styleClass="meta"/>
+                        <Label fx:id="statusLabel" text="Đang hoạt động" styleClass="meta"/>
+                    </VBox>
+
+                    <Button fx:id="editProfileBtn" text="Chỉnh sửa hồ sơ" onAction="#onEditProfile"
+                            styleClass="neutral"/>
+                </HBox>
+
+                <!-- Bio -->
+                <VBox spacing="4" styleClass="neutral">
+                    <Label text="Tiểu sử cá nhân:" styleClass="strong"/>
+                    <Label fx:id="bioLabel" text="Tiểu sử người dùng..." wrapText="true" styleClass="meta"/>
+                </VBox>
+
+                <!-- Counter stats (Friends & Posts) -->
+                <HBox spacing="40" alignment="CENTER"
+                      styleClass="feed">
+                    <VBox alignment="CENTER" spacing="2">
+                        <Label fx:id="friendCountLabel" text="0" styleClass="section"/>
+                        <Label text="Bạn bè" styleClass="meta"/>
+                    </VBox>
+
+                    <Separator orientation="VERTICAL"/>
+
+                    <VBox alignment="CENTER" spacing="2">
+                        <Label fx:id="postCountLabel" text="0" styleClass="section"/>
+                        <Label text="Bài viết" styleClass="meta"/>
+                    </VBox>
+                </HBox>
+
+            </VBox>
+
+        </VBox>
+    </VBox>
+</ScrollPane>

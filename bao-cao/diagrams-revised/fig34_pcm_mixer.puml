@@ -1,0 +1,33 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 18
+skinparam dpi 160
+skinparam shadowing false
+skinparam monochrome true
+skinparam ArrowColor black
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor black
+skinparam ParticipantBackgroundColor white
+skinparam ParticipantBorderColor black
+skinparam ActivityBackgroundColor white
+skinparam ActivityBorderColor black
+skinparam StateBackgroundColor white
+skinparam StateBorderColor black
+skinparam RectangleBackgroundColor white
+skinparam RectangleBorderColor black
+skinparam ComponentBackgroundColor white
+skinparam ComponentBorderColor black
+skinparam DatabaseBackgroundColor white
+skinparam DatabaseBorderColor black
+hide footbox
+start
+:Nhận các khung âm thanh\ntừ những thành viên khác;
+:Căn các khung theo cùng thời điểm;
+:Chuyển từng cặp byte\nthành mẫu PCM có dấu;
+:Cộng các mẫu ở cùng vị trí;
+:Giới hạn tổng trong miền\ncủa PCM mười sáu bit;
+:Tạo một khung âm thanh hỗn hợp;
+:Đưa khung vào bộ đệm phát;
+stop
+@enduml

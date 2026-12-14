@@ -1,0 +1,44 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 18
+skinparam dpi 160
+skinparam shadowing false
+skinparam monochrome true
+skinparam ArrowColor black
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor black
+skinparam ParticipantBackgroundColor white
+skinparam ParticipantBorderColor black
+skinparam ActivityBackgroundColor white
+skinparam ActivityBorderColor black
+skinparam StateBackgroundColor white
+skinparam StateBorderColor black
+skinparam RectangleBackgroundColor white
+skinparam RectangleBorderColor black
+skinparam ComponentBackgroundColor white
+skinparam ComponentBorderColor black
+skinparam DatabaseBackgroundColor white
+skinparam DatabaseBorderColor black
+hide footbox
+participant "Client" as C
+participant "Server" as S
+participant "Dịch vụ xác thực" as A
+database "MySQL" as D
+
+== Đăng ký ==
+C -> S : Gửi thông tin đăng ký
+S -> A : Yêu cầu kiểm tra và tạo tài khoản
+A -> D : Kiểm tra tên đăng nhập và lưu tài khoản
+D --> A : Trả kết quả
+A --> S : Trả kết quả đăng ký
+S --> C : Thông báo cho người dùng
+
+== Đăng nhập ==
+C -> S : Gửi thông tin đăng nhập
+S -> A : Yêu cầu xác thực
+A -> D : Đọc tài khoản
+D --> A : Trả dữ liệu tài khoản
+A --> S : Xác nhận hoặc từ chối
+S --> C : Trả kết quả đăng nhập
+@enduml

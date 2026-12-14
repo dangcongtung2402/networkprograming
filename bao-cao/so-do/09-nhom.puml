@@ -1,0 +1,28 @@
+@startuml
+!pragma layout smetana
+skinparam dpi 200
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam roundcorner 8
+
+title Hoạt động Xóa thành viên khỏi Nhóm trò chuyện
+
+start
+:Chủ nhóm chọn thành viên cần xóa trên UI;
+:Client gửi REMOVE_GROUP_MEMBER(conversationId, targetUserId);
+:ClientHandler lấy userId của người yêu cầu từ phiên Socket;
+if (Người yêu cầu có vai trò OWNER trong nhóm?) then (Đúng)
+    if (Thành viên đích có trong nhóm và không phải OWNER?) then (Đúng)
+        :Server xóa bản ghi trong bảng conversation_members;
+        :Ghi tin nhắn hệ thống "Thành viên đã bị xóa khỏi nhóm";
+        :Phát GROUP_MEMBER_REMOVED đến các thành viên liên quan;
+        :Trả về kết quả thành công cho Client người yêu cầu;
+    else (Sai)
+        :Trả về thông báo lỗi thành viên không hợp lệ;
+    endif
+else (Sai)
+    :Từ chối thao tác (Không có quyền quản trị nhóm);
+endif
+stop
+@enduml

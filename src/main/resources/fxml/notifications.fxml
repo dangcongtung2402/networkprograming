@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<ScrollPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.dituvippro.controller.NotificationController"
+            fitToWidth="true"
+            styleClass="neutral">
+
+    <VBox alignment="TOP_CENTER" spacing="16" styleClass="feed">
+        <VBox maxWidth="680" spacing="14">
+
+            <!-- Notification Header -->
+            <HBox alignment="CENTER_LEFT"
+                  styleClass="surface">
+                <VBox spacing="2">
+                    <Label text="Thông báo của bạn" styleClass="section"/>
+                    <Label text="Lượt tương tác, tin nhắn và lời mời kết bạn" styleClass="meta"/>
+                </VBox>
+
+                <Region HBox.hgrow="ALWAYS"/>
+
+                <Button text="Đánh dấu đã đọc tất cả" onAction="#onMarkAllAsRead"
+                        styleClass="neutral"/>
+            </HBox>
+
+            <!-- Notification List -->
+            <VBox fx:id="notifListContainer" spacing="8"/>
+
+        </VBox>
+    </VBox>
+</ScrollPane>

@@ -1,0 +1,44 @@
+@startuml
+skinparam dpi 210
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 20
+skinparam shadowing false
+skinparam roundcorner 4
+skinparam backgroundColor white
+skinparam ArrowColor #333333
+skinparam defaultTextAlignment center
+skinparam ParticipantBackgroundColor #F3F6FA
+skinparam ParticipantBorderColor #444444
+skinparam RectangleBackgroundColor #F3F6FA
+skinparam RectangleBorderColor #444444
+skinparam PackageBackgroundColor white
+skinparam PackageBorderColor #444444
+skinparam ActivityBackgroundColor #F3F6FA
+skinparam ActivityBorderColor #444444
+skinparam UsecaseBackgroundColor white
+skinparam UsecaseBorderColor #444444
+skinparam ClassBackgroundColor #F3F6FA
+skinparam ClassBorderColor #444444
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor #888888
+skinparam DatabaseBackgroundColor #F5F5F5
+skinparam DatabaseBorderColor #444444
+skinparam sequenceMessageAlign center
+skinparam sequenceParticipantPadding 18
+skinparam classAttributeIconSize 0
+hide footbox
+top to bottom direction
+rectangle "Máy trạm A" as A
+rectangle "Máy trạm B" as B
+package "Máy chủ" {
+ rectangle "Tiếp nhận và quản lý kết nối" as S
+ rectangle "Xác thực và xử lý nghiệp vụ" as N
+ S -down-> N
+}
+database "Cơ sở dữ liệu" as D
+folder "Kho ảnh và tệp" as F
+A <--> S : Gửi và nhận dữ liệu
+B <--> S : Gửi và nhận dữ liệu
+N --> D : Đọc và ghi
+N --> F : Lưu và tải
+@enduml

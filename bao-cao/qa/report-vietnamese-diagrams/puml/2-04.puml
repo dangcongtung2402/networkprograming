@@ -1,0 +1,37 @@
+@startuml
+skinparam dpi 210
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 20
+skinparam shadowing false
+skinparam roundcorner 4
+skinparam backgroundColor white
+skinparam ArrowColor #333333
+skinparam defaultTextAlignment center
+skinparam ParticipantBackgroundColor #F3F6FA
+skinparam ParticipantBorderColor #444444
+skinparam RectangleBackgroundColor #F3F6FA
+skinparam RectangleBorderColor #444444
+skinparam PackageBackgroundColor white
+skinparam PackageBorderColor #444444
+skinparam ActivityBackgroundColor #F3F6FA
+skinparam ActivityBorderColor #444444
+skinparam UsecaseBackgroundColor white
+skinparam UsecaseBorderColor #444444
+skinparam ClassBackgroundColor #F3F6FA
+skinparam ClassBorderColor #444444
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor #888888
+skinparam DatabaseBackgroundColor #F5F5F5
+skinparam DatabaseBorderColor #444444
+skinparam sequenceMessageAlign center
+skinparam sequenceParticipantPadding 18
+skinparam classAttributeIconSize 0
+hide footbox
+participant "Bên gửi" as A
+participant "Bên nhận" as B
+A -> B : Gửi gói dữ liệu thứ nhất
+A ->x B : Gói dữ liệu có thể bị mất
+A -> B : Gửi gói dữ liệu tiếp theo
+B -> B : Đọc từng gói nhận được
+note over A,B : Ứng dụng tự xử lý yêu cầu về độ tin cậy
+@enduml

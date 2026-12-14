@@ -1,0 +1,36 @@
+@startuml
+skinparam dpi 175
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 19
+skinparam shadowing false
+skinparam roundcorner 4
+skinparam ArrowColor #334A62
+skinparam defaultTextAlignment center
+skinparam BackgroundColor white
+skinparam ParticipantBackgroundColor #E9F2FA
+skinparam ParticipantBorderColor #567590
+skinparam ActivityBackgroundColor #EDF4FA
+skinparam ActivityBorderColor #59758B
+skinparam PackageBackgroundColor #F6F8FC
+skinparam RectangleBackgroundColor #EBF3FA
+skinparam NodeBackgroundColor #ECF4FB
+skinparam ComponentBackgroundColor #EDF4FA
+skinparam NoteBackgroundColor #FFF5DB
+skinparam DatabaseBackgroundColor #F4F4E8
+top to bottom direction
+package "JavaFX Client" {
+ component "Giao diện\nFXML và Controller" as UI
+ component "NetworkClient\nSocket và luồng đọc" as NC
+ UI -right-> NC
+}
+package "Java TCP Server" {
+ component "ClientHandler\nPhiên và xử lý Packet" as H
+ component "Service và DAO\nNghiệp vụ và MySQL" as S
+ H -right-> S
+}
+rectangle "Giao thức dùng chung\nPacket, PacketType, Request và Response" as P
+NC <-down-> H : TCP
+NC ..> P : Mã hóa và đọc JSON
+H ..> P : Mã hóa và đọc JSON
+
+@enduml

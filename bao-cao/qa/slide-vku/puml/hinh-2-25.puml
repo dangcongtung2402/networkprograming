@@ -1,0 +1,65 @@
+@startuml
+skinparam dpi 175
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 19
+skinparam shadowing false
+skinparam roundcorner 4
+skinparam ArrowColor #334A62
+skinparam defaultTextAlignment center
+skinparam BackgroundColor white
+skinparam ParticipantBackgroundColor #E9F2FA
+skinparam ParticipantBorderColor #567590
+skinparam ActivityBackgroundColor #EDF4FA
+skinparam ActivityBorderColor #59758B
+skinparam PackageBackgroundColor #F6F8FC
+skinparam RectangleBackgroundColor #EBF3FA
+skinparam NodeBackgroundColor #ECF4FB
+skinparam ComponentBackgroundColor #EDF4FA
+skinparam NoteBackgroundColor #FFF5DB
+skinparam DatabaseBackgroundColor #F4F4E8
+skinparam UsecaseBackgroundColor #EFF5FA
+skinparam ClassBackgroundColor #F2F6FB
+skinparam classAttributeIconSize 0
+hide footbox
+top to bottom direction
+hide circle
+entity users {
+ *id [PK]
+}
+entity conversations {
+ *id [PK]
+ --
+ type
+}
+entity conversation_members {
+ *id [PK]
+ --
+ conversation_id, user_id [FK]
+ role
+}
+entity messages {
+ *id [PK]
+ --
+ conversation_id, sender_id [FK]
+ file_id [FK, tùy chọn]
+}
+entity conversation_reads {
+ *conversation_id, user_id [PK, FK]
+ --
+ last_read_message_id
+}
+entity files {
+ *id [PK]
+ --
+ uploader_id [FK]
+ file_path
+}
+users ||--o{ conversation_members
+users ||--o{ messages
+users ||--o{ files
+users ||--o{ conversation_reads
+conversations ||--o{ conversation_members
+conversations ||--o{ messages
+conversations ||--o{ conversation_reads
+files |o--o{ messages
+@enduml

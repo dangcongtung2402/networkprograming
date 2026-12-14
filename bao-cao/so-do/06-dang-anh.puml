@@ -1,0 +1,21 @@
+@startuml
+!pragma layout smetana
+skinparam dpi 200
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam roundcorner 8
+
+title Hoạt động Đăng Bài viết có Hình ảnh
+
+start
+:Người dùng chọn ảnh và nhập nội dung trên UI;
+:Client đọc các byte ảnh và mã hóa thành chuỗi Base64;
+:Đóng gói Packet CREATE_POST và gửi qua Socket TCP;
+:ClientHandler phía Server tiếp nhận và phân tích JSON;
+:Server giải mã chuỗi Base64 thành mảng byte hình ảnh;
+:Ghi file ảnh vào server-data/posts và tạo bản ghi files;
+:Lưu bài viết vào bảng posts với đường dẫn image_path;
+:Phản hồi kết quả tạo bài viết thành công về cho Client;
+stop
+@enduml

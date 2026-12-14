@@ -1,0 +1,44 @@
+@startuml
+!pragma layout smetana
+skinparam dpi 200
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 13
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam sequenceMessageAlign center
+hide footbox
+
+title Trình tự Thiết lập và Truyền Âm thanh Cuộc gọi Nhóm
+
+participant "Client A\nNgười khởi tạo" as A
+participant "ClientHandler A" as HA
+participant "GroupCallRegistry" as R
+participant "OnlineUserManager" as O
+participant "Client B và ClientHandler B\nThành viên nhóm" as B
+
+A -> HA : GROUP_CALL_START(conversationId)
+HA -> HA : Kiểm tra A thuộc hội thoại GROUP
+HA -> R : start(conversationId, A, thành viên online)
+R --> HA : Session và danh sách được mời
+HA -> O : GROUP_CALL_INCOMING tới thành viên online
+O -> B : GROUP_CALL_INCOMING
+HA --> A : GROUP_CALL_START thành công
+
+B -> R : GROUP_CALL_JOIN / join(callId, B)
+R --> B : Session đã cập nhật
+B -> O : Phát GROUP_CALL_STATE
+O -> A : GROUP_CALL_STATE
+O -> B : GROUP_CALL_STATE
+
+loop Trong khi B và A đang tham gia
+  A -> HA : GROUP_CALL_AUDIO_FRAME(callId, audioBase64)
+  HA -> R : Xác định các người nhận đang tham gia
+  HA -> O : Chuyển khung tới B
+  O -> B : GROUP_CALL_AUDIO_FRAME
+end
+
+B -> R : GROUP_CALL_LEAVE / leave(callId, B)
+R --> B : Session còn lại hoặc kết thúc
+B -> O : Phát trạng thái mới
+O -> A : GROUP_CALL_STATE hoặc GROUP_CALL_ENDED
+@enduml

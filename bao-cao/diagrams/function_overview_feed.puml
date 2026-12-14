@@ -1,0 +1,57 @@
+@startuml
+skinparam monochrome true
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 14
+top to bottom direction
+
+node "CLIENT 1" as C1 {
+  component "Tài khoản" as C1A
+  component "Bạn bè" as C1B
+  component "Bảng tin" as C1C
+  component "NetworkClient\nPacket JSON + requestId" as C1N
+  C1A --> C1N
+  C1B --> C1N
+  C1C --> C1N
+}
+
+node "CLIENT 2 ... CLIENT n" as C2 {
+  component "Các chức năng\ntương ứng" as C2A
+  component "NetworkClient" as C2N
+  C2A --> C2N
+}
+
+cloud "LAN / Internet\nTCP Socket - Port 5000" as NET
+
+node "MÁY CHỦ ĐA LUỒNG" as S {
+  component "ServerSocket" as SS
+  component "ClientHandler\n(Thread Pool)" as CH
+  component "Xác thực" as AUTH
+  component "Bạn bè" as FRIEND
+  component "Bài viết / tương tác" as FEED
+  component "OnlineUserManager\nServer push" as PUSH
+  SS --> CH
+  CH --> AUTH
+  CH --> FRIEND
+  CH --> FEED
+  CH --> PUSH
+}
+
+database "MySQL\nusers, friendships,\nposts, comments, likes" as DB
+folder "File System\nserver-data/" as FS
+
+C1N <--> NET : LOGIN, FRIEND_*\nCREATE_POST, GET_FEED
+C2N <--> NET : yêu cầu / phản hồi\nsự kiện thời gian thực
+NET <--> SS : JSON theo dòng
+AUTH --> DB
+FRIEND --> DB
+FEED --> DB
+FEED --> FS
+PUSH ..> NET : USER_ONLINE,\nNEW_NOTIFICATION
+
+note bottom of NET
+Nhiều Client duy trì kết nối TCP đồng thời;
+Server ghép phản hồi bằng requestId và chủ động đẩy sự kiện.
+end note
+@enduml

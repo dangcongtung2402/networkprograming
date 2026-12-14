@@ -1,0 +1,43 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 18
+skinparam dpi 160
+skinparam shadowing false
+skinparam monochrome true
+skinparam ArrowColor black
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor black
+skinparam ParticipantBackgroundColor white
+skinparam ParticipantBorderColor black
+skinparam ActivityBackgroundColor white
+skinparam ActivityBorderColor black
+skinparam StateBackgroundColor white
+skinparam StateBorderColor black
+skinparam RectangleBackgroundColor white
+skinparam RectangleBorderColor black
+skinparam ComponentBackgroundColor white
+skinparam ComponentBorderColor black
+skinparam DatabaseBackgroundColor white
+skinparam DatabaseBorderColor black
+hide footbox
+start
+:Nhập địa chỉ máy chủ và cổng kết nối;
+:Mở kết nối TCP;
+if (Kết nối thành công?) then (Có)
+  :Khởi động luồng nhận dữ liệu nền;
+  while (Người dùng còn làm việc?) is (Có)
+    :Tạo và gửi yêu cầu;
+    :Nhận dữ liệu từ máy chủ;
+    if (Là phản hồi cho yêu cầu đang chờ?) then (Có)
+      :Hoàn tất thao tác tương ứng;
+    else (Không)
+      :Chuyển sự kiện đến chức năng liên quan;
+    endif
+  endwhile (Không)
+  :Gửi yêu cầu đăng xuất và đóng kết nối;
+else (Không)
+  :Thông báo không thể kết nối;
+endif
+stop
+@enduml

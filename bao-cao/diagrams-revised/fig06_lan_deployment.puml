@@ -1,0 +1,42 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 18
+skinparam dpi 160
+skinparam shadowing false
+skinparam monochrome true
+skinparam ArrowColor black
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor black
+skinparam ParticipantBackgroundColor white
+skinparam ParticipantBorderColor black
+skinparam ActivityBackgroundColor white
+skinparam ActivityBorderColor black
+skinparam StateBackgroundColor white
+skinparam StateBorderColor black
+skinparam RectangleBackgroundColor white
+skinparam RectangleBorderColor black
+skinparam ComponentBackgroundColor white
+skinparam ComponentBorderColor black
+skinparam DatabaseBackgroundColor white
+skinparam DatabaseBorderColor black
+hide footbox
+left to right direction
+node "Máy A\nServer và MySQL" as A
+node "Bộ chuyển mạch\nhoặc bộ định tuyến Wi-Fi" as R
+node "Máy B\nClient" as B
+node "Máy C\nClient" as C
+node "Máy D\nClient" as D
+node "Các máy trạm khác" as N
+
+A -- R : Kết nối mạng nội bộ
+R -- B : Một kết nối TCP riêng
+R -- C : Một kết nối TCP riêng
+R -- D : Một kết nối TCP riêng
+R -- N : Các kết nối độc lập
+
+note bottom of A
+Máy chủ là nút trung tâm.
+Các Client không kết nối trực tiếp với nhau.
+end note
+@enduml

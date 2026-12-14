@@ -1,0 +1,37 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 18
+skinparam dpi 160
+skinparam shadowing false
+skinparam monochrome true
+skinparam ArrowColor black
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor black
+skinparam ParticipantBackgroundColor white
+skinparam ParticipantBorderColor black
+skinparam ActivityBackgroundColor white
+skinparam ActivityBorderColor black
+skinparam StateBackgroundColor white
+skinparam StateBorderColor black
+skinparam RectangleBackgroundColor white
+skinparam RectangleBorderColor black
+skinparam ComponentBackgroundColor white
+skinparam ComponentBorderColor black
+skinparam DatabaseBackgroundColor white
+skinparam DatabaseBorderColor black
+hide footbox
+state "Đang gửi yêu cầu" as Requesting
+state "Đang kết nối" as Connected
+state "Bị từ chối" as Rejected
+state "Cuộc gọi nhỡ" as Missed
+state "Đã kết thúc" as Ended
+[*] --> Requesting : Người dùng bắt đầu gọi
+Requesting --> Connected : Người nhận chấp nhận
+Requesting --> Rejected : Người nhận từ chối
+Requesting --> Missed : Hết thời gian chờ
+Connected --> Ended : Một bên kết thúc
+Rejected --> [*]
+Missed --> [*]
+Ended --> [*]
+@enduml

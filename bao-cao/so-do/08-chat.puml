@@ -1,0 +1,30 @@
+@startuml
+!pragma layout smetana
+skinparam dpi 200
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam sequenceMessageAlign center
+hide footbox
+
+participant "Máy B\n(Người gửi)" as B
+participant "Máy chủ A\n(Server Socket)" as S
+participant "Máy C\n(Người nhận)" as C
+
+B -> S : SEND_MESSAGE (conversationId, content)
+S -> S : Ghi tin nhắn vào CSDL MySQL
+S --> B : Phản hồi SEND_MESSAGE thành công (cùng requestId)
+alt Người nhận C đang trực tuyến (Online Socket)
+    S -> C : Đẩy sự kiện NEW_MESSAGE qua Socket C
+    C -> S : Gửi xác nhận đã xem (MARK_AS_SEEN)
+    S -> S : Cập nhật conversation_reads.last_read_message_id
+    S -> B : Thông báo trạng thái tin nhắn đã được đọc
+else Người nhận C đang ngoại tuyến (Offline)
+    S -> S : Lưu trạng thái chưa đọc trong CSDL
+    note over S
+      Khi C kết nối lại và mở hội thoại,
+      Client gửi GET_MESSAGES để tải lịch sử.
+    end note
+end
+@enduml

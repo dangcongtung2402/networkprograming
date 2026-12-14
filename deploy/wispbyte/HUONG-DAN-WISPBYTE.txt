@@ -1,0 +1,61 @@
+DiTuVippro trên Wispbyte Free
+
+Wispbyte chạy một tiến trình server Java. Mọi máy JavaFX dùng cùng địa chỉ
+TCP được panel cấp và đăng nhập bằng tài khoản riêng. Gói này dành cho một
+slot Java có sẵn trên tài khoản của bạn. Nếu slot đang dùng cho bot, giữ
+bản sao bot trước khi tự chuyển slot sang Java.
+
+1. Chuẩn bị cơ sở dữ liệu
+
+   Dùng một MySQL hoặc MariaDB mà server Wispbyte được phép truy cập.
+   Một lựa chọn $0 là TiDB Cloud Starter, chọn MySQL-compatible và Free.
+   Tạo một database trống tên dituvippro. Lấy host, port, tên user đầy đủ
+   gồm cả tiền tố, và mật khẩu từ mục Connect của TiDB Cloud. Nếu dùng
+   TiDB, dùng host DNS gốc và giữ DB_TLS=true để kiểm tra chứng chỉ TLS.
+   Server tự tạo bảng. schema.sql có thể import vào database đã chọn nếu cần.
+
+2. Upload và chạy
+
+   Chọn Java 17 trở lên. Giải nén ZIP, rồi upload dituvippro-server.jar
+   vào thư mục gốc trong Files. Tại Startup, dùng lệnh:
+
+   java -Xmx192m -Dfile.encoding=UTF-8 -jar dituvippro-server.jar
+
+   Cấu hình các biến trong Startup nếu panel có trường tương ứng:
+
+   DB_HOST=<host database>
+   DB_PORT=<port database, xem Connect>
+   DB_NAME=dituvippro
+   DB_USER=<user database đầy đủ>
+   DB_PASSWORD=<mật khẩu database>
+   DB_TLS=true
+   DB_SEED_DEMO=false
+   SERVER_MAX_THREADS=16
+
+   Nếu panel cấp SERVER_PORT, JAR dùng giá trị đó. Nếu cổng không được
+   truyền qua biến môi trường, thêm số cổng nội bộ cấp trong panel vào
+   cuối lệnh java. Ví dụ với cổng được cấp là 14389:
+
+   java -Xmx192m -Dfile.encoding=UTF-8 -jar dituvippro-server.jar 14389
+
+   Nếu Startup không có các trường DB_*, điền file server.properties.example
+   và lưu trong Files dưới tên server.properties, cùng cấp với JAR. Giữ file
+   đã điền ở chế độ riêng tư. Dùng mật khẩu riêng cho các tài khoản demo.
+
+3. Kiểm tra từ máy khách
+
+   Start trong Console. Log cần báo đã kết nối CSDL và đang lắng nghe đúng
+   cổng. Từ máy khác, có thể kiểm tra bằng PowerShell:
+
+   Test-NetConnection <host-panel-cap> -Port <cong-cong-khai>
+
+   Sau đó mở JavaFX, nhập host và cổng đó, dùng Đăng ký để tạo hai tài khoản
+   riêng và thử gửi tin nhắn qua lại. TiDB tương thích MySQL qua JDBC. Gói này
+   cần kiểm tra kết nối từ container đến DB và TCP công khai trên slot thực tế.
+
+Tài liệu
+https://wispbyte.com/kb/getting-started
+https://wispbyte.com/kb/startup-settings
+https://wispbyte.com/fair-use
+https://docs.pingcap.com/tidbcloud/select-cluster-tier/
+https://docs.pingcap.com/tidbcloud/secure-connections-to-serverless-clusters/

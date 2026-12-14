@@ -1,0 +1,86 @@
+@startuml
+!pragma layout smetana
+skinparam dpi 200
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 13
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam classAttributeIconSize 0
+
+title Biểu đồ Lớp Các Thành phần Xử lý Mạng Chính
+
+class NetworkClient <<client>> {
+  - Socket socket
+  - BufferedReader reader
+  - BufferedWriter writer
+  - Map<String, CompletableFuture<Packet>> pendingRequests
+  + connect(host, port) : boolean
+  + sendRequestAsync(packet) : CompletableFuture<Packet>
+  + sendPacket(packet) : void
+  + disconnect() : void
+}
+
+class ClientEventDispatcher <<client>> {
+  - Map<PacketType, List<Consumer<Packet>>> listeners
+  + addListener(type, listener) : Subscription
+  + dispatch(packet) : void
+}
+
+class Packet <<protocol>> {
+  - PacketType type
+  - String requestId
+  - boolean success
+  - String message
+  - JsonElement data
+  - long timestamp
+  + toJson() : String
+  + fromJson(json) : Packet
+}
+
+class ServerManager <<server>> {
+  - ServerSocket serverSocket
+  - ExecutorService threadPool
+  + start() : void
+  + stop() : void
+}
+
+class ClientHandler <<server>> {
+  - Socket socket
+  - int authenticatedUserId
+  + run() : void
+  - dispatchPacket(packet) : void
+  + sendPacket(packet) : void
+}
+
+class OnlineUserManager <<server>> {
+  - Map<Integer, ClientHandler> onlineUsers
+  + registerUser(userId, handler) : void
+  + unregisterUser(userId) : void
+  + sendToUser(userId, packet) : boolean
+}
+
+class AuthService
+class FriendService
+class PostService
+class ChatService
+class FileService
+class CallService
+class DBConnection <<database>>
+
+NetworkClient --> Packet : tạo và nhận
+NetworkClient --> ClientEventDispatcher : chuyển sự kiện push
+ServerManager --> ClientHandler : đưa vào thread pool
+ClientHandler --> Packet : phân tích và phản hồi
+ClientHandler --> OnlineUserManager : đăng ký và định tuyến phiên
+ClientHandler --> AuthService
+ClientHandler --> FriendService
+ClientHandler --> PostService
+ClientHandler --> ChatService
+ClientHandler --> FileService
+ClientHandler --> CallService
+AuthService --> DBConnection
+FriendService --> DBConnection
+PostService --> DBConnection
+ChatService --> DBConnection
+CallService --> DBConnection
+@enduml

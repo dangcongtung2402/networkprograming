@@ -1,0 +1,38 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 18
+skinparam dpi 160
+skinparam shadowing false
+skinparam monochrome true
+skinparam ArrowColor black
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor black
+skinparam ParticipantBackgroundColor white
+skinparam ParticipantBorderColor black
+skinparam ActivityBackgroundColor white
+skinparam ActivityBorderColor black
+skinparam StateBackgroundColor white
+skinparam StateBorderColor black
+skinparam RectangleBackgroundColor white
+skinparam RectangleBorderColor black
+skinparam ComponentBackgroundColor white
+skinparam ComponentBorderColor black
+skinparam DatabaseBackgroundColor white
+skinparam DatabaseBorderColor black
+hide footbox
+participant "Client chủ nhóm" as O
+participant "Server" as S
+database "MySQL" as D
+participant "Client thành viên" as M
+
+O -> S : Yêu cầu xóa thành viên khỏi nhóm
+S -> D : Kiểm tra quyền chủ nhóm
+alt Có quyền quản lý
+  S -> D : Xóa thành viên khỏi danh sách nhóm
+  S --> O : Xác nhận thao tác thành công
+  S --> M : Thông báo đã bị xóa khỏi nhóm
+else Không có quyền quản lý
+  S --> O : Từ chối thao tác và nêu lý do
+end
+@enduml

@@ -1,0 +1,42 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 18
+skinparam dpi 160
+skinparam shadowing false
+skinparam monochrome true
+skinparam ArrowColor black
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor black
+skinparam ParticipantBackgroundColor white
+skinparam ParticipantBorderColor black
+skinparam ActivityBackgroundColor white
+skinparam ActivityBorderColor black
+skinparam StateBackgroundColor white
+skinparam StateBorderColor black
+skinparam RectangleBackgroundColor white
+skinparam RectangleBorderColor black
+skinparam ComponentBackgroundColor white
+skinparam ComponentBorderColor black
+skinparam DatabaseBackgroundColor white
+skinparam DatabaseBorderColor black
+hide footbox
+top to bottom direction
+rectangle "Client\nTạo một bản tin JSON" as A
+rectangle "Đặt ký tự xuống dòng\nsau mỗi bản tin" as B
+cloud "Luồng byte TCP\ncó thể chia nhỏ hoặc ghép các đoạn truyền" as C
+rectangle "Server\nTích lũy các byte nhận được" as D
+rectangle "Đọc đến ký tự xuống dòng\nđể lấy một bản tin hoàn chỉnh" as E
+rectangle "Khôi phục gói tin\nvà chuyển tới bộ xử lý" as F
+
+A -down-> B : Chuyển dữ liệu thành văn bản
+B -down-> C : Gửi liên tiếp theo đúng thứ tự
+C -down-> D : Truyền các byte
+D -down-> E : Ghép lại dữ liệu
+E -down-> F : Tách từng bản tin
+
+note bottom of C
+TCP bảo đảm thứ tự byte nhưng không giữ ranh giới của từng lần gửi.
+Ký tự xuống dòng được dùng làm dấu phân cách thống nhất ở hai đầu.
+end note
+@enduml

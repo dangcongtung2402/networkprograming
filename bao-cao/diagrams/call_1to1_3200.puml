@@ -1,0 +1,34 @@
+@startuml
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 14
+hide footbox
+
+participant "Client A\n(người gọi)" as A
+participant "Server" as S
+database "MySQL" as DB
+participant "Client B\n(người nhận)" as B
+
+A -> S: CALL_REQUEST(receiverId)
+S -> DB: INSERT calls (CALLING)
+S -> B: CALL_INCOMING (push)
+alt Chấp nhận
+  B -> S: CALL_ACCEPT
+  S -> DB: UPDATE calls = CONNECTED
+  S -> A: CALL_ACCEPT (push)
+  loop Mỗi khoảng 100 ms khi đàm thoại
+    A -> S: CALL_AUDIO_FRAME\nPCM 3.200 byte, Base64
+    S -> B: CALL_AUDIO_FRAME (relay)
+    B -> S: CALL_AUDIO_FRAME\nPCM 3.200 byte, Base64
+    S -> A: CALL_AUDIO_FRAME (relay)
+  end
+  A -> S: CALL_END
+  S -> DB: UPDATE calls = ENDED, duration
+  S -> B: CALL_END (push)
+else Từ chối hoặc không bắt máy
+  B -> S: CALL_REJECT
+  S -> DB: UPDATE calls = REJECTED / MISSED
+  S -> A: CALL_REJECT / CALL_MISSED
+end
+@enduml

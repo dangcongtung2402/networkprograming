@@ -1,0 +1,27 @@
+@startuml
+!pragma layout smetana
+skinparam dpi 200
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam roundcorner 8
+
+rectangle "Máy B (192.168.1.101)\nJavaFX Client" as B #AliceBlue
+rectangle "Máy C (192.168.1.102)\nJavaFX Client" as C #AliceBlue
+
+rectangle "Máy A (192.168.1.100) • Java TCP Socket Server" #WhiteSmoke {
+    rectangle "ServerSocket (Port 5000)\nvà Thread Pool ClientHandler" as H #Lavender
+    rectangle "Lớp Dịch vụ (Services)\nvà DAO Data Access" as D #Honeydew
+    rectangle "OnlineUserManager\n(Bảng phiên đồng thời)" as O #LightYellow
+}
+
+database "MySQL Database\n(dituvippro)" as M #MistyRose
+folder "Thư mục server-data\nLưu trữ ảnh và tệp tải lên" as F #Ivory
+
+B <--> H : Socket TCP (5000)
+C <--> H : Socket TCP (5000)
+H --> D : Điều phối nghiệp vụ
+H --> O : Quản lý phiên hoạt động
+D --> M : JDBC Connection Pool
+D --> F : Đọc / Ghi tệp nhị phân
+@enduml

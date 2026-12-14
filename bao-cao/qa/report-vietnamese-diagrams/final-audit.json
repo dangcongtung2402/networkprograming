@@ -1,0 +1,408 @@
+{
+  "pages": 54,
+  "caption_count": 51,
+  "diagram_count": 36,
+  "caption_pages": [
+    {
+      "caption": "Hình 1.1. Mô hình tham chiếu OSI gồm 7 tầng",
+      "physical_page": 12,
+      "printed_page": 3
+    },
+    {
+      "caption": "Bảng 1.1. Các tầng trong mô hình tham chiếu OSI",
+      "physical_page": 12,
+      "printed_page": 3
+    },
+    {
+      "caption": "Hình 1.2. Mô hình kiến trúc mạng TCP/IP gồm 4 tầng",
+      "physical_page": 13,
+      "printed_page": 4
+    },
+    {
+      "caption": "Bảng 1.2. Các tầng trong mô hình kiến trúc TCP/IP",
+      "physical_page": 13,
+      "printed_page": 4
+    },
+    {
+      "caption": "Hình 1.3. Ánh xạ giữa mô hình tham chiếu OSI và mô hình TCP/IP",
+      "physical_page": 14,
+      "printed_page": 5
+    },
+    {
+      "caption": "Hình 1.4. Mô hình kiến trúc Client – Server",
+      "physical_page": 15,
+      "printed_page": 6
+    },
+    {
+      "caption": "Bảng 1.3. So sánh mô hình Client – Server và Peer-to-Peer",
+      "physical_page": 15,
+      "printed_page": 6
+    },
+    {
+      "caption": "Hình 1.5. Quá trình bắt tay ba bước (Three-way Handshake) của giao thức TCP",
+      "physical_page": 18,
+      "printed_page": 9
+    },
+    {
+      "caption": "Bảng 2.1. Tổng hợp các nhóm chức năng chính của DiTuVippro",
+      "physical_page": 22,
+      "printed_page": 13
+    },
+    {
+      "caption": "Hình 2.1. Kiến trúc phân tầng và quy ước giao tiếp của DiTuVippro",
+      "physical_page": 23,
+      "printed_page": 14
+    },
+    {
+      "caption": "Hình 2.2. Trao đổi yêu cầu, phản hồi và sự kiện",
+      "physical_page": 23,
+      "printed_page": 14
+    },
+    {
+      "caption": "Bảng 2.2. Cấu trúc thông tin của bản tin trao đổi",
+      "physical_page": 24,
+      "printed_page": 15
+    },
+    {
+      "caption": "Hình 2.3. Quy trình trao đổi dữ liệu qua kết nối TCP",
+      "physical_page": 25,
+      "printed_page": 16
+    },
+    {
+      "caption": "Hình 2.4. Minh họa giao tiếp bằng các gói dữ liệu UDP",
+      "physical_page": 26,
+      "printed_page": 17
+    },
+    {
+      "caption": "Hình 2.5. Ánh xạ chức năng của DiTuVippro theo bảy tầng OSI",
+      "physical_page": 27,
+      "printed_page": 18
+    },
+    {
+      "caption": "Hình 2.6. Kiến trúc tổng thể của hệ thống",
+      "physical_page": 28,
+      "printed_page": 19
+    },
+    {
+      "caption": "Hình 2.7. Mô hình triển khai hai máy trạm và một máy chủ",
+      "physical_page": 29,
+      "printed_page": 20
+    },
+    {
+      "caption": "Hình 2.8. Hai người dùng trao đổi tin nhắn qua máy chủ",
+      "physical_page": 29,
+      "printed_page": 20
+    },
+    {
+      "caption": "Hình 2.9. Ca sử dụng tổng quát của hệ thống",
+      "physical_page": 30,
+      "printed_page": 21
+    },
+    {
+      "caption": "Hình 2.10. Ca sử dụng kết nối và quản lý phiên",
+      "physical_page": 30,
+      "printed_page": 21
+    },
+    {
+      "caption": "Hình 2.11. Ca sử dụng hồ sơ, bạn bè và bài viết",
+      "physical_page": 31,
+      "printed_page": 22
+    },
+    {
+      "caption": "Hình 2.12. Ca sử dụng hội thoại, chia sẻ tệp và gọi thoại",
+      "physical_page": 31,
+      "printed_page": 22
+    },
+    {
+      "caption": "Hình 2.13. Các bước chuẩn bị và tiếp nhận kết nối ở máy chủ",
+      "physical_page": 32,
+      "printed_page": 23
+    },
+    {
+      "caption": "Hình 2.14. Các bước kết nối và sử dụng dịch vụ ở máy trạm",
+      "physical_page": 32,
+      "printed_page": 23
+    },
+    {
+      "caption": "Hình 2.15. Mô hình xử lý nhiều phiên đồng thời",
+      "physical_page": 33,
+      "printed_page": 24
+    },
+    {
+      "caption": "Hình 2.16. Hoạt động kết nối và xác thực tài khoản",
+      "physical_page": 34,
+      "printed_page": 25
+    },
+    {
+      "caption": "Hình 2.17. Hoạt động gửi và tiếp nhận tin nhắn",
+      "physical_page": 34,
+      "printed_page": 25
+    },
+    {
+      "caption": "Hình 2.18. Trình tự xác thực và thiết lập phiên trực tuyến",
+      "physical_page": 35,
+      "printed_page": 26
+    },
+    {
+      "caption": "Hình 2.19. Trình tự gửi tin nhắn và cập nhật trạng thái đã xem",
+      "physical_page": 35,
+      "printed_page": 26
+    },
+    {
+      "caption": "Hình 2.20. Trình tự chia sẻ và tải tệp đính kèm",
+      "physical_page": 37,
+      "printed_page": 28
+    },
+    {
+      "caption": "Hình 2.21. Các nhóm thành phần trong mã nguồn",
+      "physical_page": 38,
+      "printed_page": 29
+    },
+    {
+      "caption": "Hình 2.22. Các lớp phía máy chủ và trách nhiệm xử lý",
+      "physical_page": 38,
+      "printed_page": 29
+    },
+    {
+      "caption": "Hình 2.23. Các lớp phía máy trạm và quan hệ cộng tác",
+      "physical_page": 39,
+      "printed_page": 30
+    },
+    {
+      "caption": "Hình 2.24. Quan hệ dữ liệu tài khoản, bạn bè và nội dung",
+      "physical_page": 39,
+      "printed_page": 30
+    },
+    {
+      "caption": "Bảng 2.3. Dữ liệu tài khoản, quan hệ và nội dung",
+      "physical_page": 40,
+      "printed_page": 31
+    },
+    {
+      "caption": "Hình 2.25. Quan hệ dữ liệu hội thoại, tin nhắn và tệp",
+      "physical_page": 40,
+      "printed_page": 31
+    },
+    {
+      "caption": "Bảng 2.4. Dữ liệu hội thoại và các bảng hỗ trợ",
+      "physical_page": 41,
+      "printed_page": 32
+    },
+    {
+      "caption": "Hình 2.26. Trao đổi tin nhắn qua các tầng truyền thông",
+      "physical_page": 42,
+      "printed_page": 33
+    },
+    {
+      "caption": "Hình 2.27. Đóng gói, vận chuyển và khôi phục bản tin",
+      "physical_page": 42,
+      "printed_page": 33
+    },
+    {
+      "caption": "Hình 2.28. Thiết lập và kết thúc một kết nối",
+      "physical_page": 43,
+      "printed_page": 34
+    },
+    {
+      "caption": "Hình 2.29. Chồng giao thức sử dụng trong DiTuVippro",
+      "physical_page": 43,
+      "printed_page": 34
+    },
+    {
+      "caption": "Bảng 3.1. Môi trường và công cụ cài đặt hệ thống",
+      "physical_page": 44,
+      "printed_page": 35
+    },
+    {
+      "caption": "Hình 3.1. Giao diện cấu hình kết nối và đăng nhập",
+      "physical_page": 45,
+      "printed_page": 36
+    },
+    {
+      "caption": "Hình 3.2. Giao diện quản lý hồ sơ cá nhân",
+      "physical_page": 46,
+      "printed_page": 37
+    },
+    {
+      "caption": "Hình 3.3. Giao diện tìm kiếm và quản lý bạn bè",
+      "physical_page": 46,
+      "printed_page": 37
+    },
+    {
+      "caption": "Hình 3.4. Bảng tin và các thao tác tương tác bài viết",
+      "physical_page": 47,
+      "printed_page": 38
+    },
+    {
+      "caption": "Hình 3.5. Giao diện trò chuyện và chia sẻ tệp đa phương tiện",
+      "physical_page": 48,
+      "printed_page": 39
+    },
+    {
+      "caption": "Hình 3.6. Trình tự thiết lập và trao đổi âm thanh cuộc gọi cá nhân",
+      "physical_page": 49,
+      "printed_page": 40
+    },
+    {
+      "caption": "Hình 3.7. Trình tự tham gia và trao đổi âm thanh cuộc gọi nhóm",
+      "physical_page": 50,
+      "printed_page": 41
+    },
+    {
+      "caption": "Bảng 3.2. Kết quả kiểm thử tự động của đồ án",
+      "physical_page": 51,
+      "printed_page": 42
+    },
+    {
+      "caption": "Bảng 3.3. Kịch bản kiểm thử tích hợp trên LAN",
+      "physical_page": 52,
+      "printed_page": 43
+    }
+  ],
+  "diagram_labels": [
+    {
+      "diagram": "1-01",
+      "labels": "Tầng 7  Ứng dụng / Tầng 6  Trình diễn / Tầng 5  Phiên / Tầng 4  Giao vận / Tầng 3  Mạng / Tầng 2  Liên kết dữ liệu / Tầng 1  Vật lý"
+    },
+    {
+      "diagram": "1-02",
+      "labels": "Ứng dụng / Dịch vụ và dữ liệu người dùng / Giao vận / Truyền dữ liệu giữa các tiến trình / Internet / Định địa chỉ và chuyển gói / Truy cập mạng / Truyền dữ liệu qua liên kết"
+    },
+    {
+      "diagram": "1-03",
+      "labels": "Mô hình OSI / Mô hình TCP/IP / Ứng dụng / Trình diễn / Phiên / Giao vận / Mạng / Liên kết dữ liệu / Vật lý / Ứng dụng / Giao vận / Internet / Truy cập mạng"
+    },
+    {
+      "diagram": "1-04",
+      "labels": "Máy trạm / Tương tác với người dùng / Máy chủ / Cung cấp dịch vụ / Dữ liệu dùng chung / Gửi yêu cầu / Trả kết quả / Đọc và ghi"
+    },
+    {
+      "diagram": "1-05",
+      "labels": "Máy trạm / Máy chủ / Đề nghị thiết lập kết nối / Chấp nhận và xác nhận / Xác nhận đã sẵn sàng / Hai đầu bắt đầu trao đổi dữ liệu"
+    },
+    {
+      "diagram": "2-01",
+      "labels": "Máy trạm / Máy chủ / Giao diện người dùng / Bộ phận giao tiếp mạng / Bộ phận xử lý phiên / Nghiệp vụ và lưu trữ / Quy ước bản tin chung / Ý nghĩa dữ liệu và cách phản hồi / Gửi thao tác / Xử lý yêu cầu / Trao đổi qua mạng / Sử dụng / Sử dụng"
+    },
+    {
+      "diagram": "2-02",
+      "labels": "Máy trạm / Máy chủ / Giao diện / Yêu cầu xem bảng tin / Yêu cầu lấy số chưa đọc / Kết quả xem bảng tin / Hiển thị bài viết / Thông báo có hoạt động mới / Cập nhật thông báo / Kết quả lấy số chưa đọc / Cập nhật số lượng"
+    },
+    {
+      "diagram": "2-03",
+      "labels": "Máy trạm / Máy chủ / Đề nghị kết nối / Chấp nhận kết nối / Gửi một bản tin đầy đủ / Đọc và kiểm tra nội dung / Trả kết quả xử lý / Cập nhật thao tác đang chờ"
+    },
+    {
+      "diagram": "2-04",
+      "labels": "Bên gửi / Bên nhận / Gửi gói dữ liệu thứ nhất / Gói dữ liệu có thể bị mất / Gửi gói dữ liệu tiếp theo / Đọc từng gói nhận được / Ứng dụng tự xử lý yêu cầu về độ tin cậy"
+    },
+    {
+      "diagram": "2-05",
+      "labels": "Ứng dụng / Gửi tin nhắn trong hội thoại / Trình diễn / Biểu diễn và mã hóa dữ liệu / Phiên / Duy trì người dùng đã đăng nhập / Giao vận / Truyền luồng dữ liệu có thứ tự / Mạng / Chuyển gói tới địa chỉ máy chủ / Liên kết dữ liệu / Truyền khung qua mạng cục bộ / Vật lý / Mang tín hiệu trên môi trường truyền"
+    },
+    {
+      "diagram": "2-06",
+      "labels": "Máy chủ / Tiếp nhận và quản lý kết nối / Xác thực và xử lý nghiệp vụ / Máy trạm A / Máy trạm B / Cơ sở dữ liệu / Kho ảnh và tệp / Gửi và nhận dữ liệu / Gửi và nhận dữ liệu / Đọc và ghi / Lưu và tải"
+    },
+    {
+      "diagram": "2-07",
+      "labels": "Máy B / Ứng dụng người dùng / Máy C / Ứng dụng người dùng / Máy A / Chương trình máy chủ / Cơ sở dữ liệu / Kho tệp / Kết nối trong LAN / Kết nối trong LAN"
+    },
+    {
+      "diagram": "2-08",
+      "labels": "Người gửi / Máy chủ / Người nhận / Gửi tin nhắn / Lưu vào lịch sử / Xác nhận đã lưu / Báo có tin mới khi trực tuyến / Yêu cầu xem hội thoại / Trả lịch sử tin nhắn"
+    },
+    {
+      "diagram": "2-09",
+      "labels": "Hệ thống DiTuVippro / Đăng ký và đăng nhập / Hồ sơ và bạn bè / Bài viết và tương tác / Nhắn tin và gửi tệp / Gọi thoại / Xem thông báo / Xóa thành viên nhóm / Khách / Thành viên / Chủ nhóm"
+    },
+    {
+      "diagram": "2-10",
+      "labels": "Kết nối và phiên / Kiểm tra máy chủ / Tạo tài khoản / Đăng nhập / Đồng bộ dữ liệu cá nhân / Đăng xuất / Khách / Thành viên"
+    },
+    {
+      "diagram": "2-11",
+      "labels": "Hồ sơ, bạn bè và bài viết / Cập nhật hồ sơ / Tìm bạn và gửi lời mời / Xử lý lời mời kết bạn / Đăng bài kèm ảnh / Thích và bình luận / Thành viên"
+    },
+    {
+      "diagram": "2-12",
+      "labels": "Hội thoại và liên lạc / Nhắn tin và đọc lịch sử / Chia sẻ tệp và tin thoại / Tạo hội thoại nhóm / Gọi thoại cá nhân hoặc nhóm / Xóa thành viên / Thành viên / Chủ nhóm"
+    },
+    {
+      "diagram": "2-13",
+      "labels": "Đọc thông tin cấu hình / Chuẩn bị cơ sở dữ liệu / Mở cổng tiếp nhận / Chuẩn bị nhóm xử lý kết nối / Chờ và tiếp nhận máy trạm / Tiếp tục tiếp nhận máy khác / trong khi các phiên đang làm việc / Giao phiên cho bộ phận xử lý"
+    },
+    {
+      "diagram": "2-14",
+      "labels": "Nhập địa chỉ máy chủ / Đề nghị thiết lập kết nối / Kết nối thành công? / Có / Không / Chuẩn bị gửi và nhận bản tin / Mở màn hình đăng nhập / Trao đổi dữ liệu theo thao tác / Giải phóng kết nối khi kết thúc / Hiển thị lỗi kết nối"
+    },
+    {
+      "diagram": "2-15",
+      "labels": "Nhóm xử lý đồng thời / Xử lý phiên A / Xử lý phiên B / Xử lý phiên C / Máy trạm A / Máy trạm B / Máy trạm C / Bộ phận tiếp nhận kết nối / Danh sách người dùng trực tuyến / Đăng ký phiên"
+    },
+    {
+      "diagram": "2-16",
+      "labels": "Nhập địa chỉ và tài khoản / Kết nối tới máy chủ / Kết nối được? / Có / Không / Gửi thông tin đăng nhập / Tài khoản hợp lệ? / Có / Không / Ghi nhận phiên trực tuyến / Mở màn hình chính / Báo thông tin đăng nhập sai / Báo không kết nối được"
+    },
+    {
+      "diagram": "2-17",
+      "labels": "Chọn hội thoại và soạn tin / Gửi yêu cầu tới máy chủ / Được phép gửi? / Có / Không / Lưu vào lịch sử hội thoại / Trả kết quả cho người gửi / Người nhận trực tuyến? / Có / Không / Gửi thông báo tin mới / Cho phép đọc lại khi đăng nhập / Trả lý do từ chối"
+    },
+    {
+      "diagram": "2-18",
+      "labels": "Máy trạm / Xác thực / trên máy chủ / Tài khoản / Gửi thông tin đăng nhập / Tra cứu tài khoản / Trả dữ liệu đối chiếu / Kiểm tra mật khẩu / Ghi nhận phiên hợp lệ / Xác nhận đăng nhập thành công / Nếu xác thực sai, trả lý do thất bại"
+    },
+    {
+      "diagram": "2-19",
+      "labels": "Người gửi / Máy chủ / Người nhận / Gửi nội dung tin nhắn / Kiểm tra và lưu lịch sử / Xác nhận đã lưu / Báo có tin mới khi trực tuyến / Xác nhận đã mở hội thoại / Cập nhật mốc đọc / Thông báo người nhận đã xem"
+    },
+    {
+      "diagram": "2-20",
+      "labels": "Người gửi / Máy chủ / Kho dữ liệu / Người nhận / Gửi tin kèm dữ liệu tệp / Lưu tệp và tin nhắn / Mã tệp đã lưu / Xác nhận gửi thành công / Báo có tin và tệp đính kèm / Yêu cầu tải tệp / Đọc tệp tương ứng / Trả nội dung tệp"
+    },
+    {
+      "diagram": "2-21",
+      "labels": "Phía máy trạm / Phía máy chủ / Giao diện và điều khiển / Giao tiếp mạng / Xử lý kết nối và phiên / Nghiệp vụ ứng dụng / Truy xuất dữ liệu / Giao thức dùng chung / Quy ước bản tin và kiểu dữ liệu / Trao đổi bản tin"
+    },
+    {
+      "diagram": "2-22",
+      "labels": "Quản lý máy chủ / Khởi động dịch vụ / Tiếp nhận kết nối / Xử lý phiên / Nhận bản tin / Kiểm tra người dùng / Trả kết quả / Quản lý trực tuyến / Tìm phiên người nhận / Gửi sự kiện / Nghiệp vụ / Xác thực và hội thoại / Bài viết và tệp / Truy xuất dữ liệu / Đọc và ghi dữ liệu / Tạo phiên / Gửi sự kiện / Chuyển yêu cầu / Lưu và truy vấn"
+    },
+    {
+      "diagram": "2-23",
+      "labels": "Điều khiển giao diện / Nhận thao tác người dùng / Cập nhật màn hình / Giao tiếp mạng / Gửi yêu cầu / Ghép phản hồi / Phân phối sự kiện / Chuyển thay đổi tới màn hình / Thông tin phiên / Tài khoản đang đăng nhập / Trạng thái kết nối / Bản tin / Loại và mã yêu cầu / Nội dung và kết quả / Gửi thao tác / Nhận thay đổi / Cập nhật / Duy trì phiên / Đọc và tạo"
+    },
+    {
+      "diagram": "2-24",
+      "labels": "Người dùng / Mã người dùng / Tên đăng nhập / Họ tên / Lời mời kết bạn / Người gửi / Người nhận / Trạng thái / Quan hệ bạn bè / Hai người dùng / Thời điểm kết bạn / Bài viết / Tác giả / Nội dung / Ảnh đính kèm / Lượt thích / Bài được thích / Người thực hiện / Bình luận / Bài được bình luận / Người viết và nội dung / Gửi hoặc nhận / Thiết lập / Đăng / Nhận / Có / Thực hiện / Viết"
+    },
+    {
+      "diagram": "2-25",
+      "labels": "Người dùng / Mã người dùng / Hội thoại / Mã hội thoại / Loại và tên / Thành viên / Hội thoại tham gia / Người dùng và vai trò / Tin nhắn / Hội thoại và người gửi / Nội dung và tệp / Tệp đính kèm / Mã tệp / Vị trí và kích cỡ / Mốc đọc / Người dùng và hội thoại / Tin cuối đã đọc / Tham gia / Gồm / Lưu / Gửi / Đính kèm / Tải lên / Theo dõi / Đánh dấu"
+    },
+    {
+      "diagram": "2-26",
+      "labels": "Máy trạm gửi / Máy chủ / Máy trạm nhận / Tầng ứng dụng tạo yêu cầu / Các tầng dưới truyền dữ liệu / Chuyển yêu cầu gửi tin / Đọc, kiểm tra và lưu / Chuyển sự kiện tin mới / Các tầng dưới nhận dữ liệu / Tầng ứng dụng hiển thị tin"
+    },
+    {
+      "diagram": "2-27",
+      "labels": "Nội dung ứng dụng / Tin nhắn và người nhận / Biểu diễn bản tin / Mã hóa và đặt dấu kết thúc / Truyền qua mạng / Chia đoạn, đóng gói và chuyển đi / Khôi phục tại máy chủ / Tái hợp luồng và đọc bản tin / Xử lý nghiệp vụ / Kiểm tra quyền và lưu nội dung"
+    },
+    {
+      "diagram": "2-28",
+      "labels": "Máy trạm / Máy chủ / Thiết lập / Đề nghị mở kết nối / Đồng ý và xác nhận / Xác nhận sẵn sàng / Đăng nhập và sử dụng dịch vụ / Trả kết quả và sự kiện / Kết thúc bình thường / Đăng xuất và đóng chiều gửi / Xác nhận kết thúc / Đóng chiều gửi còn lại / Xác nhận đã hoàn tất"
+    },
+    {
+      "diagram": "2-29",
+      "labels": "Ứng dụng / Nghiệp vụ và quy ước bản tin / Giao vận / Kết nối TCP giữa hai tiến trình / Internet / Địa chỉ và đường đi của gói / Truy cập mạng / Truyền dữ liệu qua LAN"
+    },
+    {
+      "diagram": "3-06",
+      "labels": "Người gọi / Máy chủ / Người nhận / Đề nghị gọi thoại / Báo có cuộc gọi đến / Chấp nhận cuộc gọi / Xác nhận đã kết nối / Trong thời gian gọi / Gửi khung âm thanh / Chuyển âm thanh tới người nghe / Gửi âm thanh chiều ngược lại / Chuyển âm thanh tới người gọi / Kết thúc cuộc gọi / Thông báo kết thúc"
+    },
+    {
+      "diagram": "3-07",
+      "labels": "Người tạo / Máy chủ / Thành viên / Bắt đầu cuộc gọi nhóm / Mời tham gia / Chấp nhận tham gia / Cập nhật người trong cuộc gọi / Trao đổi âm thanh / Gửi âm thanh / Chuyển khung của người nói / Trộn âm từ các thành viên / Gửi âm thanh chiều ngược lại / Chuyển khung tới người nghe / Rời cuộc gọi / Cập nhật trạng thái mới"
+    }
+  ]
+}

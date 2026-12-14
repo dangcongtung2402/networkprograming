@@ -1,0 +1,68 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 15
+skinparam componentStyle rectangle
+skinparam rectangle {
+  BackgroundColor white
+  BorderColor black
+  FontColor black
+  RoundCorner 8
+}
+skinparam database {
+  BackgroundColor white
+  BorderColor black
+  FontColor black
+}
+skinparam cloud {
+  BackgroundColor white
+  BorderColor black
+  FontColor black
+}
+skinparam ArrowColor black
+rectangle "MÁY TRẠM A - JAVAFX CLIENT" as CA {
+  rectangle "JavaFX UI\nFXML + Controller" as UIA
+  rectangle "Packet + Gson\nJSON UTF-8" as PA
+  rectangle "BufferedReader / BufferedWriter\nClient Socket" as SA
+  UIA --> PA : thao tác / cập nhật
+  PA --> SA : write / readLine
+}
+
+rectangle "MÁY TRẠM B..N - JAVAFX CLIENT" as CB {
+  rectangle "JavaFX UI\nFXML + Controller" as UIB
+  rectangle "Packet + Gson\nJSON UTF-8" as PB
+  rectangle "BufferedReader / BufferedWriter\nClient Socket" as SB
+  UIB --> PB : thao tác / cập nhật
+  PB --> SB : write / readLine
+}
+
+CA -[hidden]right- CB
+
+cloud "LAN / INTERNET\nTCP/IP - PORT 5000\nPacket JSON + Base64" as NET
+
+rectangle "MÁY CHỦ JAVA TCP" as SV {
+  rectangle "ServerSocket :5000\naccept()" as SS
+  rectangle "ExecutorService\nThread pool tối đa 100" as POOL
+  rectangle "ClientHandler\n1 socket / 1 phiên" as HANDLER
+  rectangle "Auth / Post / Friend / Chat / Call Service" as SERVICE
+  SS -right-> POOL : socket đã kết nối
+  POOL -right-> HANDLER : giao worker
+  HANDLER -right-> SERVICE : phân phối PacketType
+}
+
+database "MySQL :3306\ndituvippro" as DB
+folder "File System\nserver-data/posts\nserver-data/chat" as FS
+
+SA <--> NET : request / response / event
+SB <--> NET : request / response / event
+NET <--> SS : TCP hai chiều
+SERVICE <--> DB : JDBC / HikariCP
+SERVICE <--> FS : byte ảnh và tệp
+DB -[hidden]right- FS
+
+note bottom of NET
+Client không kết nối trực tiếp với Client khác.
+Mọi dữ liệu được điều phối qua Server trung tâm.
+end note
+@enduml

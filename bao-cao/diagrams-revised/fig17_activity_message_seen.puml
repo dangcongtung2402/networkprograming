@@ -1,0 +1,47 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 18
+skinparam dpi 160
+skinparam shadowing false
+skinparam monochrome true
+skinparam ArrowColor black
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor black
+skinparam ParticipantBackgroundColor white
+skinparam ParticipantBorderColor black
+skinparam ActivityBackgroundColor white
+skinparam ActivityBorderColor black
+skinparam StateBackgroundColor white
+skinparam StateBorderColor black
+skinparam RectangleBackgroundColor white
+skinparam RectangleBorderColor black
+skinparam ComponentBackgroundColor white
+skinparam ComponentBorderColor black
+skinparam DatabaseBackgroundColor white
+skinparam DatabaseBorderColor black
+hide footbox
+start
+partition "Client A" {
+  :Soạn và gửi tin nhắn;
+}
+partition "Server" {
+  :Kiểm tra phiên và quyền tham gia hội thoại;
+  :Lưu tin nhắn;
+  :Xác nhận cho Client A;
+  if (Client B đang trực tuyến?) then (Có)
+    :Chuyển tin nhắn mới tới Client B;
+  else (Không)
+    :Giữ tin nhắn để đồng bộ khi kết nối lại;
+  endif
+}
+partition "Client B" {
+  :Hiển thị tin nhắn;
+  :Gửi xác nhận đã xem;
+}
+partition "Server" {
+  :Lưu trạng thái đã xem;
+  :Thông báo trạng thái cho Client A;
+}
+stop
+@enduml

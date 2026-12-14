@@ -1,0 +1,57 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 15
+skinparam rectangle {
+  BackgroundColor white
+  BorderColor black
+  FontColor black
+  RoundCorner 8
+}
+skinparam ArrowColor black
+
+rectangle "TIẾN TRÌNH CLIENT" as CLIENT {
+  rectangle "1. Tạo Socket" as C1
+  rectangle "2. connect(serverIP, 5000)\nTCP: SYN -> SYN-ACK -> ACK" as C2
+  rectangle "3. Controller tạo Packet\nGson -> JSON UTF-8\nwrite + newLine + flush" as C3
+  rectangle "4. readLine -> Packet\nrequestId đang chờ: hoàn tất Future\nkhông có: xử lý sự kiện đẩy" as C4
+  rectangle "5. Đăng xuất hoặc mất kết nối\nđóng reader, writer, socket" as C5
+  C1 -down-> C2
+  C2 -down-> C3
+  C3 -down-> C4
+  C4 -down-> C3 : tiếp tục phiên
+  C4 -down-> C5 : kết thúc
+}
+
+rectangle "TIẾN TRÌNH SERVER" as SERVER {
+  rectangle "1. Đọc server.properties\nTạo ServerSocket(5000)\nTạo thread pool" as S1
+  rectangle "2. bind / listen / accept()\nNhận socket đã kết nối" as S2
+  rectangle "3. ExecutorService chạy ClientHandler\n1 socket tương ứng 1 phiên" as S3
+  rectangle "4. readLine -> Gson -> Packet\nKiểm tra phiên và PacketType\nService / DAO / FileService xử lý" as S4
+  rectangle "5. Gửi response cùng requestId\nhoặc event/broadcast tới socket đích" as S5
+  rectangle "6. Hủy đăng ký user online\nđóng socket phiên; tiếp tục accept" as S6
+  S1 -down-> S2
+  S2 -down-> S3
+  S3 -down-> S4
+  S4 -down-> S5
+  S5 -down-> S4 : yêu cầu tiếp theo
+  S5 -down-> S6 : kết thúc phiên
+  S6 -up-> S2 : chờ client khác
+}
+
+CLIENT -[hidden]right- SERVER
+C2 -right-> S2 : kết nối TCP được thiết lập
+C3 -right-> S4 : Packet yêu cầu {type, requestId, data}
+S5 -left-> C4 : phản hồi / sự kiện chủ động
+C5 -right-> S6 : FIN hoặc readLine trả null
+
+note bottom of CLIENT
+Client chỉ làm việc với Socket và Packet;
+không truy cập trực tiếp MySQL hay server-data.
+end note
+note bottom of SERVER
+ServerSocket tiếp tục lắng nghe;
+mỗi kết nối được tách sang ClientHandler.
+end note
+@enduml

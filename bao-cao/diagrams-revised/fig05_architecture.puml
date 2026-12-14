@@ -1,0 +1,52 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 18
+skinparam dpi 160
+skinparam shadowing false
+skinparam monochrome true
+skinparam ArrowColor black
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor black
+skinparam ParticipantBackgroundColor white
+skinparam ParticipantBorderColor black
+skinparam ActivityBackgroundColor white
+skinparam ActivityBorderColor black
+skinparam StateBackgroundColor white
+skinparam StateBorderColor black
+skinparam RectangleBackgroundColor white
+skinparam RectangleBorderColor black
+skinparam ComponentBackgroundColor white
+skinparam ComponentBorderColor black
+skinparam DatabaseBackgroundColor white
+skinparam DatabaseBorderColor black
+hide footbox
+left to right direction
+package "Nhiều máy trạm" {
+  rectangle "Client A\nTạo yêu cầu và nhận kết quả" as CA
+  rectangle "Client B\nTạo yêu cầu và nhận sự kiện" as CB
+  rectangle "Client C\nNhắn tin và gọi thoại" as CC
+  rectangle "Các Client khác" as CN
+}
+cloud "Mạng LAN hoặc Internet\nKết nối TCP hai chiều" as NET
+package "Máy chủ" {
+  rectangle "Bộ phận tiếp nhận kết nối" as LISTEN
+  rectangle "Nhóm luồng xử lý riêng\ncho từng Client" as WORKERS
+  rectangle "Xác thực và xử lý nghiệp vụ" as SERVICE
+  rectangle "Quản lý phiên trực tuyến\nvà chuyển sự kiện" as ONLINE
+}
+database "Cơ sở dữ liệu MySQL" as DB
+folder "Kho ảnh, tệp và âm thanh" as FILES
+
+CA --> NET
+CB --> NET
+CC --> NET
+CN --> NET
+NET --> LISTEN : Yêu cầu và phản hồi
+LISTEN --> WORKERS : Giao kết nối
+WORKERS --> SERVICE : Chuyển bản tin
+SERVICE --> DB : Đọc và ghi dữ liệu
+SERVICE --> FILES : Lưu và tải tệp
+SERVICE --> ONLINE : Phát sự kiện
+ONLINE --> NET : Chuyển đến Client đích
+@enduml

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.*?>
+<?import com.dituvippro.component.AvatarView?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+<ScrollPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.dituvippro.controller.SettingsController" fitToWidth="true">
+ <VBox alignment="TOP_CENTER" styleClass="feed">
+  <VBox maxWidth="680" spacing="16">
+   <Label text="Cài đặt" styleClass="page-title"/>
+   <VBox spacing="12" styleClass="surface">
+    <Label text="Tài khoản" styleClass="section"/>
+    <Label fx:id="account" styleClass="meta"/>
+    <FlowPane hgap="8" vgap="8">
+     <Button text="Đổi mật khẩu" onAction="#password"/>
+     <Button text="Quên phiên đã lưu" onAction="#revoke"/>
+     <Button text="Đăng xuất" onAction="#signOut"/>
+    </FlowPane>
+   </VBox>
+   <VBox spacing="16" styleClass="surface">
+    <CheckBox fx:id="privacy" text="Tài khoản riêng tư" disable="true" onAction="#privacy"/>
+    <Label text="Chỉ người đã được duyệt mới xem được bài của bạn. Người đang theo dõi vẫn được giữ lại." wrapText="true" styleClass="meta"/>
+    <Button text="Duyệt yêu cầu theo dõi" onAction="#requests"/>
+   </VBox>
+   <VBox spacing="16" styleClass="surface">
+    <Label text="Âm thanh" styleClass="section"/>
+    <Label text="Micro ghi âm và gọi điện"/>
+    <ComboBox fx:id="microphone" accessibleText="Micro" maxWidth="Infinity" promptText="Đang tìm micro…" disable="true"/>
+    <Label text="Loa phát tin nhắn thoại và cuộc gọi"/>
+    <ComboBox fx:id="speaker" accessibleText="Loa" maxWidth="Infinity" promptText="Đang tìm loa…" disable="true"/>
+    <Label text="Áp dụng cho lần ghi âm, phát tin nhắn hoặc cuộc gọi tiếp theo." styleClass="meta" wrapText="true"/>
+   </VBox>
+   <VBox spacing="16" styleClass="surface">
+    <Label text="Giao diện" styleClass="section"/>
+    <CheckBox fx:id="night" text="Chế độ tối" onAction="#theme"/>
+    <Button text="Xóa bộ nhớ đệm tệp và ảnh" onAction="#onClearCache"/>
+   </VBox>
+   <VBox spacing="16" styleClass="surface">
+    <Label text="Kết nối máy chủ" styleClass="section"/>
+    <HBox spacing="8"><FontIcon iconLiteral="fth-server:18"/><Label fx:id="serverHostLabel"/><Label fx:id="serverPortLabel" styleClass="meta"/></HBox>
+    <Label fx:id="clientStatusLabel"/>
+    <HBox spacing="12"><Button fx:id="check" text="Kiểm tra kết nối" onAction="#ping" styleClass="soft"/><Button text="Đổi máy chủ" onAction="#change"/></HBox>
+   </VBox>
+  </VBox>
+ </VBox>
+</ScrollPane>

@@ -1,0 +1,27 @@
+@startuml
+!pragma layout smetana
+skinparam dpi 200
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam sequenceMessageAlign center
+hide footbox
+
+participant "Client B\n(Giao diện)" as C
+participant "ClientHandler\n(Máy chủ)" as H
+participant "PostService" as S
+participant "FileService" as F
+
+C -> H : Gửi yêu cầu GET_FEED
+H --> C : Trả danh sách bài viết (metadata không kèm ảnh)
+C -> H : Gửi yêu cầu GET_POST_IMAGE (postId)
+H -> S : Kiểm tra quyền xem bài viết từ phiên Client B
+alt Bài viết hợp lệ và có ảnh
+    H -> F : Xác định đường dẫn file, nạp mảng byte
+    F --> H : Trả về dữ liệu byte ảnh gốc
+    H --> C : Phản hồi PostImageResponse(Base64)
+else Bài viết không tồn tại hoặc bị ẩn
+    H --> C : Phản hồi success = false (Kèm thông báo lỗi)
+end
+@enduml

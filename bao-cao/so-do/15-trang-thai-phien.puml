@@ -1,0 +1,23 @@
+@startuml
+!pragma layout smetana
+skinparam dpi 200
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam roundcorner 8
+
+title Biểu đồ Trạng thái Phiên Kết nối TCP tại Máy chủ
+
+state "ĐÃ KẾT NỐI - CHƯA XÁC THỰC\n(Guest Session: Socket đã accept)" as Guest
+state "ĐÃ XÁC THỰC PHIÊN\n(Authenticated: Gắn userId & quyền)" as Auth
+state "ĐÃ ĐÓNG VÀ GIẢI PHÓNG\n(Closed: Socket close & dọn Map)" as Closed
+
+[*] --> Guest : ServerSocket chấp nhận kết nối (accept)
+Guest --> Guest : LOGIN_FAILED / Yêu cầu sai cú pháp
+Guest --> Guest : REGISTER thành công / Chờ đăng nhập
+Guest --> Auth : LOGIN_SUCCESS
+Auth --> Guest : LOGOUT (Đăng xuất khỏi tài khoản)
+Guest --> Closed : EOF null / SocketException / Đóng socket
+Auth --> Closed : EOF null / SocketException / Đóng socket
+Closed --> [*]
+@enduml

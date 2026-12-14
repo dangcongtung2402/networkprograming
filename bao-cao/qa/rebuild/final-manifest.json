@@ -1,0 +1,224 @@
+[
+  {
+    "type": "image",
+    "caption": "Hình 1.1. Vị trí của Socket trong mô hình TCP/IP, trích từ Giáo trình Lập trình mạng",
+    "next": "Hình minh họa cho thấy chương trình không thao tác trực tiếp với Ethernet hay IP. Mã Java làm việc với Socket; hệ điều hành và bộ giao thức TCP/IP đảm nhiệm các tầng truyền thông phía dưới.",
+    "path": "E:\\LTMDITU\\bao-cao\\assets\\mo-hinh-socket-tcp-ip.png"
+  },
+  {
+    "type": "image",
+    "caption": "Hình 1.2. Kênh kết nối giữa Client và Server qua hai Socket, trích từ Giáo trình Lập trình mạng",
+    "next": "Nguyên lý hoạt động",
+    "path": "E:\\LTMDITU\\bao-cao\\assets\\mo-hinh-client-server-socket.png"
+  },
+  {
+    "type": "image",
+    "caption": "Hình 1.3. Bắt tay TCP và trao đổi PING/PONG trong DiTuVippro",
+    "next": "Ba bản tin đầu thuộc cơ chế thiết lập kết nối của TCP. PING và PONG là bản tin tầng ứng dụng, dùng để xác nhận tiến trình server đã nhận và xử lý yêu cầu chứ không chỉ xác nhận cổng có thể truy cập.",
+    "path": "E:\\LTMDITU\\bao-cao\\so-do\\01-ket-noi.png"
+  },
+  {
+    "type": "image",
+    "caption": "Hình 1.4. Phân ranh giới bản tin JSON trên luồng byte TCP",
+    "next": "Dấu xuống dòng trong nội dung do Gson chuyển thành ký tự thoát; dấu xuống dòng mà writer.newLine ghi sau đối tượng mới là ranh giới bản tin. Cả client và server phải tuân thủ cùng một quy ước.",
+    "path": "E:\\LTMDITU\\bao-cao\\so-do\\tcp-stream-framing.png"
+  },
+  {
+    "type": "image",
+    "caption": "Hình 1.5. Ghép phản hồi theo requestId trên một kết nối",
+    "next": "Thiết kế này ngăn phản hồi của thao tác đăng bài bị nhầm với thông báo tin nhắn đến trong cùng thời điểm.",
+    "path": "E:\\LTMDITU\\bao-cao\\so-do\\02-dieu-phoi.png"
+  },
+  {
+    "type": "table",
+    "caption": "Bảng 2.1. Chức năng và cơ chế lập trình mạng được sử dụng",
+    "next": "Lời mời kết bạn, quan hệ bạn bè và tư cách thành viên hội thoại là ba dữ liệu khác nhau. Chỉ sau khi lời mời được chấp nhận, bài đăng của người gửi mới thuộc phạm vi bảng tin bạn bè của người nhận."
+  },
+  {
+    "type": "table",
+    "caption": "Bảng 2.2. Ràng buộc và cách đối chiếu",
+    "next": "Nếu người gửi chưa nhận được phản hồi trước lúc mất kết nối, họ cần kiểm tra lịch sử sau khi đăng nhập lại. Có thể máy chủ đã ghi tin trước thời điểm socket bị đóng. Gửi lại ngay có thể tạo thêm một bản ghi."
+  },
+  {
+    "type": "image",
+    "caption": "Hình 2.1. Mô hình Client-Server dạng hình sao và tương tác giữa ba máy",
+    "next": "Khi B gửi tin cho C, dữ liệu đi qua máy A hai lần. Lượt đầu, A tiếp nhận và lưu yêu cầu của B. Lượt sau, A dùng mã tài khoản C để tìm socket đích rồi chuyển sự kiện. B và C không phải trao đổi địa chỉ IP với nhau.",
+    "path": "E:\\LTMDITU\\bao-cao\\so-do\\03-kien-truc.png"
+  },
+  {
+    "type": "image",
+    "caption": "Hình 2.2. Mô hình server đa luồng, trích từ Giáo trình Lập trình mạng",
+    "next": "ServerManager dùng nhóm luồng cố định. Vòng accept chỉ tiếp nhận kết nối và giao ClientHandler cho ExecutorService; mỗi handler đọc các gói của một socket. OnlineUserManager dùng ConcurrentHashMap để định tuyến sự kiện tới userId đang trực tuyến.",
+    "path": "E:\\LTMDITU\\bao-cao\\assets\\mo-hinh-server-da-luong.png"
+  },
+  {
+    "type": "image",
+    "caption": "Hình 2.3. Mô hình kiến trúc mạng tổng quát của DiTuVippro",
+    "next": "ServerSocket lắng nghe mặc định tại cổng 5000. Sau accept, ServerManager giao socket cho một ClientHandler trong ExecutorService; handler xác thực phiên, phân phối mã lệnh tới lớp dịch vụ và truy cập MySQL hoặc thư mục server-data. Các client không kết nối trực tiếp với nhau và không truy cập trực tiếp cơ sở dữ liệu.",
+    "path": "E:\\LTMDITU\\bao-cao\\so-do\\19-kien-truc-mang-tong-quat.png"
+  },
+  {
+    "type": "image",
+    "caption": "Hình 2.4. Mô hình hoạt động tổng quát của Client và Server qua TCP Socket",
+    "next": "Sau khi kết nối, hai phía lặp thao tác đọc và ghi trên cùng một kênh hai chiều. Server không tạo một ServerSocket cho từng client; nó giữ một ServerSocket lắng nghe và tạo một socket đã kết nối cho mỗi lần accept. Khi readLine trả về null, xảy ra lỗi hoặc người dùng đăng xuất, hai bên giải phóng luồng và đóng socket.",
+    "path": "E:\\LTMDITU\\bao-cao\\so-do\\20-vong-doi-tcp-client-server.png"
+  },
+  {
+    "type": "image",
+    "caption": "Hình 2.5. Điều phối phản hồi và sự kiện chủ động trên một kết nối TCP",
+    "next": "Cách điều phối này cho phép server phát dữ liệu thời gian thực mà client không phải liên tục hỏi lại, đồng thời vẫn giữ được quan hệ giữa từng yêu cầu và kết quả của nó.",
+    "path": "E:\\LTMDITU\\bao-cao\\so-do\\02-dieu-phoi.png"
+  },
+  {
+    "type": "table",
+    "caption": "Bảng 2.3. Nhóm lệnh yêu cầu-phản hồi chính",
+    "next": "Các mã lệnh trong bảng được lấy trực tiếp từ PacketType và nhánh xử lý của ClientHandler. Phản hồi giữ nguyên requestId để NetworkClient hoàn tất đúng yêu cầu đang chờ."
+  },
+  {
+    "type": "table",
+    "caption": "Bảng 2.4. Nhóm lệnh tương tác thời gian thực và đa phương tiện",
+    "next": "Nhóm lệnh này có thể tạo thêm sự kiện do server chủ động gửi xuống socket khác. Gói sự kiện không khớp requestId đang chờ được chuyển tới ClientEventDispatcher."
+  },
+  {
+    "type": "image",
+    "caption": "Hình 2.6. Phân ranh giới Packet JSON trên luồng TCP",
+    "next": "Quy ước xuống dòng phải được áp dụng nhất quán ở cả hai phía. Nội dung văn bản có xuống dòng được Gson chuyển thành ký tự thoát nên không làm tách nhầm Packet.",
+    "path": "E:\\LTMDITU\\bao-cao\\so-do\\tcp-stream-framing.png"
+  },
+  {
+    "type": "image",
+    "caption": "Hình 2.7. Biểu đồ hoạt động đăng bài có ảnh",
+    "next": "Server giải mã ảnh, sinh tên tệp riêng và ghi vào server-data/posts. Tiếp theo, server lưu bài cùng đường dẫn ảnh và trả về bản ghi mới. Nếu bước tạo bài thất bại sau khi ghi tệp, tệp có thể còn trên đĩa mà chưa thuộc về bài nào.",
+    "path": "E:\\LTMDITU\\bao-cao\\so-do\\06-dang-anh.png"
+  },
+  {
+    "type": "image",
+    "caption": "Hình 2.8. Biểu đồ hoạt động xóa thành viên",
+    "next": "Yêu cầu bị từ chối nếu hội thoại không phải nhóm, người thao tác không giữ vai trò OWNER, hoặc thành viên đích đã rời nhóm. Chủ nhóm cũng không thể tự xóa mình bằng thao tác này. Chỉ nhánh hợp lệ mới dẫn đến thay đổi danh sách thành viên.",
+    "path": "E:\\LTMDITU\\bao-cao\\so-do\\09-nhom.png"
+  },
+  {
+    "type": "image",
+    "caption": "Hình 2.9. Biểu đồ hoạt động khi luồng đọc kết thúc",
+    "next": "Khối finally thực hiện dọn trạng thái và thông báo mất kết nối. Các yêu cầu còn chờ phản hồi được hoàn tất bằng ngoại lệ để giao diện có thể kết thúc trạng thái chờ. Máy chủ cũng dọn ClientHandler khi vòng đọc của phiên kết thúc.",
+    "path": "E:\\LTMDITU\\bao-cao\\so-do\\13-mat-ket-noi.png"
+  },
+  {
+    "type": "image",
+    "caption": "Hình 2.10. Biểu đồ trình tự đăng nhập",
+    "next": "Ở nhánh thành công, AuthService trả về thông tin tài khoản. ClientHandler đặt authenticatedUserId, đăng ký phiên trực tuyến rồi gửi LOGIN_SUCCESS. Nhánh sai mật khẩu trả LOGIN_FAILED với cùng requestId để màn hình đăng nhập hiển thị lỗi cho đúng thao tác.",
+    "path": "E:\\LTMDITU\\bao-cao\\so-do\\05-dang-nhap.png"
+  },
+  {
+    "type": "image",
+    "caption": "Hình 2.11. Biểu đồ trình tự kết bạn giữa hai tài khoản",
+    "next": "Sau khi lưu lời mời, máy chủ có thể chuyển FRIEND_REQUEST_RECEIVED tới C. Khi C chấp nhận, B nhận FRIEND_ACCEPTED nếu còn trực tuyến. Tài khoản vắng mặt vẫn có thể tải lại danh sách lời mời hoặc danh sách bạn trong phiên sau.",
+    "path": "E:\\LTMDITU\\bao-cao\\so-do\\14-ban-be.png"
+  },
+  {
+    "type": "image",
+    "caption": "Hình 2.12. Biểu đồ trình tự tải ảnh theo mã bài viết",
+    "next": "Khi client gửi GET_POST_IMAGE, server kiểm tra quyền xem bài và đường dẫn nằm trong thư mục ảnh. Phản hồi thành công chứa base64Data và mimeType. Nếu bài nằm ngoài phạm vi được xem hoặc không có ảnh, client nhận phản hồi lỗi.",
+    "path": "E:\\LTMDITU\\bao-cao\\so-do\\07-xem-anh.png"
+  },
+  {
+    "type": "image",
+    "caption": "Hình 2.13. Biểu đồ trình tự gửi tin và xác nhận đã xem",
+    "next": "SEND_MESSAGE trả bản ghi cho người gửi. NEW_MESSAGE mang cùng mã tin tới các thành viên khác đang trực tuyến. Khi người nhận mở hội thoại, MESSAGE_SEEN cập nhật mốc đọc tại server và kích hoạt thông báo đã xem trên máy gửi.",
+    "path": "E:\\LTMDITU\\bao-cao\\so-do\\08-chat.png"
+  },
+  {
+    "type": "image",
+    "caption": "Hình 2.14. Biểu đồ trình tự cuộc gọi thoại trực tiếp",
+    "next": "AudioCallEngine thu PCM mono 16 kHz, 16 bit. Một giây âm thanh thô chiếm 32.000 byte, nên khung 3.200 byte tương ứng 100 ms âm thanh. Các gói CALL_AUDIO_FRAME và tín hiệu kết thúc cuộc gọi đều đi qua TCP.",
+    "path": "E:\\LTMDITU\\bao-cao\\so-do\\12-goi-thoai.png"
+  },
+  {
+    "type": "image",
+    "caption": "Hình 2.15. Biểu đồ trạng thái của một phiên TCP ở máy chủ",
+    "next": "LOGIN_SUCCESS chuyển phiên sang trạng thái đã xác thực. Với cùng socket, LOGOUT xóa định danh và đưa phiên về trạng thái chưa xác thực. Nếu socket đóng hoặc gặp lỗi, vòng đời của phiên kết thúc. Lần kết nối tiếp theo tạo một phiên mới.",
+    "path": "E:\\LTMDITU\\bao-cao\\so-do\\15-trang-thai-phien.png"
+  },
+  {
+    "type": "image",
+    "caption": "Hình 2.16. Quan hệ giữa người dùng, bài viết, bình luận và lượt thích",
+    "next": "Mỗi bài viết liên kết với một tác giả qua posts.user_id. Bình luận và lượt thích đều có khóa ngoại đến bài và người tạo. Khóa duy nhất trên cặp post_id và user_id ngăn cùng một tài khoản tạo hai lượt thích cho một bài, trong khi bảng comments cho phép người dùng viết nhiều bình luận.",
+    "path": "E:\\LTMDITU\\bao-cao\\so-do\\10-csdl-xa-hoi.png"
+  },
+  {
+    "type": "image",
+    "caption": "Hình 2.17. Quan hệ giữa hội thoại, thành viên, tin nhắn và tệp",
+    "next": "Bảng conversation_members nối tài khoản với hội thoại và lưu vai trò trong nhóm. Bảng messages lưu người gửi, nội dung, loại tin và mã hội thoại. Với tin có tệp đính kèm, file_id trỏ tới bản ghi files. Với tin văn bản, trường này có thể rỗng.",
+    "path": "E:\\LTMDITU\\bao-cao\\so-do\\11-csdl-chat.png"
+  },
+  {
+    "type": "table",
+    "caption": "Bảng 3.1. Thành phần triển khai",
+    "next": "Mã Java nằm trong src/main/java, còn FXML, CSS và lược đồ SQL nằm trong src/main/resources. Maven đọc pom.xml để biên dịch và nạp đúng phiên bản thư viện. Có thể mở tệp này bằng IntelliJ IDEA hoặc dùng dòng lệnh tại thư mục gốc của dự án."
+  },
+  {
+    "type": "table",
+    "caption": "Bảng 3.2. Các tham số trong server.properties",
+    "next": "Trên Windows, dùng ipconfig để xác định IPv4 của card Ethernet hoặc Wi-Fi mà các máy thực hành cùng truy cập. Điền địa chỉ đó vào client. Khi dịch vụ cơ sở dữ liệu chạy trên máy chủ ứng dụng, chỉ cổng TCP của ứng dụng cần cho phép kết nối từ các máy trạm."
+  },
+  {
+    "type": "table",
+    "caption": "Bảng 3.3. Chẩn đoán theo điểm cuối cùng đã thành công",
+    "next": "Nếu máy trạm mở được socket nhưng đăng nhập thất bại, hãy kiểm tra tài khoản và lược đồ cơ sở dữ liệu mà server đang dùng. README.md ở thư mục gốc có các lệnh khởi chạy tương ứng cho Windows, Linux và macOS."
+  },
+  {
+    "type": "table",
+    "caption": "Bảng 3.4. Các giới hạn độc lập trong tiến trình server",
+    "next": "Số worker và số kết nối JDBC giới hạn hai công đoạn khác nhau. Một phiên đang trực tuyến có thể giữ worker dù chưa truy vấn cơ sở dữ liệu. Ngược lại, khi nhiều phiên cùng mở bảng tin, các worker có thể phải chờ mượn kết nối từ nhóm JDBC."
+  },
+  {
+    "type": "image",
+    "caption": "Hình 3.1. Màn hình cấu hình kết nối và đăng nhập",
+    "next": "Nhập địa chỉ thực tế của server thay cho địa chỉ gợi ý. Nút “Kiểm tra kết nối” mở socket tới địa chỉ và cổng đã nhập. Chỉ báo màu đỏ trong hình là trạng thái trước khi kết nối. Người chưa có tài khoản có thể chọn “Đăng ký ngay”.",
+    "path": "C:\\Users\\ADMIN\\.codex\\visualizations\\2026\\11\\03\\01a19f03-9f23-7662-a1c1-551a251ea1c2\\qa\\ui-login.png"
+  },
+  {
+    "type": "image",
+    "caption": "Hình 3.2. Hồ sơ tài khoản B sau khi đăng nhập",
+    "next": "Màn hình hồ sơ hiển thị họ tên và thông tin cá nhân của tài khoản đang dùng. Khi đổi ảnh đại diện, người dùng chọn ảnh PNG hoặc JPEG có kích thước tối đa 5 MiB.",
+    "path": "C:\\Users\\ADMIN\\.codex\\visualizations\\2026\\11\\03\\01a19f03-9f23-7662-a1c1-551a251ea1c2\\qa\\live-profile-detail.png"
+  },
+  {
+    "type": "image",
+    "caption": "Hình 3.3. Tài khoản A trong danh sách bạn bè của B",
+    "next": "Sau khi B chấp nhận lời mời của A, A xuất hiện trong danh sách bạn bè. B nhấn “Nhắn tin” ở đúng dòng của A để mở hội thoại. Trạng thái trực tuyến có thể thay đổi khi A thoát, còn quan hệ bạn bè vẫn được lưu.",
+    "path": "C:\\Users\\ADMIN\\.codex\\visualizations\\2026\\11\\03\\01a19f03-9f23-7662-a1c1-551a251ea1c2\\qa\\live-friends-detail.png"
+  },
+  {
+    "type": "image",
+    "caption": "Hình 3.4. Bài đăng có ảnh của A trên bảng tin của B",
+    "next": "A nhập nội dung, chọn ảnh và nhấn “Đăng bài”. B mở bảng tin sau khi hai tài khoản đã trở thành bạn. Trên màn hình của B, bài “Mô hình kết nối của buổi thực hành” hiển thị ảnh gồm hai khối màu nối với nhau.",
+    "path": "C:\\Users\\ADMIN\\.codex\\visualizations\\2026\\11\\03\\01a19f03-9f23-7662-a1c1-551a251ea1c2\\qa\\live-feed.png"
+  },
+  {
+    "type": "image",
+    "caption": "Hình 3.5. Lịch sử hội thoại của B sau khi kết nối lại",
+    "next": "A gửi “Hẹn gặp ở phòng thực hành.” khi B đang trực tuyến. B nhận sự kiện NEW_MESSAGE và thấy tin trong hội thoại. Sau khi socket của B đóng, A gửi tiếp “Tài liệu vẫn còn trong lịch sử.”.",
+    "path": "C:\\Users\\ADMIN\\.codex\\visualizations\\2026\\11\\03\\01a19f03-9f23-7662-a1c1-551a251ea1c2\\qa\\live-chat.png"
+  },
+  {
+    "type": "table",
+    "caption": "Bảng 3.5. Kết quả quan sát trên hai phiên TCP độc lập",
+    "next": "Kết quả PING/PONG xác nhận tiến trình có thể đọc và trả lời một gói ứng dụng trước đăng nhập. Cũng trên một socket chưa xác thực, GET_FEED bị từ chối. Hai kết quả này phân biệt quyền kết nối với quyền truy cập dữ liệu của thành viên."
+  },
+  {
+    "type": "table",
+    "caption": "Bảng 3.6. Kết quả trao đổi tin nhắn và ảnh",
+    "next": "Phản hồi tới người gửi, sự kiện tới người nhận và bản ghi trong lịch sử đều chứa cùng mã tin. Đối với tin gửi khi người nhận ngoại tuyến, tiêu chí đạt là mã và nội dung xuất hiện trong GET_MESSAGES sau khi đăng nhập lại."
+  },
+  {
+    "type": "table",
+    "caption": "Bảng 3.7. Phân bố ca kiểm thử trong kết quả Surefire",
+    "next": "Các ca kiểm thử âm thanh kiểm tra định dạng PCM và phép trộn mẫu. Để đánh giá cuộc gọi thực tế, cần đo thêm độ trễ từ micro của máy gửi tới loa của máy nhận và ghi nhận khoảng ngắt âm khi đường truyền có tải."
+  },
+  {
+    "type": "table",
+    "caption": "Bảng 3.8. Phạm vi xác minh và phép thử còn cần thực hiện",
+    "next": "Việc đối chiếu mã tin và byte ảnh kiểm tra dữ liệu nghiệp vụ sau khi server xử lý. Chỉ báo kết nối thành công hoặc một phản hồi TCP ở tầng vận chuyển chưa xác nhận rằng bài viết đã lưu hoặc người nhận đã mở tin."
+  }
+]

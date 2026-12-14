@@ -1,0 +1,52 @@
+@startuml
+!pragma layout smetana
+skinparam dpi 200
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam roundcorner 8
+
+title Cơ chế Phân ranh giới Gói tin (Framing) trên Luồng Byte TCP của DiTuVippro
+
+actor "Bên gửi (Sender)\nNetworkClient / Handler" as TX
+participant "Kênh truyền TCP (Byte Stream)\nKhông có ranh giới bản tin (Unstructured Stream)" as TCP
+actor "Bên nhận (Receiver)\nClientHandler / NetworkClient" as RX
+
+== 1. Đóng gói Bản tin (Serialization & Delimited Framing) ==
+note over TX
+  Dữ liệu bản tin Java (Packet Object):
+  - type, requestId, success, message, data, timestamp
+  Mã hóa: <b>jsonString = gson.toJson(packet)</b>
+  Thêm ranh giới: <b>writer.write(jsonString); writer.newLine()</b>
+end note
+
+TX -> TCP : Gói 1: {"type":"LOGIN", ...} + '\\n'
+TX -> TCP : Gói 2: {"type":"SEND_MESSAGE", ...} + '\\n'
+TX -> TCP : Gói 3: {"type":"CREATE_POST", ...} + '\\n'
+
+== 2. Hiện tượng Tầng Vận chuyển (Dính gói / Xé gói) ==
+note over TCP
+  <b>Đặc điểm luồng byte TCP:</b>
+  Các gói tin có thể bị phân mảnh thành nhiều segment nhỏ (Fragmented)
+  hoặc gộp nhiều bản tin vào một segment MTU (Sticky Packets / Dính gói).
+  Chuỗi byte thực tế trên đường truyền:
+  [...{"type":"LOGIN"...}\n{"type":"SEND_MESSAGE"...}\n{"type":"CREATE_POST"...}\n...]
+end note
+
+== 3. Tái lập và Tách gói tin tại Phía Nhận ==
+note over RX
+  Khởi tạo bộ đọc dòng: <b>BufferedReader reader = new BufferedReader(...)</b>
+  Thao tác: <b>String line = reader.readLine()</b>
+  Bộ đệm tự động tích lũy các byte và cắt đúng tại ký tự '\\n' (Newline delimiter).
+end note
+
+TCP -> RX : Chuyển các byte đến Socket InputStream
+RX -> RX : reader.readLine() -> Tách trọn vẹn chuỗi JSON Gói 1
+RX -> RX : Packet.fromJson(line) -> Xử lý LOGIN
+
+RX -> RX : reader.readLine() -> Tách trọn vẹn chuỗi JSON Gói 2
+RX -> RX : Packet.fromJson(line) -> Xử lý SEND_MESSAGE
+
+RX -> RX : reader.readLine() -> Tách trọn vẹn chuỗi JSON Gói 3
+RX -> RX : Packet.fromJson(line) -> Xử lý CREATE_POST
+@enduml

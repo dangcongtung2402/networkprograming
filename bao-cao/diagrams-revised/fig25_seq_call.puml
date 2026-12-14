@@ -1,0 +1,50 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 18
+skinparam dpi 160
+skinparam shadowing false
+skinparam monochrome true
+skinparam ArrowColor black
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor black
+skinparam ParticipantBackgroundColor white
+skinparam ParticipantBorderColor black
+skinparam ActivityBackgroundColor white
+skinparam ActivityBorderColor black
+skinparam StateBackgroundColor white
+skinparam StateBorderColor black
+skinparam RectangleBackgroundColor white
+skinparam RectangleBorderColor black
+skinparam ComponentBackgroundColor white
+skinparam ComponentBorderColor black
+skinparam DatabaseBackgroundColor white
+skinparam DatabaseBorderColor black
+hide footbox
+participant "Client A\nNgười gọi" as A
+participant "Server" as S
+database "MySQL" as D
+participant "Client B\nNgười nhận" as B
+
+A -> S : Gửi yêu cầu bắt đầu cuộc gọi
+S -> D : Lưu trạng thái đang gọi
+S --> B : Thông báo có cuộc gọi đến
+alt Client B chấp nhận
+  B -> S : Chấp nhận cuộc gọi
+  S -> D : Cập nhật trạng thái đã kết nối
+  S --> A : Thông báo cuộc gọi được chấp nhận
+  loop Trong thời gian đàm thoại
+    A -> S : Gửi khung âm thanh
+    S --> B : Chuyển tiếp khung âm thanh
+    B -> S : Gửi khung âm thanh
+    S --> A : Chuyển tiếp khung âm thanh
+  end
+  A -> S : Kết thúc cuộc gọi
+  S -> D : Lưu thời điểm kết thúc
+  S --> B : Thông báo cuộc gọi đã kết thúc
+else Client B từ chối hoặc không trả lời
+  B -> S : Từ chối hoặc hết thời gian chờ
+  S -> D : Lưu trạng thái phù hợp
+  S --> A : Thông báo kết quả cuộc gọi
+end
+@enduml

@@ -1,0 +1,10 @@
+# For panels without custom environment variables, rename to server.properties.
+server.port=14389
+server.maxThreads=16
+db.host=your-database-host
+db.port=4000
+db.name=dituvippro
+db.user=your-database-user
+db.password=your-database-password
+db.tls=true
+db.seedDemo=false

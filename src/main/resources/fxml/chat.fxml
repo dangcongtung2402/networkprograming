@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import com.dituvippro.component.AvatarView?>
+
+<HBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.dituvippro.controller.ChatController"
+      styleClass="chat-root">
+
+    <!-- LEFT: CONVERSATIONS LIST -->
+    <VBox fx:id="inbox" prefWidth="300" minWidth="268" maxWidth="320"
+          styleClass="flat">
+
+        <!-- Header Search -->
+        <VBox spacing="10" styleClass="feed">
+            <HBox alignment="CENTER_LEFT">
+                <Label text="Tin nhắn" styleClass="section" HBox.hgrow="ALWAYS"/>
+                <Region HBox.hgrow="ALWAYS"/><Button onAction="#joinLink" accessibleText="Tham gia bằng liên kết" styleClass="quiet"><graphic><FontIcon iconLiteral="fth-link:17"/></graphic><tooltip><Tooltip text="Tham gia bằng liên kết"/></tooltip></Button><Button   onAction="#compose" accessibleText="Tin nhắn mới" styleClass="quiet"><graphic><FontIcon iconLiteral="fth-edit:19"/></graphic><tooltip><Tooltip text="Tin nhắn mới"/></tooltip></Button><Button   onAction="#onCreateGroup"  accessibleText="Tạo nhóm" styleClass="quiet"><graphic><FontIcon iconLiteral="fth-users:19"/></graphic><tooltip><Tooltip text="Tạo nhóm"/></tooltip></Button>
+            </HBox>
+            <TextField fx:id="searchConvField" promptText="Tìm tin nhắn…"
+                       styleClass="neutral"/>
+            <HBox spacing="4" alignment="CENTER">
+                <Button fx:id="all" text="Tất cả" onAction="#allChats" styleClass="filter"/>
+                <Button fx:id="direct" text="Cá nhân" onAction="#directChats" styleClass="filter"/>
+                <Button fx:id="group" text="Nhóm" onAction="#groups" styleClass="filter"/>
+            </HBox>
+        </VBox>
+
+        <!-- List of Conversations -->
+        <ScrollPane fitToWidth="true" VBox.vgrow="ALWAYS"
+                    styleClass="neutral">
+            <VBox fx:id="conversationListContainer" spacing="2" styleClass="feed"/>
+        </ScrollPane>
+    </VBox>
+
+    <!-- RIGHT: CHAT WORKSPACE -->
+    <StackPane fx:id="workspace" minWidth="0" HBox.hgrow="ALWAYS" styleClass="neutral">
+
+        <!-- Empty State (When no conversation selected) -->
+        <VBox fx:id="chatEmptyArea" alignment="CENTER" spacing="12">
+            <FontIcon iconLiteral="fth-message-circle:42"/>
+            <Label text="Tin nhắn của bạn" styleClass="section"/>
+            <Label text="Chọn một cuộc trò chuyện để bắt đầu." wrapText="true"
+                   styleClass="meta"/>
+        </VBox>
+
+        <!-- Active Chat Area -->
+        <VBox minWidth="0" fx:id="chatActiveArea" visible="false" managed="false" VBox.vgrow="ALWAYS">
+
+            <!-- Chat Header -->
+            <HBox alignment="CENTER_LEFT" spacing="12"
+                  styleClass="flat">
+                <AvatarView fx:id="activeAvatar"/>
+                <VBox spacing="2" minWidth="0" HBox.hgrow="ALWAYS">
+                    <Label fx:id="activeNameLabel" minWidth="0" text="Tên người nhận" styleClass="strong"/>
+                    <Label fx:id="activeStatusLabel" minWidth="0" text="Đang hoạt động" styleClass="meta"/>
+                </VBox>
+
+                <!-- Actions Container -->
+                <HBox spacing="4" alignment="CENTER_RIGHT">
+                    <Button onAction="#info" styleClass="quiet" accessibleText="Thông tin"><graphic><FontIcon iconLiteral="fth-info:19"/></graphic><tooltip><Tooltip text="Thông tin và tệp đã chia sẻ"/></tooltip></Button>
+                    <Button  fx:id="membersBtn"  onAction="#onShowGroupMembers" visible="false" managed="false"
+                             accessibleText="Thành viên" styleClass="quiet"><graphic><FontIcon iconLiteral="fth-users:19"/></graphic><tooltip><Tooltip text="Thành viên"/></tooltip></Button>
+
+                    <!-- Add Member Button for Groups -->
+                    <Button  fx:id="addMemberBtn"  onAction="#onAddGroupMember" visible="false" managed="false"
+                             accessibleText="Thêm thành viên" styleClass="quiet"><graphic><FontIcon iconLiteral="fth-user-plus:19"/></graphic><tooltip><Tooltip text="Thêm thành viên"/></tooltip></Button>
+
+                    <!-- Voice Call Action Button -->
+                    <Button fx:id="callVideoBtn" onAction="#onVideoCall" accessibleText="Gọi video" styleClass="quiet">
+                        <graphic><FontIcon iconLiteral="fth-video:19"/></graphic><tooltip><Tooltip text="Gọi video"/></tooltip>
+                    </Button>
+                    <Button  fx:id="callAudioBtn"  onAction="#onInitiateCall"
+                             accessibleText="Gọi thoại" styleClass="quiet"><graphic><FontIcon iconLiteral="fth-phone:19"/></graphic><tooltip><Tooltip text="Gọi thoại"/></tooltip></Button>
+                </HBox>
+            </HBox>
+
+            <HBox alignment="CENTER_LEFT" spacing="8">
+                <Button fx:id="goBack" text="Danh sách" onAction="#goBack" styleClass="quiet"/>
+                <Button fx:id="older" text="Xem tin cũ hơn" onAction="#older" styleClass="quiet" managed="false" visible="false"/>
+            </HBox>
+            <VBox fx:id="banner" styleClass="flat" spacing="4" managed="false" visible="false"/>
+            <!-- Messages Stream -->
+            <ScrollPane fx:id="messagesScrollPane" fitToWidth="true" VBox.vgrow="ALWAYS"
+                        styleClass="neutral">
+                <VBox fx:id="messagesContainer" spacing="8" styleClass="feed"/>
+            </ScrollPane>
+
+            <Label fx:id="typingLabel" styleClass="meta" visible="false" managed="false"/>
+            <!-- Message Input Toolbar -->
+            <FlowPane fx:id="emojis" managed="false" visible="false" hgap="4" vgap="4" styleClass="flat" prefWrapLength="360"/>
+            <HBox fx:id="recordingBar" managed="false" visible="false" spacing="8" alignment="CENTER_LEFT" styleClass="flat">
+                <Label fx:id="recordingTime" styleClass="strong"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button text="Hủy" styleClass="quiet" onAction="#cancelRecording"/>
+                <Button text="Gửi ghi âm" styleClass="soft" onAction="#onSendVoice"/>
+            </HBox>
+            <HBox alignment="CENTER_LEFT" spacing="6" styleClass="flat">
+                <Button fx:id="emojiBtn" onAction="#showEmoji" accessibleText="Biểu tượng cảm xúc" styleClass="quiet">
+                    <graphic><FontIcon iconLiteral="fth-smile:19"/></graphic>
+                    <tooltip><Tooltip text="Chèn biểu tượng cảm xúc"/></tooltip>
+                </Button>
+
+                <Button   onAction="#onAttachImage"
+                         accessibleText="Gửi ảnh" styleClass="quiet"><graphic><FontIcon iconLiteral="fth-image:19"/></graphic><tooltip><Tooltip text="Gửi ảnh"/></tooltip></Button>
+
+                <Button   onAction="#onAttachFile"
+                         accessibleText="Gửi tệp" styleClass="quiet"><graphic><FontIcon iconLiteral="fth-paperclip:19"/></graphic><tooltip><Tooltip text="Gửi tệp"/></tooltip></Button>
+
+                <Button  fx:id="voiceBtn"  onAction="#onSendVoice"
+                         accessibleText="Ghi âm" styleClass="quiet"><graphic><FontIcon iconLiteral="fth-mic:19"/></graphic><tooltip><Tooltip text="Ghi âm"/></tooltip></Button>
+
+                <TextArea fx:id="messageInputField" prefRowCount="1" maxHeight="68" wrapText="true" minWidth="48" promptText="Nhập tin nhắn…"
+                           styleClass="neutral"
+                           HBox.hgrow="ALWAYS"/>
+
+                <Button  fx:id="sendBtn"  onAction="#onSendMessage"
+                         accessibleText="Gửi" styleClass="primary"><graphic><FontIcon iconLiteral="fth-send:19"/></graphic><tooltip><Tooltip text="Gửi"/></tooltip></Button>
+            </HBox>
+        </VBox>
+
+    </StackPane>
+
+    <VBox fx:id="details" styleClass="flat" spacing="12" prefWidth="268" minWidth="228" visible="false" managed="false">
+        <HBox alignment="CENTER_LEFT"><Label text="Thông tin" styleClass="section"/><Region HBox.hgrow="ALWAYS"/>
+        <Button onAction="#info" styleClass="quiet" accessibleText="Đóng"><graphic><FontIcon iconLiteral="fth-x:18"/></graphic></Button></HBox>
+        <Label fx:id="detailsName" styleClass="strong"/>
+        <TextField fx:id="findMessage" promptText="Tìm trong tin đã tải"/>
+        <ScrollPane fitToWidth="true" prefHeight="320" minHeight="112"><VBox fx:id="actions" spacing="4"/></ScrollPane>
+        <Label text="Ảnh và tệp đã chia sẻ" styleClass="meta"/>
+        <ScrollPane fitToWidth="true" VBox.vgrow="ALWAYS"><VBox fx:id="shared" spacing="8"/></ScrollPane>
+    </VBox>
+</HBox>

@@ -1,0 +1,43 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 18
+skinparam dpi 160
+skinparam shadowing false
+skinparam monochrome true
+skinparam ArrowColor black
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor black
+skinparam ParticipantBackgroundColor white
+skinparam ParticipantBorderColor black
+skinparam ActivityBackgroundColor white
+skinparam ActivityBorderColor black
+skinparam StateBackgroundColor white
+skinparam StateBorderColor black
+skinparam RectangleBackgroundColor white
+skinparam RectangleBorderColor black
+skinparam ComponentBackgroundColor white
+skinparam ComponentBorderColor black
+skinparam DatabaseBackgroundColor white
+skinparam DatabaseBorderColor black
+hide footbox
+participant "Client A\nNgười gửi hoặc người gọi" as A
+participant "Server" as S
+participant "Client B\nNgười nhận" as B
+participant "Client C\nThành viên liên quan" as C
+
+A -> S : Gửi tin nhắn hoặc yêu cầu gọi
+S -> S : Xác thực phiên và kiểm tra quyền
+S -> S : Lưu trạng thái cần thiết
+S --> B : Chuyển sự kiện thời gian thực
+S --> C : Chuyển sự kiện khi có liên quan
+B -> S : Gửi phản hồi của người nhận
+S --> A : Thông báo kết quả cho người gửi
+
+group Khi cuộc gọi được chấp nhận
+A -> S : Gửi các khung âm thanh
+S --> B : Chuyển tiếp khung âm thanh
+B -> S : Gửi các khung âm thanh
+S --> A : Chuyển tiếp khung âm thanh
+end
+@enduml

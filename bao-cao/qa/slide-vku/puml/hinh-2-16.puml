@@ -1,0 +1,39 @@
+@startuml
+skinparam dpi 175
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 19
+skinparam shadowing false
+skinparam roundcorner 4
+skinparam ArrowColor #334A62
+skinparam defaultTextAlignment center
+skinparam BackgroundColor white
+skinparam ParticipantBackgroundColor #E9F2FA
+skinparam ParticipantBorderColor #567590
+skinparam ActivityBackgroundColor #EDF4FA
+skinparam ActivityBorderColor #59758B
+skinparam PackageBackgroundColor #F6F8FC
+skinparam RectangleBackgroundColor #EBF3FA
+skinparam NodeBackgroundColor #ECF4FB
+skinparam ComponentBackgroundColor #EDF4FA
+skinparam NoteBackgroundColor #FFF5DB
+skinparam DatabaseBackgroundColor #F4F4E8
+skinparam UsecaseBackgroundColor #EFF5FA
+skinparam ClassBackgroundColor #F2F6FB
+skinparam classAttributeIconSize 0
+hide footbox
+start
+:Nhập IP, cổng và thông tin tài khoản;
+:Mở kết nối TCP;
+if (Kết nối được?) then (Có)
+ :Gửi LOGIN;
+ if (Tài khoản hợp lệ?) then (Có)
+  :Server gắn userId với phiên;
+  :Client hiển thị màn hình chính;
+ else (Sai)
+  :Thông báo đăng nhập thất bại;
+ endif
+else (Không)
+ :Hiển thị lỗi kết nối;
+endif
+stop
+@enduml

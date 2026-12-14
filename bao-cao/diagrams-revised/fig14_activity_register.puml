@@ -1,0 +1,43 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 18
+skinparam dpi 160
+skinparam shadowing false
+skinparam monochrome true
+skinparam ArrowColor black
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor black
+skinparam ParticipantBackgroundColor white
+skinparam ParticipantBorderColor black
+skinparam ActivityBackgroundColor white
+skinparam ActivityBorderColor black
+skinparam StateBackgroundColor white
+skinparam StateBorderColor black
+skinparam RectangleBackgroundColor white
+skinparam RectangleBorderColor black
+skinparam ComponentBackgroundColor white
+skinparam ComponentBorderColor black
+skinparam DatabaseBackgroundColor white
+skinparam DatabaseBorderColor black
+hide footbox
+start
+partition "Client" {
+  :Nhập tên đăng nhập, mật khẩu và thông tin cá nhân;
+  :Gửi yêu cầu đăng ký;
+}
+partition "Server" {
+  :Kiểm tra định dạng và dữ liệu bắt buộc;
+  if (Tên đăng nhập đã tồn tại?) then (Có)
+    :Trả thông báo cần chọn tên khác;
+  else (Không)
+    :Mã hóa mật khẩu;
+    :Lưu tài khoản mới;
+    :Trả kết quả đăng ký thành công;
+  endif
+}
+partition "Client" {
+  :Hiển thị kết quả cho người dùng;
+}
+stop
+@enduml

@@ -1,0 +1,30 @@
+@startuml
+!pragma layout smetana
+skinparam dpi 200
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam sequenceMessageAlign center
+hide footbox
+
+participant "Client (JavaFX)" as C
+participant "ClientHandler\n(Luồng máy chủ)" as H
+participant "AuthService" as A
+database "MySQL Database" as D
+
+C -> H : Gói tin LOGIN (username, password)
+H -> A : login(username, password)
+A -> D : SELECT * FROM users WHERE username = ?
+D --> A : Trả về bản ghi người dùng hoặc rỗng
+alt Mật khẩu hợp lệ (BCrypt khớp)
+    A -> D : UPDATE users SET status = 'ONLINE'
+    A --> H : Trả về LoginResponse(thành công, User)
+    H -> H : Gắn authenticatedUserId
+    H -> H : OnlineUserManager.registerUser(userId, handler)
+    H --> C : LOGIN_SUCCESS (Gói tin JSON + '\n')
+else Sai thông tin hoặc lỗi mật khẩu
+    A --> H : Báo lỗi xác thực
+    H --> C : LOGIN_FAILED (Gói tin JSON + '\n')
+end
+@enduml

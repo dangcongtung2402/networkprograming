@@ -1,0 +1,36 @@
+@startuml
+skinparam dpi 175
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 19
+skinparam shadowing false
+skinparam roundcorner 4
+skinparam ArrowColor #334A62
+skinparam defaultTextAlignment center
+skinparam BackgroundColor white
+skinparam ParticipantBackgroundColor #E9F2FA
+skinparam ParticipantBorderColor #567590
+skinparam ActivityBackgroundColor #EDF4FA
+skinparam ActivityBorderColor #59758B
+skinparam PackageBackgroundColor #F6F8FC
+skinparam RectangleBackgroundColor #EBF3FA
+skinparam NodeBackgroundColor #ECF4FB
+skinparam ComponentBackgroundColor #EDF4FA
+skinparam NoteBackgroundColor #FFF5DB
+skinparam DatabaseBackgroundColor #F4F4E8
+skinparam UsecaseBackgroundColor #EFF5FA
+skinparam ClassBackgroundColor #F2F6FB
+skinparam classAttributeIconSize 0
+hide footbox
+participant "Client A" as A
+participant "Server" as S
+database "MySQL" as D
+participant "Client B" as B
+A -> S : SEND_MESSAGE
+S -> D : Lưu dữ liệu
+S --> A : Phản hồi SEND_MESSAGE
+opt Phiên B đang trực tuyến
+S -> B : Sự kiện NEW_MESSAGE
+end
+B -> S : GET_MESSAGES
+S --> B : Lịch sử hội thoại
+@enduml

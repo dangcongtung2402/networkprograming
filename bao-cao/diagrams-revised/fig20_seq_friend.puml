@@ -1,0 +1,37 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 18
+skinparam dpi 160
+skinparam shadowing false
+skinparam monochrome true
+skinparam ArrowColor black
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor black
+skinparam ParticipantBackgroundColor white
+skinparam ParticipantBorderColor black
+skinparam ActivityBackgroundColor white
+skinparam ActivityBorderColor black
+skinparam StateBackgroundColor white
+skinparam StateBorderColor black
+skinparam RectangleBackgroundColor white
+skinparam RectangleBorderColor black
+skinparam ComponentBackgroundColor white
+skinparam ComponentBorderColor black
+skinparam DatabaseBackgroundColor white
+skinparam DatabaseBorderColor black
+hide footbox
+participant "Client A" as A
+participant "Server" as S
+database "MySQL" as D
+participant "Client B" as B
+
+A -> S : Gửi lời mời kết bạn tới Client B
+S -> D : Lưu lời mời đang chờ
+S --> A : Xác nhận đã gửi lời mời
+S --> B : Thông báo có lời mời mới
+B -> S : Chấp nhận lời mời
+S -> D : Cập nhật quan hệ bạn bè hai chiều
+S --> B : Xác nhận chấp nhận thành công
+S --> A : Thông báo hai người đã trở thành bạn bè
+@enduml

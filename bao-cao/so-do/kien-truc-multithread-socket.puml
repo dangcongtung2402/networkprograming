@@ -1,0 +1,51 @@
+@startuml
+!pragma layout smetana
+skinparam dpi 200
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam roundcorner 8
+
+title Kiến trúc Xử lý Đa luồng ServerSocket và Điều phối Phiên (DiTuVippro)
+
+actor "Client 1\n(Máy B)" as C1
+actor "Client 2\n(Máy C)" as C2
+
+box "Máy chủ A (Java TCP Server)" #LavenderBlush
+    participant "ServerSocket\n(Port 5000)" as SS
+    participant "Luồng Lắng nghe\n(Accept Thread)" as AT
+    participant "ClientHandler-1\n(Worker Thread 1)" as H1
+    participant "ClientHandler-2\n(Worker Thread 2)" as H2
+    collections "ConcurrentHashMap\n(Bảng điều phối phiên)" as CM
+    participant "Hệ dịch vụ &\nConnection Pool" as SVC
+end box
+
+database "MySQL Database\n(dituvippro)" as DB
+
+== Khởi tạo và Lắng nghe ==
+SS -> AT : new ServerSocket(5000)
+activate AT
+AT -> AT : while (running) { accept() }
+
+== Tiếp nhận và Tạo Luồng Phục vụ ==
+C1 -> SS : Yêu cầu kết nối TCP (SYN)
+SS --> C1 : Thiết lập Socket kết nối
+AT -> H1 : threadPool.execute(new ClientHandler(socket1))
+activate H1
+H1 -> CM : put(user1_id, handler1)
+
+C2 -> SS : Yêu cầu kết nối TCP (SYN)
+SS --> C2 : Thiết lập Socket kết nối
+AT -> H2 : threadPool.execute(new ClientHandler(socket2))
+activate H2
+H2 -> CM : put(user2_id, handler2)
+
+== Truyền thông và Chuyển tiếp Thông điệp Thời gian thực ==
+C1 -> H1 : Gửi tin nhắn cho Client 2 (JSON)
+H1 -> SVC : Lưu tin nhắn vào CSDL
+SVC -> DB : INSERT INTO messages (...)
+H1 -> CM : get(user2_id) -> trả về handler2
+H1 -> H2 : Điều phối thông điệp nội bộ (Thread-safe)
+H2 -> C2 : Ghi bản tin NEW_MESSAGE xuống Socket 2
+C2 -> H2 : MESSAGE_SEEN khi người dùng mở hội thoại
+@enduml

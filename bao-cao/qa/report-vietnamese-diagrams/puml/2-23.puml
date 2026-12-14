@@ -1,0 +1,56 @@
+@startuml
+skinparam dpi 210
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 20
+skinparam shadowing false
+skinparam roundcorner 4
+skinparam backgroundColor white
+skinparam ArrowColor #333333
+skinparam defaultTextAlignment center
+skinparam ParticipantBackgroundColor #F3F6FA
+skinparam ParticipantBorderColor #444444
+skinparam RectangleBackgroundColor #F3F6FA
+skinparam RectangleBorderColor #444444
+skinparam PackageBackgroundColor white
+skinparam PackageBorderColor #444444
+skinparam ActivityBackgroundColor #F3F6FA
+skinparam ActivityBorderColor #444444
+skinparam UsecaseBackgroundColor white
+skinparam UsecaseBorderColor #444444
+skinparam ClassBackgroundColor #F3F6FA
+skinparam ClassBorderColor #444444
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor #888888
+skinparam DatabaseBackgroundColor #F5F5F5
+skinparam DatabaseBorderColor #444444
+skinparam sequenceMessageAlign center
+skinparam sequenceParticipantPadding 18
+skinparam classAttributeIconSize 0
+hide circle
+hide footbox
+top to bottom direction
+class "Điều khiển giao diện" as U {
+ Nhận thao tác người dùng
+ Cập nhật màn hình
+}
+class "Giao tiếp mạng" as N {
+ Gửi yêu cầu
+ Ghép phản hồi
+}
+class "Phân phối sự kiện" as E {
+ Chuyển thay đổi tới màn hình
+}
+class "Thông tin phiên" as S {
+ Tài khoản đang đăng nhập
+ Trạng thái kết nối
+}
+class "Bản tin" as P {
+ Loại và mã yêu cầu
+ Nội dung và kết quả
+}
+U --> N : Gửi thao tác
+N --> E : Nhận thay đổi
+E --> U : Cập nhật
+N --> S : Duy trì phiên
+N --> P : Đọc và tạo
+@enduml

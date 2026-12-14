@@ -1,0 +1,46 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 18
+skinparam dpi 160
+skinparam shadowing false
+skinparam monochrome true
+skinparam ArrowColor black
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor black
+skinparam ParticipantBackgroundColor white
+skinparam ParticipantBorderColor black
+skinparam ActivityBackgroundColor white
+skinparam ActivityBorderColor black
+skinparam StateBackgroundColor white
+skinparam StateBorderColor black
+skinparam RectangleBackgroundColor white
+skinparam RectangleBorderColor black
+skinparam ComponentBackgroundColor white
+skinparam ComponentBorderColor black
+skinparam DatabaseBackgroundColor white
+skinparam DatabaseBorderColor black
+hide footbox
+participant "Client" as C
+participant "Server" as S
+
+== Thiết lập kết nối ==
+C -> S : Bước một: yêu cầu mở kết nối
+S --> C : Bước hai: chấp nhận và xác nhận
+C -> S : Bước ba: xác nhận hoàn tất
+note over C,S
+Kênh truyền TCP hai chiều đã sẵn sàng
+end note
+
+== Trao đổi dữ liệu ==
+C -> S : Gửi một bản tin yêu cầu
+S --> C : Xác nhận dữ liệu đã nhận
+S -> C : Gửi bản tin phản hồi
+C --> S : Xác nhận dữ liệu đã nhận
+
+== Kết thúc kết nối ==
+C -> S : Đề nghị đóng chiều gửi
+S --> C : Xác nhận đề nghị
+S -> C : Đề nghị đóng chiều còn lại
+C --> S : Xác nhận và giải phóng kết nối
+@enduml

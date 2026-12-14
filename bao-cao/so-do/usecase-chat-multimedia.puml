@@ -1,0 +1,57 @@
+@startuml
+!pragma layout smetana
+skinparam dpi 200
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam roundcorner 8
+left to right direction
+
+title Biểu đồ Ca sử dụng Chi tiết: Phân hệ Bảng tin & Nhắn tin Thời gian thực
+
+actor "Người dùng đã xác thực" as User
+actor "Quản trị viên nhóm chat" as Admin
+
+rectangle "Phân hệ Bảng tin Đa phương tiện" {
+    usecase "Đăng bài viết kèm ảnh" as UC_Post
+    usecase "Mã hóa ảnh nhị phân sang Base64" as UC_B64
+    usecase "Tải bảng tin đồng bộ (GET_FEED)" as UC_Feed
+    usecase "Tải dữ liệu ảnh riêng lẻ (GET_POST_IMAGE)" as UC_GetImg
+    usecase "Bình luận trên bài viết" as UC_Cmt
+    usecase "Thích / Bỏ thích bài viết" as UC_Like
+
+    UC_Post ..> UC_B64 : <<include>>
+    UC_Feed ..> UC_GetImg : <<extend>>
+}
+
+rectangle "Phân hệ Nhắn tin & Thoại Thời gian thực" {
+    usecase "Gửi tin nhắn riêng (1-1)" as UC_Msg11
+    usecase "Gửi tin nhắn nhóm" as UC_MsgGroup
+    usecase "Gửi tệp / ảnh trong hội thoại" as UC_SendFile
+    usecase "Xác nhận đã nhận & đã xem (Seen)" as UC_Seen
+    usecase "Thiết lập cuộc gọi thoại trực tiếp" as UC_Call
+    usecase "Truyền khung âm thanh PCM thời gian thực" as UC_Audio
+    usecase "Tạo phòng chat nhóm" as UC_CreateGrp
+    usecase "Xóa thành viên khỏi nhóm" as UC_Kick
+    usecase "Bắt đầu và tham gia cuộc gọi nhóm" as UC_GroupCall
+
+    UC_Call ..> UC_Audio : <<include>>
+    UC_Msg11 ..> UC_Seen : <<extend>>
+    UC_MsgGroup ..> UC_Seen : <<extend>>
+}
+
+User --> UC_Post
+User --> UC_Feed
+User --> UC_Cmt
+User --> UC_Like
+User --> UC_Msg11
+User --> UC_MsgGroup
+User --> UC_SendFile
+User --> UC_Call
+User --> UC_GroupCall
+User --> UC_CreateGrp
+
+Admin --|> User
+Admin --> UC_Kick
+
+@enduml

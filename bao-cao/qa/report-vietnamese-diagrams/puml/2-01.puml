@@ -1,0 +1,45 @@
+@startuml
+skinparam dpi 210
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 20
+skinparam shadowing false
+skinparam roundcorner 4
+skinparam backgroundColor white
+skinparam ArrowColor #333333
+skinparam defaultTextAlignment center
+skinparam ParticipantBackgroundColor #F3F6FA
+skinparam ParticipantBorderColor #444444
+skinparam RectangleBackgroundColor #F3F6FA
+skinparam RectangleBorderColor #444444
+skinparam PackageBackgroundColor white
+skinparam PackageBorderColor #444444
+skinparam ActivityBackgroundColor #F3F6FA
+skinparam ActivityBorderColor #444444
+skinparam UsecaseBackgroundColor white
+skinparam UsecaseBorderColor #444444
+skinparam ClassBackgroundColor #F3F6FA
+skinparam ClassBorderColor #444444
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor #888888
+skinparam DatabaseBackgroundColor #F5F5F5
+skinparam DatabaseBorderColor #444444
+skinparam sequenceMessageAlign center
+skinparam sequenceParticipantPadding 18
+skinparam classAttributeIconSize 0
+hide footbox
+top to bottom direction
+package "Máy trạm" {
+ rectangle "Giao diện người dùng" as A
+ rectangle "Bộ phận giao tiếp mạng" as B
+ A -right-> B : Gửi thao tác
+}
+package "Máy chủ" {
+ rectangle "Bộ phận xử lý phiên" as C
+ rectangle "Nghiệp vụ và lưu trữ" as D
+ C -right-> D : Xử lý yêu cầu
+}
+rectangle "Quy ước bản tin chung\nÝ nghĩa dữ liệu và cách phản hồi" as P
+B <--> C : Trao đổi qua mạng
+B ..> P : Sử dụng
+C ..> P : Sử dụng
+@enduml

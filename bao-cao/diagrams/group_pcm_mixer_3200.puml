@@ -1,0 +1,19 @@
+@startuml
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 14
+
+start
+:Nhận các khung PCM 3.200 byte\ntừ những thành viên đang nói\n(1.600 mẫu 16-bit / khung);
+:Chọn độ dài chung nhỏ nhất\nvà khởi tạo mảng tổng;
+repeat
+  :Đọc 2 byte little-endian\nthành một mẫu short;
+  :Cộng mẫu của từng luồng\nvào vị trí tương ứng;
+repeat while (Còn mẫu / còn luồng?) is (Có)
+-> Không;
+:Giới hạn tổng vào khoảng\n[-32768, 32767] để tránh vỡ tiếng;
+:Ghi mỗi mẫu short thành\n2 byte little-endian;
+:Đưa khung đã trộn tới\nSourceDataLine để phát ra loa;
+stop
+@enduml

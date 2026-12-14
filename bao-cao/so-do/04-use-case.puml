@@ -1,0 +1,42 @@
+@startuml
+!pragma layout smetana
+skinparam dpi 200
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 15
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam packageStyle rectangle
+left to right direction
+
+title Biểu đồ Use Case tổng quát của DiTuVippro
+
+actor "Khách" as Guest
+actor "Người dùng" as User
+actor "Chủ nhóm" as Owner
+
+User --|> Guest
+Owner --|> User
+
+rectangle "Hệ thống DiTuVippro" {
+  usecase "Kết nối và\nkiểm tra server" as Connect
+  usecase "Đăng ký hoặc\nđăng nhập" as Auth
+  usecase "Quản lý hồ sơ\nvà bạn bè" as Social
+  usecase "Đăng bài và\ntương tác bảng tin" as Feed
+  usecase "Nhắn tin trực tiếp\nhoặc theo nhóm" as Chat
+  usecase "Gửi tệp và\ntin nhắn thoại" as File
+  usecase "Gọi thoại trực tiếp\nhoặc theo nhóm" as Call
+  usecase "Quản lý thành viên\nnhóm" as Members
+  usecase "Đăng xuất" as Logout
+}
+
+Guest --> Connect
+Guest --> Auth
+User --> Social
+User --> Feed
+User --> Chat
+User --> File
+User --> Call
+User --> Logout
+Owner --> Members
+
+@enduml

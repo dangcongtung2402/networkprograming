@@ -1,0 +1,44 @@
+@startuml
+skinparam dpi 210
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 20
+skinparam shadowing false
+skinparam roundcorner 4
+skinparam backgroundColor white
+skinparam ArrowColor #333333
+skinparam defaultTextAlignment center
+skinparam ParticipantBackgroundColor #F3F6FA
+skinparam ParticipantBorderColor #444444
+skinparam RectangleBackgroundColor #F3F6FA
+skinparam RectangleBorderColor #444444
+skinparam PackageBackgroundColor white
+skinparam PackageBorderColor #444444
+skinparam ActivityBackgroundColor #F3F6FA
+skinparam ActivityBorderColor #444444
+skinparam UsecaseBackgroundColor white
+skinparam UsecaseBorderColor #444444
+skinparam ClassBackgroundColor #F3F6FA
+skinparam ClassBorderColor #444444
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor #888888
+skinparam DatabaseBackgroundColor #F5F5F5
+skinparam DatabaseBorderColor #444444
+skinparam sequenceMessageAlign center
+skinparam sequenceParticipantPadding 18
+skinparam classAttributeIconSize 0
+skinparam ranksep 12
+hide footbox
+rectangle "Ứng dụng\nGửi tin nhắn trong hội thoại" as A
+rectangle "Trình diễn\nBiểu diễn và mã hóa dữ liệu" as B
+rectangle "Phiên\nDuy trì người dùng đã đăng nhập" as C
+rectangle "Giao vận\nTruyền luồng dữ liệu có thứ tự" as D
+rectangle "Mạng\nChuyển gói tới địa chỉ máy chủ" as E
+rectangle "Liên kết dữ liệu\nTruyền khung qua mạng cục bộ" as F
+rectangle "Vật lý\nMang tín hiệu trên môi trường truyền" as G
+A -down-> B
+B -down-> C
+C -down-> D
+D -down-> E
+E -down-> F
+F -down-> G
+@enduml

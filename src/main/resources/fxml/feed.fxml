@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.*?>
+<?import com.dituvippro.component.AvatarView?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+<ScrollPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.dituvippro.controller.FeedController" fx:id="scroll" fitToWidth="true" hbarPolicy="NEVER">
+  <HBox alignment="TOP_CENTER" styleClass="feed" spacing="16" minWidth="0">
+    <VBox fx:id="stream" spacing="16" HBox.hgrow="ALWAYS" maxWidth="720" prefWidth="680" minWidth="0">
+      <VBox fx:id="intro" spacing="16"/>
+      <VBox fx:id="postsContainer" spacing="16" minWidth="0"/>
+      <Button fx:id="more" text="Xem thêm" onAction="#more" maxWidth="Infinity"/>
+    </VBox>
+    <VBox fx:id="aside" spacing="16" prefWidth="276" minWidth="276" maxWidth="276"/>
+    <VBox fx:id="quick" spacing="16" prefWidth="292" minWidth="292" maxWidth="292"/>
+  </HBox>
+</ScrollPane>

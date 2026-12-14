@@ -1,0 +1,38 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 18
+skinparam dpi 160
+skinparam shadowing false
+skinparam monochrome true
+skinparam ArrowColor black
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor black
+skinparam ParticipantBackgroundColor white
+skinparam ParticipantBorderColor black
+skinparam ActivityBackgroundColor white
+skinparam ActivityBorderColor black
+skinparam StateBackgroundColor white
+skinparam StateBorderColor black
+skinparam RectangleBackgroundColor white
+skinparam RectangleBorderColor black
+skinparam ComponentBackgroundColor white
+skinparam ComponentBorderColor black
+skinparam DatabaseBackgroundColor white
+skinparam DatabaseBorderColor black
+hide footbox
+participant "Client A\nNgười gửi" as A
+participant "Server" as S
+participant "Kho tệp" as F
+participant "Client B\nNgười nhận" as B
+
+A -> S : Gửi ảnh, tệp hoặc tin nhắn thoại
+S -> S : Kiểm tra loại tệp và kích thước
+S -> F : Lưu dữ liệu tệp
+S --> A : Xác nhận gửi thành công
+S --> B : Thông báo có tin nhắn mới
+B -> S : Yêu cầu tải tệp đính kèm
+S -> F : Đọc tệp được phép tải
+F --> S : Trả dữ liệu tệp
+S --> B : Trả tệp cho Client B
+@enduml

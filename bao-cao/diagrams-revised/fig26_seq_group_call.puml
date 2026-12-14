@@ -1,0 +1,46 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 18
+skinparam dpi 160
+skinparam shadowing false
+skinparam monochrome true
+skinparam ArrowColor black
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor black
+skinparam ParticipantBackgroundColor white
+skinparam ParticipantBorderColor black
+skinparam ActivityBackgroundColor white
+skinparam ActivityBorderColor black
+skinparam StateBackgroundColor white
+skinparam StateBorderColor black
+skinparam RectangleBackgroundColor white
+skinparam RectangleBorderColor black
+skinparam ComponentBackgroundColor white
+skinparam ComponentBorderColor black
+skinparam DatabaseBackgroundColor white
+skinparam DatabaseBorderColor black
+hide footbox
+participant "Client A\nChủ cuộc gọi" as A
+participant "Server" as S
+participant "Client B\nThành viên" as B
+participant "Client C\nThành viên" as C
+
+A -> S : Bắt đầu cuộc gọi nhóm
+S --> B : Gửi lời mời tham gia
+S --> C : Gửi lời mời tham gia
+B -> S : Chấp nhận tham gia
+C -> S : Chấp nhận tham gia
+S --> A : Cập nhật danh sách thành viên
+loop Trong thời gian gọi nhóm
+  A -> S : Gửi khung âm thanh
+  B -> S : Gửi khung âm thanh
+  C -> S : Gửi khung âm thanh
+  S --> A : Chuyển âm thanh của các thành viên khác
+  S --> B : Chuyển âm thanh của các thành viên khác
+  S --> C : Chuyển âm thanh của các thành viên khác
+end
+A -> S : Kết thúc cuộc gọi nhóm
+S --> B : Thông báo kết thúc
+S --> C : Thông báo kết thúc
+@enduml

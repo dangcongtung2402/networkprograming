@@ -1,0 +1,49 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 18
+skinparam dpi 160
+skinparam shadowing false
+skinparam monochrome true
+skinparam ArrowColor black
+skinparam NoteBackgroundColor white
+skinparam NoteBorderColor black
+skinparam ParticipantBackgroundColor white
+skinparam ParticipantBorderColor black
+skinparam ActivityBackgroundColor white
+skinparam ActivityBorderColor black
+skinparam StateBackgroundColor white
+skinparam StateBorderColor black
+skinparam RectangleBackgroundColor white
+skinparam RectangleBorderColor black
+skinparam ComponentBackgroundColor white
+skinparam ComponentBorderColor black
+skinparam DatabaseBackgroundColor white
+skinparam DatabaseBorderColor black
+hide footbox
+top to bottom direction
+package "Các Client" {
+  rectangle "Client A\nĐăng nhập và bảng tin" as A
+  rectangle "Client B\nNhắn tin" as B
+  rectangle "Client C\nGọi thoại" as C
+  rectangle "Các Client khác" as N
+}
+cloud "Kênh TCP\nYêu cầu, phản hồi và sự kiện" as TCP
+package "Server" {
+  rectangle "Tiếp nhận nhiều kết nối" as ACCEPT
+  rectangle "Xử lý từng phiên độc lập" as SESSION
+  rectangle "Dịch vụ tài khoản, bạn bè,\nbài viết, tin nhắn và cuộc gọi" as SERVICE
+}
+database "Dữ liệu nghiệp vụ" as DB
+folder "Ảnh, tệp và âm thanh" as FS
+
+A <--> TCP
+B <--> TCP
+C <--> TCP
+N <--> TCP
+TCP <--> ACCEPT
+ACCEPT --> SESSION
+SESSION --> SERVICE
+SERVICE --> DB
+SERVICE --> FS
+@enduml

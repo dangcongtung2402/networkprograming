@@ -1,0 +1,73 @@
+@startuml
+!pragma layout smetana
+skinparam dpi 200
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam roundcorner 8
+
+title Lược đồ Cơ sở Dữ liệu: Phân hệ Hội thoại và Tin nhắn
+
+entity "users" as users {
+    * id : INT <<PK>>
+    --
+    username : VARCHAR(50)
+    full_name : VARCHAR(100)
+}
+
+entity "conversations" as conversations {
+    * id : INT <<PK>>
+    --
+    type : VARCHAR(20)
+    name : VARCHAR(100)
+    created_at : TIMESTAMP
+}
+
+entity "conversation_members" as conversation_members {
+    * id : INT <<PK>>
+    --
+    conversation_id : INT <<FK>>
+    user_id : INT <<FK>>
+    role : ENUM(OWNER, MEMBER)
+    joined_at : TIMESTAMP
+}
+
+entity "messages" as messages {
+    * id : INT <<PK>>
+    --
+    conversation_id : INT <<FK>>
+    sender_id : INT <<FK>>
+    type : ENUM(TEXT, IMAGE, FILE, VOICE, CALL, SYSTEM)
+    content : TEXT
+    file_id : INT <<FK, NULL>>
+    status : ENUM(SENT, DELIVERED, SEEN)
+    created_at : TIMESTAMP
+}
+
+entity "files" as files {
+    * id : INT <<PK>>
+    --
+    original_name : VARCHAR(255)
+    file_path : VARCHAR(255)
+    file_size : BIGINT
+    uploader_id : INT <<FK>>
+    created_at : TIMESTAMP
+}
+
+entity "conversation_reads" as reads {
+    * conversation_id : INT <<PK, FK>>
+    * user_id : INT <<PK, FK>>
+    --
+    last_read_message_id : INT
+}
+
+users ||--o{ conversation_members : "tham gia"
+conversations ||--o{ conversation_members : "chứa"
+conversations ||--o{ messages : "bao gồm"
+users ||--o{ messages : "gửi"
+files |o--o{ messages : "đính kèm"
+users ||--o{ files : "tải lên"
+conversations ||--o{ reads : "có mốc đọc"
+users ||--o{ reads : "đánh dấu đọc"
+
+@enduml

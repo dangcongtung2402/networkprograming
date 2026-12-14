@@ -1,0 +1,20 @@
+@startuml
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 14
+hide footbox
+
+participant "Máy phát" as A
+participant "Server" as S
+participant "Máy thu" as B
+
+A -> A: TargetDataLine.read(buffer, 0, 3.200)\nPCM 16 kHz, 16-bit, mono (~100 ms)
+A -> A: Base64.encode(buffer)
+A -> S: Packet CALL_AUDIO_FRAME\nwriter.println(JSON)
+S -> S: ClientHandler.readLine()\ntra OnlineUserManager lấy Client đích
+S -> B: Chuyển tiếp nguyên khung (relay)
+B -> B: readLoop nhận CALL_AUDIO_FRAME
+B -> B: Base64.decode → byte[3.200]
+B -> B: SourceDataLine.write(frame)
+@enduml

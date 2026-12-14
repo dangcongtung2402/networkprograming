@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.*?>
+<?import com.dituvippro.component.AvatarView?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+<StackPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.dituvippro.controller.MainController" fx:id="shell">
+ <BorderPane>
+  <left><VBox fx:id="rail" styleClass="rail" spacing="8" prefWidth="224">
+   <HBox alignment="CENTER_LEFT" spacing="12" minHeight="56"><ImageView fitWidth="46" preserveRatio="true"><image><Image url="@../assets/dt.png"/></image></ImageView><Label fx:id="wordmark" text="DTPRO" styleClass="wordmark"/></HBox>
+   <ScrollPane fitToWidth="true" hbarPolicy="NEVER" VBox.vgrow="ALWAYS">
+    <VBox spacing="4" fx:id="nav">
+    <Button fx:id="navFeedBtn" text="Trang chủ" styleClass="nav" onAction="#onNavFeed" maxWidth="Infinity"><graphic><FontIcon iconLiteral="fth-home:22"/></graphic><tooltip><Tooltip text="Trang chủ"/></tooltip></Button>
+    <Button fx:id="navExploreBtn" text="Khám phá" styleClass="nav" onAction="#onNavExplore" maxWidth="Infinity"><graphic><FontIcon iconLiteral="fth-compass:22"/></graphic><tooltip><Tooltip text="Khám phá"/></tooltip></Button>
+    <Button fx:id="navSearchBtn" text="Tìm kiếm" styleClass="nav" onAction="#onNavSearch" maxWidth="Infinity"><graphic><FontIcon iconLiteral="fth-search:22"/></graphic><tooltip><Tooltip text="Tìm kiếm"/></tooltip></Button>
+    <StackPane alignment="CENTER_RIGHT"><Button fx:id="navChatBtn" text="Tin nhắn" styleClass="nav" onAction="#onNavChat" maxWidth="Infinity"><graphic><FontIcon iconLiteral="fth-message-circle:22"/></graphic><tooltip><Tooltip text="Tin nhắn"/></tooltip></Button><Label fx:id="chatBadge" visible="false" mouseTransparent="true" styleClass="badge"/></StackPane>
+    <StackPane alignment="CENTER_RIGHT"><Button fx:id="navNotifBtn" text="Thông báo" styleClass="nav" onAction="#onNavNotif" maxWidth="Infinity"><graphic><FontIcon iconLiteral="fth-bell:22"/></graphic><tooltip><Tooltip text="Thông báo"/></tooltip></Button><Label fx:id="notifBadge" visible="false" mouseTransparent="true" styleClass="badge"/></StackPane>
+    <Button fx:id="navGroupBtn" text="Nhóm" styleClass="nav" onAction="#onNavGroup" maxWidth="Infinity"><graphic><FontIcon iconLiteral="fth-users:22"/></graphic><tooltip><Tooltip text="Nhóm"/></tooltip></Button>
+    <Button fx:id="navFriendsBtn" text="Bạn bè" styleClass="nav" onAction="#onNavFriends" maxWidth="Infinity"><graphic><FontIcon iconLiteral="fth-user-check:22"/></graphic><tooltip><Tooltip text="Bạn bè"/></tooltip></Button>
+    <Button fx:id="navCreateBtn" text="Tạo bài viết" styleClass="nav" onAction="#onNavCreate" maxWidth="Infinity"><graphic><FontIcon iconLiteral="fth-plus-square:22"/></graphic><tooltip><Tooltip text="Tạo bài viết"/></tooltip></Button>
+    <Button fx:id="navSavedBtn" text="Đã lưu" styleClass="nav" onAction="#onNavSaved" maxWidth="Infinity"><graphic><FontIcon iconLiteral="fth-bookmark:22"/></graphic><tooltip><Tooltip text="Đã lưu"/></tooltip></Button>
+    <Separator/><Button fx:id="navProfileBtn" text="Trang cá nhân" styleClass="nav" onAction="#onNavProfile" maxWidth="Infinity"><graphic><FontIcon iconLiteral="fth-user:22"/></graphic><tooltip><Tooltip text="Trang cá nhân"/></tooltip></Button>
+    <Button fx:id="navSettingsBtn" text="Cài đặt" styleClass="nav" onAction="#onNavSettings" maxWidth="Infinity"><graphic><FontIcon iconLiteral="fth-settings:22"/></graphic><tooltip><Tooltip text="Cài đặt"/></tooltip></Button>
+    </VBox>
+   </ScrollPane>
+   <HBox alignment="CENTER_LEFT" spacing="8"><AvatarView fx:id="myAvatar"/><VBox fx:id="account" HBox.hgrow="ALWAYS"><Label fx:id="myNameLabel" styleClass="strong"/><Label fx:id="myUsernameLabel" styleClass="meta"/></VBox></HBox>
+   <Button text="Đăng xuất" fx:id="logout" onAction="#onLogout" styleClass="nav" maxWidth="Infinity"><graphic><FontIcon iconLiteral="fth-log-out:20"/></graphic><tooltip><Tooltip text="Đăng xuất"/></tooltip></Button>
+  </VBox></left>
+  
+  <bottom><HBox fx:id="bottom" styleClass="topbar" spacing="16" alignment="CENTER" visible="false" managed="false"/></bottom>
+  <center><VBox>
+   <HBox alignment="CENTER_LEFT" styleClass="topbar" spacing="12">
+    <Region HBox.hgrow="ALWAYS"/>
+    <HBox styleClass="search" maxWidth="560" HBox.hgrow="ALWAYS" alignment="CENTER_LEFT" spacing="8"><FontIcon iconLiteral="fth-search:19"/><TextField fx:id="search" promptText="Tìm người dùng, bài viết, nhóm…" onAction="#submitSearch" HBox.hgrow="ALWAYS"/></HBox>
+    <Region HBox.hgrow="ALWAYS"/>
+    <Button onAction="#theme" styleClass="quiet" fx:id="themeBtn" accessibleText="Đổi giao diện"><tooltip><Tooltip text="Đổi giao diện"/></tooltip></Button>
+    <Button onAction="#onNavNotif" styleClass="quiet" accessibleText="Thông báo"><graphic><FontIcon iconLiteral="fth-bell:21"/></graphic><tooltip><Tooltip text="Thông báo"/></tooltip></Button>
+    <Button onAction="#onNavProfile" styleClass="quiet" accessibleText="Trang cá nhân"><graphic><AvatarView fx:id="topAvatar"/></graphic></Button>
+   </HBox>
+   <HBox fx:id="reconnectBanner" spacing="12" alignment="CENTER"><Label text="Mất kết nối với máy chủ" styleClass="error-note"/><Button text="Đăng nhập lại" onAction="#onRetryConnect"/></HBox>
+   <StackPane fx:id="contentArea" VBox.vgrow="ALWAYS" minWidth="0" minHeight="0"/>
+  </VBox></center>
+ </BorderPane>
+ <StackPane fx:id="callOverlay" styleClass="overlay" visible="false" managed="false"/>
+</StackPane>

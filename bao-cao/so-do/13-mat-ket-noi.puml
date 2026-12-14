@@ -1,0 +1,32 @@
+@startuml
+!pragma layout smetana
+skinparam dpi 200
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam roundcorner 8
+
+title Xử lý Mất kết nối ở Client và Server
+
+start
+:Một đầu nhận EOF hoặc phát sinh lỗi Socket;
+fork
+  partition "NetworkClient" {
+    :Đặt isRunning = false;
+    :Hoàn tất các CompletableFuture đang chờ bằng IOException;
+    :Xóa pendingRequests;
+    :Đóng reader, writer và socket;
+    :Thông báo trạng thái mất kết nối cho giao diện;
+  }
+fork again
+  partition "ClientHandler" {
+    :Đi vào finally và gọi cleanup();
+    :Rời các phiên gọi nhóm đang tham gia;
+    :Cập nhật người dùng OFFLINE;
+    :Xóa userId khỏi OnlineUserManager;
+    :Phát USER_OFFLINE tới các phiên còn trực tuyến;
+    :Đóng reader, writer và socket;
+  }
+end fork
+stop
+@enduml

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import com.dituvippro.component.AvatarView?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.dituvippro.controller.CallController"
+      fx:id="surface" alignment="CENTER" spacing="12" maxWidth="560" maxHeight="600"
+      styleClass="surface">
+
+    <!-- Caller Avatar -->
+    <AvatarView fx:id="callAvatar"/>
+
+    <!-- Caller Name and State -->
+    <VBox alignment="CENTER" spacing="6">
+        <Label fx:id="callerNameLabel" text="Cuộc gọi thoại" styleClass="section"/>
+        <Label fx:id="callStatusLabel" text="đang gọi cho bạn..." styleClass="meta"/>
+    </VBox>
+
+    <VBox fx:id="videoHolder" visible="false" managed="false" minHeight="0" VBox.vgrow="ALWAYS"/>
+
+    <!-- Incoming Call Action Buttons -->
+    <HBox fx:id="incomingActions" alignment="CENTER" spacing="24">
+        <Button text="Từ chối" onAction="#onRejectCall"
+                styleClass="danger"/>
+
+        <Button text="Chấp nhận" onAction="#onAcceptCall"
+                styleClass="primary"/>
+    </HBox>
+
+    <!-- Active Connected Call Action Buttons -->
+    <HBox fx:id="activeActions" alignment="CENTER" spacing="16" visible="false" managed="false">
+        <Button fx:id="micBtn" text="Tắt Mic" onAction="#onToggleMic"
+                styleClass="neutral"/>
+
+        <Button fx:id="speakerBtn" text="Tắt loa" onAction="#onToggleSpeaker"
+                styleClass="neutral"/>
+
+        <Button text="Kết thúc" onAction="#onEndCall"
+                styleClass="danger"/>
+    </HBox>
+
+</VBox>

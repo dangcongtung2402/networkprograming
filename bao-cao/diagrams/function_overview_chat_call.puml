@@ -1,0 +1,66 @@
+@startuml
+skinparam monochrome true
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 14
+top to bottom direction
+
+node "CLIENT A" as A {
+  component "Nhắn tin" as AM
+  component "Gọi thoại" as AC
+  component "NetworkClient" as AN
+  AM --> AN
+  AC --> AN
+}
+
+node "CLIENT B" as B {
+  component "Nhắn tin" as BM
+  component "Gọi thoại" as BC
+  component "NetworkClient" as BN
+  BM --> BN
+  BC --> BN
+}
+
+node "CLIENT ..." as CN {
+  component "NetworkClient" as CNN
+}
+
+cloud "Kết nối TCP duy trì\nPort 5000" as NET
+
+node "SERVER" as S {
+  component "ClientHandler A" as HA
+  component "ClientHandler B" as HB
+  component "ClientHandler ..." as HN
+  component "MessageService" as MSG
+  component "CallService / Router" as CALL
+  component "OnlineUserManager" as ONLINE
+  HA --> MSG
+  HB --> MSG
+  HN --> MSG
+  HA --> CALL
+  HB --> CALL
+  HN --> CALL
+  MSG --> ONLINE
+  CALL --> ONLINE
+}
+
+database "MySQL\nconversations, messages, calls" as DB
+folder "Tệp đính kèm /\nvoice message" as FS
+
+AN <--> NET : SEND_MESSAGE\nCALL_REQUEST / AUDIO_FRAME
+BN <--> NET : NEW_MESSAGE\nCALL_INCOMING / AUDIO_FRAME
+CNN <--> NET : thành viên khác
+NET <--> HA
+NET <--> HB
+NET <--> HN
+MSG --> DB
+MSG --> FS
+CALL --> DB
+ONLINE ..> NET : chuyển tiếp / broadcast
+
+note bottom of S
+Mỗi Client có một ClientHandler; Server lưu tin nhắn,
+định tuyến sự kiện và chuyển tiếp khung PCM tới bên nhận.
+end note
+@enduml

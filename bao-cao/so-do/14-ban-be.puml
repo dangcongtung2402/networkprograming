@@ -1,0 +1,31 @@
+@startuml
+!pragma layout smetana
+skinparam dpi 200
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam sequenceMessageAlign center
+hide footbox
+
+participant "Máy B\n(Người gửi lời mời)" as B
+participant "Máy chủ A\n(Server Socket)" as S
+participant "Máy C\n(Người nhận lời mời)" as C
+
+B -> S : SEND_FRIEND_REQUEST (targetUserId = C)
+S -> S : Kiểm tra điều kiện và lưu vào friend_requests (PENDING)
+S --> B : Phản hồi SEND_FRIEND_REQUEST thành công
+alt Người nhận C đang trực tuyến
+    S -> C : Đẩy sự kiện FRIEND_REQUEST_RECEIVED qua Socket C
+end
+
+== Chấp nhận Lời mời Kết bạn ==
+C -> S : ACCEPT_FRIEND_REQUEST (requestId)
+S -> S : Cập nhật trạng thái ACCEPTED và tạo bản ghi bạn bè
+S --> C : Phản hồi ACCEPT_FRIEND_REQUEST thành công
+alt Người gửi B đang trực tuyến
+    S -> B : Đẩy thông báo FRIEND_ACCEPTED qua Socket B
+end
+C -> S : Gửi GET_FRIENDS để cập nhật danh sách
+S --> C : Trả danh sách bạn bè mới nhất
+@enduml

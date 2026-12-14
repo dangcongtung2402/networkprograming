@@ -1,0 +1,37 @@
+@startuml
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 14
+hide footbox
+
+participant "Thành viên A" as A
+participant "Server\nGroupCallPacketRouter" as S
+participant "Thành viên B" as B
+participant "Thành viên C" as C
+
+A -> S: GROUP_CALL_START(conversationId)
+S -> B: GROUP_CALL_INCOMING (push)
+S -> C: GROUP_CALL_INCOMING (push)
+B -> S: GROUP_CALL_JOIN
+C -> S: GROUP_CALL_JOIN
+S -> A: GROUP_CALL_STATE
+S -> B: GROUP_CALL_STATE
+S -> C: GROUP_CALL_STATE
+
+loop Mỗi khoảng 100 ms
+  A -> S: GROUP_CALL_AUDIO_FRAME\nPCM 3.200 byte, Base64
+  S -> B: relay khung của A
+  S -> C: relay khung của A
+  B -> S: GROUP_CALL_AUDIO_FRAME\nPCM 3.200 byte, Base64
+  S -> A: relay khung của B
+  S -> C: relay khung của B
+end
+
+C -> S: GROUP_CALL_LEAVE
+S -> A: GROUP_CALL_STATE
+S -> B: GROUP_CALL_STATE
+A -> S: GROUP_CALL_END
+S -> B: GROUP_CALL_ENDED
+S -> C: GROUP_CALL_ENDED
+@enduml
