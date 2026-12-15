@@ -70,7 +70,7 @@ Cập nhật đồng thời client và server. Dùng JDK 21, Maven, MySQL hoặc
 
 1. Chạy `mvn package` khi thay đổi mã nguồn.
 2. Mở [run-server.bat](../run-server.bat) trên máy chủ đã cấu hình.
-3. Khi chạy lần đầu, máy chủ tạo chứng chỉ trong `server-data/tls`. Nếu dùng máy khác, chuyển riêng `dtpro.cer` qua kênh tin cậy và đặt `DTPRO_TLS_CERT` trên máy khách trỏ đến tệp này. Giữ `store.key` và `server.p12` trên máy chủ. Chứng chỉ bao gồm localhost và các IPv4 hiện có lúc tạo. Đặt `DTPRO_TLS_DNS` trước khi khởi chạy lần đầu nếu muốn dùng tên miền. Hai trình chạy demo tự cấu hình chứng chỉ.
+3. Nếu chạy cùng máy, dùng `127.0.0.1:5000`. Khi đổi Wi-Fi hoặc IP, chạy lại `ServerMain`. Máy chủ tự bổ sung IPv4 còn thiếu vào chứng chỉ tự ký DTPRO trong `server-data/tls` và giữ nguyên cặp khóa. Có thể đặt `DTPRO_TLS_DNS` trước khi chạy để thêm tên miền. Khi chứng chỉ thay đổi, chuyển riêng `dtpro.cer` mới qua kênh tin cậy tới các máy khách khác, thay bản cũ trong `server-data/tls` hoặc tại đường dẫn `DTPRO_TLS_CERT`, rồi bấm **Kiểm tra**. Giữ `store.key` và `server.p12` trên máy chủ. Hai trình chạy demo tự cấu hình chứng chỉ.
 4. Mở [run-client.bat](../run-client.bat), nhập IP hoặc hostname và cổng TCP, ví dụ `localhost:5000`. Chọn **Kiểm tra** rồi đăng nhập.
 
 Tên JAR và package Java cũ được giữ để tương thích với dự án. Hai JAR trong target dùng Java 21. Các tệp ZIP triển khai cũ chưa được tạo lại.

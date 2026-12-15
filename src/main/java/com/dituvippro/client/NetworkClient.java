@@ -72,7 +72,7 @@ public class NetworkClient {
             lastConnectionError=e instanceof java.net.ConnectException?"Máy chủ chưa mở cổng "+port+". Kiểm tra ServerMain và MySQL.":
                 e instanceof java.net.SocketTimeoutException?"Máy chủ không phản hồi. Kiểm tra địa chỉ và cổng "+port+".":
                 e instanceof java.nio.file.NoSuchFileException?"Thiếu dtpro.cer. Chép chứng chỉ công khai từ máy chủ vào server-data/tls/.":
-                e instanceof javax.net.ssl.SSLException?"Không xác thực được TLS. Kiểm tra chứng chỉ và địa chỉ.":"Không kết nối được máy chủ.";
+                e instanceof javax.net.ssl.SSLException?"Lỗi TLS. Cùng máy dùng 127.0.0.1. Nếu đổi IP, chạy lại ServerMain và chép dtpro.cer mới sang máy khách.":"Không kết nối được máy chủ.";
             System.err.println("[NetworkClient] Không thể kết nối tới " + host + ":" + port + " (" + e.getMessage() + ")");
             disconnect();
             notifyStatus(false);
